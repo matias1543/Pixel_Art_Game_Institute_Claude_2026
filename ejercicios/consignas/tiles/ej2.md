@@ -6,3 +6,9 @@ Crear el tileset de una plataforma con:
 * Esquinas interiores
 * 2 variaciones del borde superior
 * Armar un nivel de prueba de 20×12 tiles
+
+---
+
+**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
+**Criterios de evaluación:** los de la materia (PA10) y las [rúbricas](../../../contenido/evaluacion.md).
+**Resolución de referencia:** [ver](../../resultados/tiles/ej2/README.md) — modo examen: intentalo antes.

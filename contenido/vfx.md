@@ -1,4 +1,13 @@
-# Efectos visuales (VFX)
+# PA09 — Efectos visuales (VFX)
+
+> **Departamento:** Animación y Arte Técnico · **Profesor responsable:** Profesor de VFX · **Clases:** 2 · **Correlativas:** PA08
+>
+> **Objetivos de aprendizaje**
+> * Diseñar efectos con inicio, pico y disipación
+> * Animar efectos fundamentales (impacto, polvo, fuego, humo, explosiones, magia)
+> * Combinar efectos dibujados con partículas y shaders del motor
+>
+> **Conocimientos previos:** PA08
 
 ## El rol de los efectos
 
@@ -65,7 +74,23 @@
 * **Screen shake** y **hit stop**: no son arte, pero completan el impacto
 * **Luces 2D** (Unity URP 2D, Godot `PointLight2D`) para destellos e iluminación dinámica
 
-## Videos y lecturas
+## Errores frecuentes
+* Efectos largos que tapan la acción
+* Efectos del jugador que esconden peligros
+* Colores fuera de la paleta del juego
+* Destellos sin opción de reducirlos (fotosensibilidad)
+
+## Actividades prácticas
+* [Ejercicios de PA09](../ejercicios/consignas/vfx/README.md) · [Resoluciones](../ejercicios/resultados/vfx/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Estructura clara (inicio, pico, disipación)
+* Legibilidad y jerarquía respecto del gameplay
+* Coherencia con el estilo
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Pedro Medeiros (Saint11) — tutoriales de efectos (explosiones, fuego, humo, impactos)](https://saint11.art/blog/pixel-art-tutorials/)
 * Libro: *Elemental Magic* — Joseph Gilland (efectos de animación tradicional)
 * GDC: *Juice it or lose it* — Martin Jonasson & Petri Purho (charla clásica sobre "juice")

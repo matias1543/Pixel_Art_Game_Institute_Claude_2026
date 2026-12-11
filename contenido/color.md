@@ -1,4 +1,14 @@
-# Color y paletas
+# PA05 — Color y paletas
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Teoría del Color y Composición · **Clases:** 3 · **Correlativas:** PA01, PA03
+>
+> **Objetivos de aprendizaje**
+> * Usar tono, saturación y valor con intención
+> * Construir rampas con hue shifting
+> * Diseñar paletas limitadas para un juego
+> * Usar el color para la legibilidad y la accesibilidad
+>
+> **Conocimientos previos:** PA01 (valor), PA03
 
 ## Modelos de color
 
@@ -76,7 +86,24 @@
 * Con modo **Indexed** o con un shader en el motor se pueden crear **variantes de color** de un mismo sprite: enemigos de distinto nivel, jugador 2, estados (envenenado, congelado)
 * Ver el shader de palette swap en [Integración en motores](motores.md#shaders-útiles)
 
-## Videos y lecturas
+## Errores frecuentes
+* Elegir colores sin revisar el valor (todo se ve igual en grises)
+* Rampas "planas" que solo cambian el brillo
+* Demasiados colores sin función
+* Información transmitida solo por color (rojo/verde)
+
+## Actividades prácticas
+* [Ejercicios de PA05](../ejercicios/consignas/color/README.md) · [Resoluciones](../ejercicios/resultados/color/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Rampas con valores escalonados y hue shift justificado
+* Paleta con función clara de cada color
+* Chequeo en escala de grises
+* Consideración de daltonismo
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Lospec — Palette List](https://lospec.com/palette-list)
 * [Slynyrd — Pixelblog: paletas y hue shifting](https://www.slynyrd.com/blog)
 * [Coblis — simulador de daltonismo](https://www.color-blindness.com/coblis-color-blindness-simulator/)

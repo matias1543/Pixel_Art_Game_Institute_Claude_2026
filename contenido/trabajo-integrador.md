@@ -1,4 +1,20 @@
-# Trabajo Integrador
+# PA17 — Proyecto integrador
+
+> **Departamento:** Arte y Dirección Visual · **Responsable:** Comité de profesores (Dirección de Arte, Pixel Art, Animación 2D, Technical Art y Producción) · **Clases:** 5 · **Correlativas:** Nivel 2 completo, PA14
+>
+> **Objetivos**
+> * Producir el arte completo de un vertical slice con coherencia de estilo
+> * Demostrar criterio artístico **y** funcional: el arte tiene que verse bien y comunicar el juego
+> * Terminar un proyecto con alcance realista
+
+## Proyectos de nivel previos
+
+| Nivel | Proyecto | Entregables | Aprobación |
+|---|---|---|---|
+| 1 | **Lámina de fundamentos** | Un objeto en 4 materiales (32×32) con la misma luz; un sprite estático de 32×32 con paleta propia (.hex); chequeo en escala de grises; autocrítica | ≥ 6 en la rúbrica de piezas estáticas |
+| 2 | **Personaje y mundo** | Personaje con idle, caminar, saltar, atacar y daño; tileset con autotiling (2-corner, 2-edge o blob); mockup de 320×180 con HUD; autocrítica | ≥ 6 en las rúbricas de piezas estáticas y de animación |
+| 3 | **Arte integrado y portfolio** | Assets del nivel 2 en el motor (pixel perfect), exportación automatizada, portfolio publicado | ≥ 6 en la rúbrica de integración técnica |
+
 
 * Integramos todo lo visto produciendo el **arte completo de un vertical slice**: un nivel jugable con calidad final
 * Se puede hacer **individual** (arte de un juego propio o de un proyecto de ejemplo) o en **equipo interdisciplinario** con Programación, Game Design, Sonido y Testing
@@ -49,6 +65,11 @@
 * [ ] El motor muestra el arte sin filtrado y con escala entera
 * [ ] Los tiles no muestran líneas ni costuras al mover la cámara
 * [ ] Archivos fuente y exportados ordenados, con nomenclatura consistente y en Git LFS
+
+## Defensa ante el comité
+
+* Presentación de 15 minutos: guía de estilo, decisiones de arte y su relación con el gameplay, antes y después de las piezas principales, qué cambiarías
+* **Modo Comité de Profesores**: cada profesor presenta su evaluación, los problemas detectados, los riesgos, las alternativas y sus recomendaciones. La Dirección de Arte y Producción sintetizan las conclusiones considerando la visión estética y la viabilidad
 
 ## Postmortem
 

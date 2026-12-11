@@ -1,0 +1,8 @@
+asset,tipo,tamano,frames,horas_estimadas,horas_reales,estado,responsable,notas
+heroe_idle,animacion,32x32,4,3,,pendiente,,
+heroe_walk,animacion,32x32,8,6,,pendiente,,
+heroe_jump,animacion,32x32,6,4,,pendiente,,
+slime,enemigo,24x24,16,8,,pendiente,,idle movimiento ataque muerte
+bosque_tileset,tiles,16x16,47,25,,pendiente,,autotile blob
+fondo_bosque,parallax,320x180 x3,,20,,pendiente,,
+hud,ui,320x180,,6,,pendiente,,

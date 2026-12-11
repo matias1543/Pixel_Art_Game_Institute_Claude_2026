@@ -1,4 +1,4 @@
-# Ejercicios — Especialidades
+# Ejercicios — PA15 Especialidades
 
 * [Ejercicio 1: Retrato con expresiones](ej1.md)
 * [Ejercicio 2: Pantalla de título](ej2.md)

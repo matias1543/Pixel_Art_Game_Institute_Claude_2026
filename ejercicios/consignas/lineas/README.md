@@ -1,4 +1,4 @@
-# Ejercicios — Líneas y formas
+# Ejercicios — PA04 Líneas y formas
 
 * [Ejercicio 1: Pendientes limpias](ej1.md)
 * [Ejercicio 2: Curvas y círculos](ej2.md)

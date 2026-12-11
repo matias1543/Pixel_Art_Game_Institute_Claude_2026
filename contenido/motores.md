@@ -1,4 +1,15 @@
-# Integración en motores
+# PA13 — Integración en motores
+
+> **Departamento:** Animación y Arte Técnico · **Profesor responsable:** Profesor de Technical Art · **Clases:** 3 · **Correlativas:** PA08, PA10
+>
+> **Objetivos de aprendizaje**
+> * Configurar Unity, Godot o GameMaker para mostrar pixel art sin distorsión
+> * Resolver movimiento sub-píxel y cámara
+> * Usar shaders útiles para pixel art (flash, contorno, cambio de paleta)
+>
+> **Conocimientos previos:** PA08, PA10. Conocimientos de Unity/C# (el estudiante ya los tiene)
+>
+> **Nota para tu perfil:** Es tu área fuerte. Las resoluciones dan **guía y pseudocódigo** y la implementación completa queda para comparar después. Evitá la sobreingeniería: un script de 20 líneas que resuelve el problema es mejor que un sistema genérico
 
 ## Principios
 
@@ -165,7 +176,23 @@ void fragment() {
 * Con **normal maps** dibujados o generados, los sprites reaccionan a la luz como si tuvieran volumen
 * Cuidado: la luz dinámica suaviza y mezcla colores fuera de la paleta. Usarla con criterio o cuantizar el resultado con un shader
 
-## Videos y lecturas
+## Errores frecuentes
+* Filtro bilineal o compresión activados
+* Escala no entera
+* Sprites que tiemblan por posiciones con decimales
+* Shaders o luces que rompen la paleta sin intención
+
+## Actividades prácticas
+* [Ejercicios de PA13](../ejercicios/consignas/motores/README.md) · [Resoluciones](../ejercicios/resultados/motores/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Fidelidad pixel perfect en distintas resoluciones
+* Solución razonada al movimiento sub-píxel
+* Shaders funcionando y entendidos (no copiados)
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Unity — 2D Pixel Perfect](https://docs.unity3d.com/Packages/com.unity.2d.pixel-perfect@latest)
 * [Unity — 2D Aseprite Importer](https://docs.unity3d.com/Packages/com.unity.2d.aseprite@latest)
 * [Godot — Multiple resolutions](https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html)

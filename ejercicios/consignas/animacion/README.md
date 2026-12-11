@@ -1,4 +1,4 @@
-# Ejercicios — Animación
+# Ejercicios — PA08 Animación
 
 * [Ejercicio 1: Pelota](ej1.md)
 * [Ejercicio 2: Idle](ej2.md)

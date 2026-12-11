@@ -1,4 +1,13 @@
-# Luz, volumen y texturas
+# PA06 — Luz, volumen y texturas
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Pixel Art (con el Profesor de Teoría del Color y Composición) · **Clases:** 3 · **Correlativas:** PA04, PA05
+>
+> **Objetivos de aprendizaje**
+> * Sombrear formas con una fuente de luz definida
+> * Representar materiales con pocos colores
+> * Usar dithering y anti-aliasing con criterio
+>
+> **Conocimientos previos:** PA04, PA05
 
 ## Sombrear con una fuente de luz
 
@@ -92,7 +101,23 @@
 * Con colores intermedios se puede sugerir **detalle menor que un píxel**: una línea que "parece" de medio píxel, un movimiento de medio píxel en animación
 * Se usa en animación (ver [Animación](animacion.md#animación-sub-píxel)) y en detalles finos
 
-## Videos y lecturas
+## Errores frecuentes
+* Pillow shading
+* Banding
+* Ruido en lugar de textura
+* Dithering y anti-aliasing usados en todos lados "porque quedan lindos"
+
+## Actividades prácticas
+* [Ejercicios de PA06](../ejercicios/consignas/luz/README.md) · [Resoluciones](../ejercicios/resultados/luz/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Luz coherente que define el volumen
+* Materiales distinguibles
+* Dithering y AA justificados donde se usan
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Pedro Medeiros (Saint11) — tutoriales de materiales y sombreado](https://saint11.art/blog/pixel-art-tutorials/)
 * [Slynyrd — Pixelblog: sombreado y texturas](https://www.slynyrd.com/blog)
 * Libro: *Color and Light* — James Gurney (luz en la naturaleza)

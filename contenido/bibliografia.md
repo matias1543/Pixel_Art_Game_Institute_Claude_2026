@@ -5,7 +5,6 @@
 ### Pixel art
 * *Pixel Logic: A Guide to Pixel Art* — Michael Azzi
 * *Make Your Own Pixel Art* — Jennifer Dawe & Matthew Humphries
-* *The Pixel Art Handbook* (y otros manuales de la comunidad) — buscar ediciones actualizadas
 
 ### Dibujo, color y diseño
 * *Drawing on the Right Side of the Brain* — Betty Edwards

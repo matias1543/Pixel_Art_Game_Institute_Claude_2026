@@ -1,4 +1,13 @@
-# Introducción al pixel art
+# PA02 — Introducción al pixel art
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Pixel Art · **Clases:** 2 · **Correlativas:** PA00
+>
+> **Objetivos de aprendizaje**
+> * Definir qué es el pixel art y qué no
+> * Ubicar su historia y sus estilos
+> * Elegir resolución base y escala entera para un juego
+>
+> **Conocimientos previos:** Ninguno
 
 ## ¿Qué es el pixel art?
 
@@ -69,12 +78,27 @@
   * Mantener la **coherencia de estilo** entre muchas personas y muchos assets
   * Rotaciones y escalados en tiempo real rompen la grilla
 
-## Videos y lecturas
+## Errores frecuentes
+* Confundir "baja resolución" con pixel art
+* Elegir la resolución base por gusto, sin pensar en el tamaño de personajes y tiles
+* Mezclar píxeles de distinto tamaño (mixels) sin intención
+
+## Actividades prácticas
+* [Ejercicios de PA02](../ejercicios/consignas/introduccion/README.md) · [Resoluciones](../ejercicios/resultados/introduccion/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Uso correcto de los conceptos (escala entera, resolución base, estilos)
+* Análisis de juegos con datos observados (no supuestos)
+* Cálculos de escala correctos
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Lospec — tutoriales y paletas](https://lospec.com/)
 * [Pedro Medeiros (Saint11) — tutoriales de pixel art](https://saint11.art/blog/pixel-art-tutorials/)
 * [Slynyrd — Pixelblog](https://www.slynyrd.com/blog)
 * Libro: *Pixel Logic* — Michael Azzi
-* Documental: *The Pixel Painters* (artistas de pixel art) — buscar entrevistas de artistas como Paul Robertson, Kris Kunz, Arne Niklas Jansson, Pedro Medeiros
+* Para estudiar referentes: buscar el trabajo y las entrevistas de artistas como Paul Robertson, Arne Niklas Jansson o Pedro Medeiros
 
 ## Autoevaluación
 1. ¿Por qué una foto reducida no es pixel art?

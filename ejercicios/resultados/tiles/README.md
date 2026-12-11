@@ -1,4 +1,4 @@
-# Resoluciones — Tilesets y entornos
+# Resoluciones — PA10 Tilesets y entornos
 
 * [Ejercicio 1: Tile seamless](ej1/README.md)
 * [Ejercicio 2: Plataforma 3x3](ej2/README.md)

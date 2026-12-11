@@ -1,4 +1,15 @@
-# Industria, portfolio y trabajo profesional
+# PA16 — Industria, portfolio y trabajo profesional
+
+> **Departamento:** Negocios e Industria · **Profesor responsable:** Profesor de Desarrollo Profesional (Career Mentor) · **Clases:** 1 · **Correlativas:** PA14
+>
+> **Objetivos de aprendizaje**
+> * Conocer los roles del arte 2D en la industria
+> * Armar un portfolio orientado al trabajo
+> * Entender el trabajo freelance, contratos y licencias
+>
+> **Conocimientos previos:** PA14
+>
+> **Nota para tu perfil:** Tu objetivo es Game Developer y Game Designer, no necesariamente artista. El portfolio de arte te sirve para **demostrar** que podés producir y dirigir arte coherente en tus propios juegos
 
 ## Roles
 
@@ -56,7 +67,23 @@
 * Respetar la **guía de estilo** aunque no sea tu estilo favorito
 * Entender las necesidades de **programación y diseño** (hitboxes, pivotes, nombres)
 
-## Videos y lecturas
+## Errores frecuentes
+* Portfolio con mucha cantidad y poca calidad
+* Sprites sin contexto de juego
+* Trabajar sin contrato ni anticipo
+* Usar assets de terceros sin revisar la licencia
+
+## Actividades prácticas
+* [Ejercicios de PA16](../ejercicios/consignas/industria/README.md) · [Resoluciones](../ejercicios/resultados/industria/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Portfolio con piezas en contexto
+* Presupuesto y contrato completos
+* Conocimiento de licencias
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [ArtStation](https://www.artstation.com/)
 * [itch.io — game jams](https://itch.io/jams)
 * [Global Game Jam](https://globalgamejam.org/)

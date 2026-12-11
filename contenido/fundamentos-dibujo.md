@@ -1,4 +1,16 @@
-# Fundamentos de dibujo para pixel art
+# PA01 — Fundamentos de dibujo para pixel art
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Fundamentos del Arte (con el Profesor de Dibujo e Ilustración) · **Clases:** 4 · **Correlativas:** PA00
+>
+> **Objetivos de aprendizaje**
+> * Observar y medir proporciones antes de dibujar
+> * Construir formas con volumen y silueta legible
+> * Entender la luz sobre las formas y el valor
+> * Aplicar principios básicos de composición y diseño visual
+>
+> **Conocimientos previos:** Ninguno. Es la materia más importante para un perfil técnico: el resto de la carrera se apoya en ella
+>
+> **Nota para tu perfil:** Es normal que esta materia cueste más que cualquier materia técnica. El dibujo es una habilidad motriz y perceptiva: mejora con **horas de práctica**, no con más teoría. Por eso el sketchbook diario forma parte de la nota
 
 > Módulo de nivelación. El pixel art es dibujo con una restricción muy fuerte: cada píxel cuenta. Por eso los fundamentos (forma, luz, color, composición, anatomía) importan **más**, no menos. Un mal dibujo no se arregla con buenos píxeles.
 
@@ -76,7 +88,24 @@
 * **Ritmo y repetición** con variación
 * **Coherencia**: mismo nivel de detalle, mismo tipo de luz, misma paleta en todo el juego
 
-## Videos y lecturas
+## Errores frecuentes
+* Dibujar "de memoria" lo que uno cree que ve en lugar de observar
+* Empezar por los detalles antes de la forma general
+* Borrar todo el tiempo en lugar de dibujar mucho y rápido
+* Saltear la práctica diaria porque "no sale lindo": el progreso viene del volumen de práctica
+
+## Actividades prácticas
+* [Ejercicios de PA01](../ejercicios/consignas/fundamentos/README.md) · [Resoluciones](../ejercicios/resultados/fundamentos/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Proporciones medidas y forma general correcta antes del detalle
+* Luz coherente con una sola fuente
+* Silueta legible
+* Constancia en el sketchbook (cantidad y evolución, no perfección)
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * Libro: *Drawing on the Right Side of the Brain* — Betty Edwards (observación)
 * Libro: *Figure Drawing for All It's Worth* — Andrew Loomis
 * Libro: *Color and Light* — James Gurney

@@ -1,4 +1,13 @@
-# Perspectivas y proyecciones
+# PA11 — Perspectivas y proyecciones
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Dibujo e Ilustración · **Clases:** 2 · **Correlativas:** PA10
+>
+> **Objetivos de aprendizaje**
+> * Elegir la proyección adecuada al juego
+> * Dibujar personajes y entornos en vista 3/4 e isométrica
+> * Entender el orden de dibujo (y-sorting)
+>
+> **Conocimientos previos:** PA10
 
 ## Proyecciones en juegos 2D
 
@@ -52,7 +61,22 @@
 * **Sombras** bajo los personajes en top-down/isométrico: ayudan a ubicar la altura (saltos)
 * **Sprites pre-renderizados** desde 3D: ver [Especialidades](especialidades.md#pixel-art-asistido-por-3d)
 
-## Videos y lecturas
+## Errores frecuentes
+* Mezclar proyecciones en la misma escena
+* Líneas isométricas que no respetan el 2:1
+* Pivotes mal ubicados que rompen el y-sorting
+
+## Actividades prácticas
+* [Ejercicios de PA11](../ejercicios/consignas/perspectivas/README.md) · [Resoluciones](../ejercicios/resultados/perspectivas/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Proyección consistente
+* Construcción correcta (2:1, frente + techo en 3/4)
+* Orden de dibujo correcto en el motor
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Slynyrd — Pixelblog: isométrico](https://www.slynyrd.com/blog)
 * [Lospec — Isometric Pixel Art tutorials](https://lospec.com/pixel-art-tutorials)
 * Libro: *Perspective Made Easy* — Ernest Norling

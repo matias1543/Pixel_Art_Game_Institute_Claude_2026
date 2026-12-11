@@ -1,4 +1,12 @@
-# Especialidades y estilos avanzados
+# PA15 — Especialidades y estilos avanzados
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Pixel Art (con el Profesor de Concept Art) · **Clases:** 2 · **Correlativas:** PA08, PA11
+>
+> **Objetivos de aprendizaje**
+> * Conocer especialidades: retratos, ilustración, hi-bit, pixel art desde 3D, normal maps
+> * Practicar con restricciones reales de hardware
+>
+> **Conocimientos previos:** PA08, PA11
 
 ## Retratos
 
@@ -56,7 +64,21 @@
 * Juegos de lucha y jefes finales: sprites de 100 px o más, decenas de frames por movimiento
 * Técnicas: animar en boceto rápido, limpiar después; reutilizar partes; trabajar con capas por miembro
 
-## Videos y lecturas
+## Errores frecuentes
+* Renders 3D sin retoque presentados como pixel art final
+* Efectos hi-bit que rompen la coherencia de estilo
+* Retratos que no se parecen al sprite del mismo personaje
+
+## Actividades prácticas
+* [Ejercicios de PA15](../ejercicios/consignas/especialidades/README.md) · [Resoluciones](../ejercicios/resultados/especialidades/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Técnica adecuada a la especialidad
+* Coherencia con el resto del arte del juego
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Laigter (generador de normal maps)](https://azagaya.itch.io/laigter)
 * [Blender](https://www.blender.org/)
 * GDC: charla de Motion Twin sobre el pipeline de arte de *Dead Cells* (buscar "Dead Cells art pipeline")

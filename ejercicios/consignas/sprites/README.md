@@ -1,4 +1,4 @@
-# Ejercicios — Sprites y personajes
+# Ejercicios — PA07 Sprites y personajes
 
 * [Ejercicio 1: Del boceto al sprite](ej1.md)
 * [Ejercicio 2: Escalas](ej2.md)

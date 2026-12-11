@@ -1,4 +1,16 @@
-# Tilesets y entornos
+# PA10 — Tilesets y entornos
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Arte 2D (entornos) · **Clases:** 4 · **Correlativas:** PA06
+>
+> **Objetivos de aprendizaje**
+> * Crear tiles que se repitan sin costuras
+> * Construir tilesets con autotiling
+> * Diseñar fondos por capas con parallax
+> * Garantizar la legibilidad del nivel
+>
+> **Conocimientos previos:** PA06
+>
+> **Nota para tu perfil:** Esta materia se cruza con Game Design GD14 (level design): un tileset se diseña para que el nivel **comunique**, no solo para que se vea bien
 
 ## ¿Qué es un tileset?
 
@@ -86,7 +98,24 @@
 * Elementos animados que dan vida: agua, antorchas, pasto con viento, partículas en el aire
 * Luces dinámicas 2D en el motor (con cuidado de no romper la estética)
 
-## Videos y lecturas
+## Errores frecuentes
+* Tiles con elementos llamativos que delatan la repetición
+* Fondos más contrastados que la capa de juego
+* Decoración que parece plataforma
+* Tilesets incompletos que obligan a soluciones raras en el nivel
+
+## Actividades prácticas
+* [Ejercicios de PA10](../ejercicios/consignas/tiles/README.md) · [Resoluciones](../ejercicios/resultados/tiles/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Tiles seamless y set completo
+* Autotiling funcionando en el motor
+* Jerarquía de capas por contraste y saturación
+* Sólido, peligroso e interactivo distinguibles
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Slynyrd — Pixelblog: tiles y entornos](https://www.slynyrd.com/blog)
 * [Boris the Brave — Classification of Tilesets (autotiling)](https://www.boristhebrave.com/2021/11/14/classification-of-tilesets/)
 * [Godot — Using TileSets / Terrains](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html)

@@ -1,4 +1,15 @@
-# Sprites y diseño de personajes
+# PA07 — Sprites y diseño de personajes
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Arte 2D (diseño de personajes) · **Clases:** 3 · **Correlativas:** PA06
+>
+> **Objetivos de aprendizaje**
+> * Elegir el tamaño de sprite adecuado al juego
+> * Diseñar personajes y enemigos legibles y con intención
+> * Construir un sprite paso a paso hasta la limpieza final
+>
+> **Conocimientos previos:** PA06
+>
+> **Nota para tu perfil:** Coordiná con la carrera de Game Design (GD12): un enemigo bien dibujado que no comunica su rol es un problema de diseño, no solo de arte
 
 ## ¿Qué es un sprite?
 
@@ -77,7 +88,23 @@
   * Luz consistente con el resto del juego
   * Sistema de color por **rareza** (común, raro, épico…) sin depender solo del color
 
-## Videos y lecturas
+## Errores frecuentes
+* Achicar un dibujo grande en lugar de redibujar a escala
+* Detalle que no se ve al 100 %
+* Personaje del mismo valor que los fondos
+* Enemigos cuya forma no anticipa su comportamiento
+
+## Actividades prácticas
+* [Ejercicios de PA07](../ejercicios/consignas/sprites/README.md) · [Resoluciones](../ejercicios/resultados/sprites/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Silueta legible a tamaño real
+* Diseño que comunica función (jugador, enemigo, ítem)
+* Coherencia con la paleta y la luz del juego
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Pedro Medeiros (Saint11) — tutoriales de personajes](https://saint11.art/blog/pixel-art-tutorials/)
 * [Slynyrd — Pixelblog: personajes y sprites](https://www.slynyrd.com/blog)
 * Libro: *Creating Characters with Personality* — Tom Bancroft

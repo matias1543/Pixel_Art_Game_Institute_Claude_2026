@@ -1,33 +1,43 @@
-# Pixel Art para Videojuegos
+# Carrera de Pixel Art para Videojuegos
 
-Carrera práctica de pixel art aplicado a juegos: desde los fundamentos del dibujo, el color y la luz, hasta personajes, animación, efectos, tilesets, interfaz, integración en motores (Godot, Unity, GameMaker), producción en equipo y portfolio profesional.
+**Departamento de Arte y Dirección Visual** (con el Departamento de Animación y Arte Técnico) — Instituto de Artes, Tecnología y Producción de Videojuegos.
+
+Formación en pixel art aplicado a juegos: desde los fundamentos del dibujo, el valor, el color y la luz, hasta personajes, animación, efectos, tilesets, interfaz, integración en motores, producción en equipo y portfolio, con un proyecto integrador evaluado por un comité de profesores.
 
 ![Héroe de ejemplo](assets/sprites/heroe_silueta.png)
 
-* **Duración:** 48 clases de 3 hs + 2 seminarios (≈ 6 meses, 2 clases por semana). Ver el [cronograma clase por clase](contenido/cronograma.md)
-* **Nivel:** inicial a intermedio. La [nivelación](contenido/fundamentos-dibujo.md) cubre los fundamentos de dibujo para quien empieza de cero
-* **Requisitos:** ninguno técnico. Ganas de dibujar todos los días un rato
+* **Duración:** 49 clases de 3 hs + 2 seminarios (≈ 6 meses, 2 clases por semana) · [Cronograma](contenido/cronograma.md)
+* **Estructura:** 4 niveles con proyecto de nivel y 18 materias con correlatividades · [Plan de estudios](contenido/plan-de-estudios.md)
+* **Perfil de ingreso:** pensado para un estudiante con formación en sistemas y experiencia como desarrollador, cuya área a desarrollar es el arte. Empieza con una [evaluación diagnóstica](contenido/evaluacion-diagnostica.md) y se apoya en práctica diaria
+* **Principio de la academia:** aprender Aseprite no es entender el pixel art. Primero el principio (forma, valor, color, luz, timing), después la herramienta
 * **Herramientas:** Aseprite (o Pixelorama, gratis), Godot o Unity, Git. Opcional: Blender, Krita
-* **Salida laboral:** Pixel Artist / 2D Artist, animador/a 2D, Environment Artist, Character Artist, UI Artist, Technical Artist 2D, freelance para estudios indie
+* **Salida laboral:** Pixel Artist / 2D Artist, animador/a 2D, Environment Artist, UI Artist, Technical Artist 2D; y, para un perfil de Game Developer, la capacidad de producir y dirigir el arte de sus propios juegos
 
 ## Cómo usar este repositorio
 
 ```
-contenido/                 teoría de cada módulo (Markdown, con imágenes de ejemplo)
-ejercicios/consignas/      ejercicios por módulo (ejN.md)
-ejercicios/resultados/     resoluciones de referencia (guías, imágenes y código)
+contenido/                 plan de estudios y teoría de cada materia (con imágenes de ejemplo)
+ejercicios/consignas/      trabajos prácticos por materia (ejN.md)
+ejercicios/resultados/     resoluciones de referencia (modo examen: intentá primero)
+plantillas/                autocrítica, sketchbook, guía de estilo, lista de assets, registro de progreso...
 assets/                    imágenes de ejemplo y la paleta del curso (.hex / .gpl)
 scripts/                   scripts que generan las imágenes de ejemplo
-ENTREGAS.md                cómo entregar tus ejercicios
+ENTREGAS.md                cómo entregar
 ```
 
-* Cada módulo termina con **lecturas** y una **autoevaluación**
-* [Cronograma](contenido/cronograma.md) · [Evaluación y rúbricas](contenido/evaluacion.md) · [Glosario](contenido/glosario.md) · [Bibliografía y recursos](contenido/bibliografia.md) · [Cómo entregar](ENTREGAS.md) · [Resoluciones](ejercicios/resultados/README.md)
+* Cada materia indica **departamento, profesor responsable, correlativas, objetivos y conocimientos previos**, y termina con errores frecuentes, actividades, criterios de evaluación, bibliografía y autoevaluación
+* [Plan de estudios](contenido/plan-de-estudios.md) · [Cronograma](contenido/cronograma.md) · [Evaluación y rúbricas](contenido/evaluacion.md) · [Glosario](contenido/glosario.md) · [Bibliografía](contenido/bibliografia.md) · [Plantillas](plantillas/README.md) · [Resoluciones](ejercicios/resultados/README.md) · [Cómo entregar](ENTREGAS.md)
 
 ## Programa
 
 
-## Nivelación: Fundamentos de dibujo
+## Nivel 1 — Fundamentos
+
+### [PA00 — Evaluación diagnóstica](contenido/evaluacion-diagnostica.md)
+* [Interpretación](contenido/evaluacion-diagnostica.md#interpretación)
+* [Trabajos prácticos](ejercicios/consignas/diagnostico/README.md) · [Resoluciones](ejercicios/resultados/diagnostico/README.md)
+
+### [PA01 — Fundamentos de dibujo](contenido/fundamentos-dibujo.md)
 * [Ver antes de dibujar](contenido/fundamentos-dibujo.md#ver-antes-de-dibujar)
 * [Forma y silueta](contenido/fundamentos-dibujo.md#forma-y-silueta)
 * [Gesto y línea de acción](contenido/fundamentos-dibujo.md#gesto-y-línea-de-acción)
@@ -37,19 +47,17 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Perspectiva básica](contenido/fundamentos-dibujo.md#perspectiva-básica)
 * [Composición](contenido/fundamentos-dibujo.md#composición)
 * [Diseño visual](contenido/fundamentos-dibujo.md#diseño-visual)
-* [Autoevaluación](contenido/fundamentos-dibujo.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/fundamentos/README.md) · [Resoluciones](ejercicios/resultados/fundamentos/README.md)
+* [Trabajos prácticos](ejercicios/consignas/fundamentos/README.md) · [Resoluciones](ejercicios/resultados/fundamentos/README.md)
 
-## Módulo 1: Introducción al pixel art
+### [PA02 — Introducción al pixel art](contenido/introduccion.md)
 * [¿Qué es el pixel art?](contenido/introduccion.md#qué-es-el-pixel-art)
 * [Historia breve](contenido/introduccion.md#historia-breve)
 * [Estilos](contenido/introduccion.md#estilos)
 * [Resolución y escala](contenido/introduccion.md#resolución-y-escala)
 * [Ventajas y desafíos](contenido/introduccion.md#ventajas-y-desafíos)
-* [Autoevaluación](contenido/introduccion.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/introduccion/README.md) · [Resoluciones](ejercicios/resultados/introduccion/README.md)
+* [Trabajos prácticos](ejercicios/consignas/introduccion/README.md) · [Resoluciones](ejercicios/resultados/introduccion/README.md)
 
-## Módulo 2: Herramientas
+### [PA03 — Herramientas](contenido/herramientas.md)
 * [Software](contenido/herramientas.md#software)
 * [Hardware](contenido/herramientas.md#hardware)
 * [Aseprite: la interfaz](contenido/herramientas.md#aseprite-la-interfaz)
@@ -59,21 +67,18 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Tilemaps en Aseprite](contenido/herramientas.md#tilemaps-en-aseprite)
 * [Exportar](contenido/herramientas.md#exportar)
 * [Línea de comandos y scripts](contenido/herramientas.md#línea-de-comandos-y-scripts)
-* [Autoevaluación](contenido/herramientas.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/herramientas/README.md) · [Resoluciones](ejercicios/resultados/herramientas/README.md)
+* [Trabajos prácticos](ejercicios/consignas/herramientas/README.md) · [Resoluciones](ejercicios/resultados/herramientas/README.md)
 
-## Módulo 3: Líneas y formas
+### [PA04 — Líneas y formas](contenido/lineas-formas.md)
 * [El píxel como unidad](contenido/lineas-formas.md#el-píxel-como-unidad)
 * [Pixel perfect](contenido/lineas-formas.md#pixel-perfect)
 * [Jaggies](contenido/lineas-formas.md#jaggies)
 * [Curvas](contenido/lineas-formas.md#curvas)
 * [Contornos (outlines)](contenido/lineas-formas.md#contornos-outlines)
 * [Clusters](contenido/lineas-formas.md#clusters)
-* [Errores comunes](contenido/lineas-formas.md#errores-comunes)
-* [Autoevaluación](contenido/lineas-formas.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/lineas/README.md) · [Resoluciones](ejercicios/resultados/lineas/README.md)
+* [Trabajos prácticos](ejercicios/consignas/lineas/README.md) · [Resoluciones](ejercicios/resultados/lineas/README.md)
 
-## Módulo 4: Color y paletas
+### [PA05 — Color y paletas](contenido/color.md)
 * [Modelos de color](contenido/color.md#modelos-de-color)
 * [Rampas de color](contenido/color.md#rampas-de-color)
 * [Paletas limitadas](contenido/color.md#paletas-limitadas)
@@ -81,10 +86,9 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [El color en contexto](contenido/color.md#el-color-en-contexto)
 * [Color para videojuegos](contenido/color.md#color-para-videojuegos)
 * [Paletas y variantes (palette swap)](contenido/color.md#paletas-y-variantes-palette-swap)
-* [Autoevaluación](contenido/color.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/color/README.md) · [Resoluciones](ejercicios/resultados/color/README.md)
+* [Trabajos prácticos](ejercicios/consignas/color/README.md) · [Resoluciones](ejercicios/resultados/color/README.md)
 
-## Módulo 5: Luz, volumen y texturas
+### [PA06 — Luz, volumen y texturas](contenido/luz-volumen.md)
 * [Sombrear con una fuente de luz](contenido/luz-volumen.md#sombrear-con-una-fuente-de-luz)
 * [Pillow shading](contenido/luz-volumen.md#pillow-shading)
 * [Banding](contenido/luz-volumen.md#banding)
@@ -93,10 +97,11 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Dithering](contenido/luz-volumen.md#dithering)
 * [Anti-aliasing manual](contenido/luz-volumen.md#anti-aliasing-manual)
 * [Sub-píxeles](contenido/luz-volumen.md#sub-píxeles)
-* [Autoevaluación](contenido/luz-volumen.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/luz/README.md) · [Resoluciones](ejercicios/resultados/luz/README.md)
+* [Trabajos prácticos](ejercicios/consignas/luz/README.md) · [Resoluciones](ejercicios/resultados/luz/README.md)
 
-## Módulo 6: Sprites y personajes
+## Nivel 2 — Desarrollo de competencias
+
+### [PA07 — Sprites y personajes](contenido/sprites-personajes.md)
 * [¿Qué es un sprite?](contenido/sprites-personajes.md#qué-es-un-sprite)
 * [Elegir el tamaño](contenido/sprites-personajes.md#elegir-el-tamaño)
 * [Legibilidad y silueta](contenido/sprites-personajes.md#legibilidad-y-silueta)
@@ -105,10 +110,9 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Construir un sprite paso a paso](contenido/sprites-personajes.md#construir-un-sprite-paso-a-paso)
 * [Expresión facial en pocos píxeles](contenido/sprites-personajes.md#expresión-facial-en-pocos-píxeles)
 * [Ítems, armas e íconos](contenido/sprites-personajes.md#ítems-armas-e-íconos)
-* [Autoevaluación](contenido/sprites-personajes.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/sprites/README.md) · [Resoluciones](ejercicios/resultados/sprites/README.md)
+* [Trabajos prácticos](ejercicios/consignas/sprites/README.md) · [Resoluciones](ejercicios/resultados/sprites/README.md)
 
-## Módulo 7: Animación
+### [PA08 — Animación](contenido/animacion.md)
 * [Conceptos básicos](contenido/animacion.md#conceptos-básicos)
 * [Los 12 principios aplicados al pixel art](contenido/animacion.md#los-12-principios-aplicados-al-pixel-art)
 * [Squash and stretch](contenido/animacion.md#squash-and-stretch)
@@ -120,18 +124,16 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Animación secundaria](contenido/animacion.md#animación-secundaria)
 * [Organizar animaciones en Aseprite](contenido/animacion.md#organizar-animaciones-en-aseprite)
 * [Lista de animaciones de un personaje de plataformas](contenido/animacion.md#lista-de-animaciones-de-un-personaje-de-plataformas)
-* [Autoevaluación](contenido/animacion.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/animacion/README.md) · [Resoluciones](ejercicios/resultados/animacion/README.md)
+* [Trabajos prácticos](ejercicios/consignas/animacion/README.md) · [Resoluciones](ejercicios/resultados/animacion/README.md)
 
-## Módulo 8: Efectos visuales (VFX)
+### [PA09 — Efectos visuales (VFX)](contenido/vfx.md)
 * [El rol de los efectos](contenido/vfx.md#el-rol-de-los-efectos)
 * [Estructura de un efecto](contenido/vfx.md#estructura-de-un-efecto)
 * [Efectos fundamentales](contenido/vfx.md#efectos-fundamentales)
 * [Herramientas complementarias del motor](contenido/vfx.md#herramientas-complementarias-del-motor)
-* [Autoevaluación](contenido/vfx.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/vfx/README.md) · [Resoluciones](ejercicios/resultados/vfx/README.md)
+* [Trabajos prácticos](ejercicios/consignas/vfx/README.md) · [Resoluciones](ejercicios/resultados/vfx/README.md)
 
-## Módulo 9: Tilesets y entornos
+### [PA10 — Tilesets y entornos](contenido/tilesets-entornos.md)
 * [¿Qué es un tileset?](contenido/tilesets-entornos.md#qué-es-un-tileset)
 * [Tamaño de tile](contenido/tilesets-entornos.md#tamaño-de-tile)
 * [Tiles que se repiten sin costuras (seamless)](contenido/tilesets-entornos.md#tiles-que-se-repiten-sin-costuras-seamless)
@@ -141,29 +143,28 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Legibilidad del nivel](contenido/tilesets-entornos.md#legibilidad-del-nivel)
 * [Decoración y props](contenido/tilesets-entornos.md#decoración-y-props)
 * [Iluminación y atmósfera](contenido/tilesets-entornos.md#iluminación-y-atmósfera)
-* [Autoevaluación](contenido/tilesets-entornos.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/tiles/README.md) · [Resoluciones](ejercicios/resultados/tiles/README.md)
+* [Trabajos prácticos](ejercicios/consignas/tiles/README.md) · [Resoluciones](ejercicios/resultados/tiles/README.md)
 
-## Módulo 10: Perspectivas y proyecciones
+### [PA11 — Perspectivas y proyecciones](contenido/perspectivas.md)
 * [Proyecciones en juegos 2D](contenido/perspectivas.md#proyecciones-en-juegos-2d)
 * [Vista lateral](contenido/perspectivas.md#vista-lateral)
 * [Vista 3/4 (top-down RPG)](contenido/perspectivas.md#vista-34-top-down-rpg)
 * [Isométrico](contenido/perspectivas.md#isométrico)
 * [Perspectiva "falsa" y trucos](contenido/perspectivas.md#perspectiva-falsa-y-trucos)
-* [Autoevaluación](contenido/perspectivas.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/perspectivas/README.md) · [Resoluciones](ejercicios/resultados/perspectivas/README.md)
+* [Trabajos prácticos](ejercicios/consignas/perspectivas/README.md) · [Resoluciones](ejercicios/resultados/perspectivas/README.md)
 
-## Módulo 11: Interfaz y tipografía pixel
+### [PA12 — Interfaz y tipografía pixel](contenido/ui-tipografia.md)
 * [La UI en pixel art](contenido/ui-tipografia.md#la-ui-en-pixel-art)
 * [Paneles y 9-slice](contenido/ui-tipografia.md#paneles-y-9-slice)
 * [Íconos](contenido/ui-tipografia.md#íconos)
 * [Tipografía pixel (bitmap fonts)](contenido/ui-tipografia.md#tipografía-pixel-bitmap-fonts)
 * [Diálogos](contenido/ui-tipografia.md#diálogos)
 * [Cursores y feedback](contenido/ui-tipografia.md#cursores-y-feedback)
-* [Autoevaluación](contenido/ui-tipografia.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/ui/README.md) · [Resoluciones](ejercicios/resultados/ui/README.md)
+* [Trabajos prácticos](ejercicios/consignas/ui/README.md) · [Resoluciones](ejercicios/resultados/ui/README.md)
 
-## Módulo 12: Integración en motores
+## Nivel 3 — Producción
+
+### [PA13 — Integración en motores](contenido/motores.md)
 * [Principios](contenido/motores.md#principios)
 * [Unity](contenido/motores.md#unity)
 * [Godot 4](contenido/motores.md#godot-4)
@@ -171,10 +172,9 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Movimiento y cámara](contenido/motores.md#movimiento-y-cámara)
 * [Shaders útiles](contenido/motores.md#shaders-útiles)
 * [Luces 2D y normal maps](contenido/motores.md#luces-2d-y-normal-maps)
-* [Autoevaluación](contenido/motores.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/motores/README.md) · [Resoluciones](ejercicios/resultados/motores/README.md)
+* [Trabajos prácticos](ejercicios/consignas/motores/README.md) · [Resoluciones](ejercicios/resultados/motores/README.md)
 
-## Módulo 13: Producción y pipeline
+### [PA14 — Producción y pipeline](contenido/pipeline.md)
 * [La guía de estilo (art bible)](contenido/pipeline.md#la-guía-de-estilo-art-bible)
 * [Nomenclatura y carpetas](contenido/pipeline.md#nomenclatura-y-carpetas)
 * [Sprite sheets y atlas](contenido/pipeline.md#sprite-sheets-y-atlas)
@@ -182,10 +182,9 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Control de versiones](contenido/pipeline.md#control-de-versiones)
 * [Flujo de trabajo en equipo](contenido/pipeline.md#flujo-de-trabajo-en-equipo)
 * [Estimación de tiempos](contenido/pipeline.md#estimación-de-tiempos)
-* [Autoevaluación](contenido/pipeline.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/pipeline/README.md) · [Resoluciones](ejercicios/resultados/pipeline/README.md)
+* [Trabajos prácticos](ejercicios/consignas/pipeline/README.md) · [Resoluciones](ejercicios/resultados/pipeline/README.md)
 
-## Módulo 14: Especialidades y estilos avanzados
+### [PA15 — Especialidades y estilos avanzados](contenido/especialidades.md)
 * [Retratos](contenido/especialidades.md#retratos)
 * [Ilustración y key art en pixel art](contenido/especialidades.md#ilustración-y-key-art-en-pixel-art)
 * [Hi-bit y pixel art moderno](contenido/especialidades.md#hi-bit-y-pixel-art-moderno)
@@ -194,28 +193,30 @@ ENTREGAS.md                cómo entregar tus ejercicios
 * [Pixel art con restricciones reales de hardware](contenido/especialidades.md#pixel-art-con-restricciones-reales-de-hardware)
 * [Isométrico avanzado](contenido/especialidades.md#isométrico-avanzado)
 * [Animación de personajes grandes](contenido/especialidades.md#animación-de-personajes-grandes)
-* [Autoevaluación](contenido/especialidades.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/especialidades/README.md) · [Resoluciones](ejercicios/resultados/especialidades/README.md)
+* [Trabajos prácticos](ejercicios/consignas/especialidades/README.md) · [Resoluciones](ejercicios/resultados/especialidades/README.md)
 
-## Módulo 15: Industria, portfolio y trabajo profesional
+### [PA16 — Industria, portfolio y trabajo profesional](contenido/industria.md)
 * [Roles](contenido/industria.md#roles)
 * [Portfolio](contenido/industria.md#portfolio)
 * [Game jams](contenido/industria.md#game-jams)
 * [Freelance y comisiones](contenido/industria.md#freelance-y-comisiones)
 * [Licencias y propiedad intelectual](contenido/industria.md#licencias-y-propiedad-intelectual)
 * [Trabajar en un estudio](contenido/industria.md#trabajar-en-un-estudio)
-* [Autoevaluación](contenido/industria.md#autoevaluación)
-* [Ejercicios](ejercicios/consignas/industria/README.md) · [Resoluciones](ejercicios/resultados/industria/README.md)
+* [Trabajos prácticos](ejercicios/consignas/industria/README.md) · [Resoluciones](ejercicios/resultados/industria/README.md)
 
-## Módulo 16: Proyecto integrador
-* [Parte 1: el juego en una imagen (mockup)](contenido/trabajo-integrador.md#parte-1-el-juego-en-una-imagen-mockup)
-* [Parte 2: producción del vertical slice](contenido/trabajo-integrador.md#parte-2-producción-del-vertical-slice)
+## Nivel 4 — Profesionalización
+
+### [PA17 — Proyecto integrador](contenido/trabajo-integrador.md)
+* [Proyectos de nivel previos](contenido/trabajo-integrador.md#proyectos-de-nivel-previos)
+* [Defensa ante el comité](contenido/trabajo-integrador.md#defensa-ante-el-comité)
 * [Postmortem](contenido/trabajo-integrador.md#postmortem)
 * [Seminarios](contenido/trabajo-integrador.md#seminarios)
 * [Salida laboral y portfolio](contenido/trabajo-integrador.md#salida-laboral-y-portfolio)
 
 ## Anexos
+* [Plan de estudios y correlatividades](contenido/plan-de-estudios.md)
 * [Cronograma clase por clase](contenido/cronograma.md)
 * [Evaluación y rúbricas](contenido/evaluacion.md)
 * [Glosario](contenido/glosario.md)
 * [Bibliografía y recursos](contenido/bibliografia.md)
+* [Plantillas](plantillas/README.md)

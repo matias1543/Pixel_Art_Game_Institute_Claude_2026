@@ -8,3 +8,9 @@ Para cada uno, en `ej1.md`:
 * Cantidad aproximada de colores
 * Tipo de contorno
 * Qué hace que el estilo sea reconocible
+
+---
+
+**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
+**Criterios de evaluación:** los de la materia (PA02) y las [rúbricas](../../../contenido/evaluacion.md).
+**Resolución de referencia:** [ver](../../resultados/introduccion/ej1/README.md) — modo examen: intentalo antes.

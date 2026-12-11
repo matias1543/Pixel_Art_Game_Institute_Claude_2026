@@ -1,4 +1,16 @@
-# Animación
+# PA08 — Animación
+
+> **Departamento:** Animación y Arte Técnico · **Profesor responsable:** Profesor de Animación 2D · **Clases:** 6 · **Correlativas:** PA07
+>
+> **Objetivos de aprendizaje**
+> * Aplicar los 12 principios de la animación al cuadro por cuadro
+> * Animar ciclos (idle, caminata, carrera) y acciones (salto, ataque, daño, muerte)
+> * Controlar el timing por cuadro
+> * Organizar animaciones para el motor
+>
+> **Conocimientos previos:** PA07
+>
+> **Nota para tu perfil:** La animación también es diseño: una anticipación de 300 ms puede arruinar el control (ver Game Design GD06, game feel). Probá las animaciones **en el juego**, no solo en Aseprite
 
 ## Conceptos básicos
 
@@ -113,7 +125,24 @@
 | Muerte | 6–12 |
 | Agacharse, trepar, deslizarse, dash… | según el diseño |
 
-## Videos y lecturas
+## Errores frecuentes
+* Timing uniforme en todos los cuadros
+* El personaje "tiembla" o cambia de volumen entre cuadros
+* Anticipaciones largas que retrasan el control del jugador
+* Animar detalles antes de que funcionen las poses clave
+
+## Actividades prácticas
+* [Ejercicios de PA08](../ejercicios/consignas/animacion/README.md) · [Resoluciones](../ejercicios/resultados/animacion/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Poses clave legibles
+* Timing que transmite peso e intención
+* Loops limpios
+* Tags y duraciones listos para el motor
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * Libro: *The Animator's Survival Kit* — Richard Williams
 * Libro: *The Illusion of Life: Disney Animation* — Frank Thomas & Ollie Johnston
 * [Pedro Medeiros (Saint11) — tutoriales de animación](https://saint11.art/blog/pixel-art-tutorials/)

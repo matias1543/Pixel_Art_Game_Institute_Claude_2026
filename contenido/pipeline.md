@@ -1,4 +1,14 @@
-# Producción y pipeline
+# PA14 — Producción y pipeline
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Dirección de Arte (con el Departamento de Producción y Gestión) · **Clases:** 2 · **Correlativas:** PA13
+>
+> **Objetivos de aprendizaje**
+> * Escribir una guía de estilo que mantenga la coherencia
+> * Organizar archivos, nomenclatura y exportación
+> * Automatizar tareas repetitivas
+> * Estimar el trabajo de arte
+>
+> **Conocimientos previos:** PA13
 
 ## La guía de estilo (art bible)
 
@@ -136,7 +146,23 @@ app.refresh()
 
 * Sumar siempre **revisiones e integración** (30–50 % extra)
 
-## Videos y lecturas
+## Errores frecuentes
+* Guía de estilo genérica sin números ni ejemplos
+* Exportar a mano cientos de archivos
+* Estimar sin contar revisiones e integración
+* Varias personas editando el mismo archivo binario
+
+## Actividades prácticas
+* [Ejercicios de PA14](../ejercicios/consignas/pipeline/README.md) · [Resoluciones](../ejercicios/resultados/pipeline/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Guía de estilo usable por otra persona
+* Pipeline reproducible
+* Lista de assets con estimación realista
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Aseprite — CLI](https://www.aseprite.org/docs/cli/)
 * [Aseprite — API de scripting en Lua](https://www.aseprite.org/api/)
 * [TexturePacker](https://www.codeandweb.com/texturepacker)

@@ -1,4 +1,4 @@
-# Ejercicios — Luz, volumen y texturas
+# Ejercicios — PA06 Luz, volumen y texturas
 
 * [Ejercicio 1: Pillow vs. luz](ej1.md)
 * [Ejercicio 2: Materiales](ej2.md)

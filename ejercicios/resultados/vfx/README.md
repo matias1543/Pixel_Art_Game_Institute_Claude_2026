@@ -1,4 +1,4 @@
-# Resoluciones — Efectos visuales
+# Resoluciones — PA09 Efectos visuales
 
 * [Ejercicio 1: Impacto y polvo](ej1/README.md)
 * [Ejercicio 2: Fuego y humo](ej2/README.md)

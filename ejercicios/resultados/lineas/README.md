@@ -1,4 +1,4 @@
-# Resoluciones — Líneas y formas
+# Resoluciones — PA04 Líneas y formas
 
 * [Ejercicio 1: Pendientes limpias](ej1/README.md)
 * [Ejercicio 2: Curvas y círculos](ej2/README.md)

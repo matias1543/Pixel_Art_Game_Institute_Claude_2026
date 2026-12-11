@@ -1,4 +1,14 @@
-# Líneas y formas
+# PA04 — Líneas y formas
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Pixel Art · **Clases:** 2 · **Correlativas:** PA01, PA03
+>
+> **Objetivos de aprendizaje**
+> * Dibujar líneas y curvas limpias en la grilla
+> * Elegir tipos de contorno según el objetivo
+> * Leer y construir imágenes por clusters
+> * Detectar y corregir errores de píxel
+>
+> **Conocimientos previos:** PA01, PA03
 
 ## El píxel como unidad
 
@@ -69,7 +79,7 @@
   * Evitar clusters de tamaño y forma **todos iguales** (se ve como ruido o patrón mecánico)
 * **Píxeles huérfanos** (*orphan pixels*): un píxel solo de un color, sin vecinos iguales. Casi siempre es ruido; usarlos solo como brillos o detalles deliberados
 
-## Errores comunes
+## Errores frecuentes
 
 * **Pillow shading**: sombrear desde el borde hacia el centro, sin una fuente de luz (ver [Luz, volumen y texturas](luz-volumen.md#pillow-shading))
 * **Banding**: líneas de color paralelas del mismo ancho que siguen el contorno y forman "escalones" visibles
@@ -77,7 +87,18 @@
 * **Contornos dobles** y grosores inconsistentes
 * **Detalle sin jerarquía**: todo igual de detallado
 
-## Videos y lecturas
+## Actividades prácticas
+* [Ejercicios de PA04](../ejercicios/consignas/lineas/README.md) · [Resoluciones](../ejercicios/resultados/lineas/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Líneas sin dobles ni jaggies no intencionales
+* Curvas con progresión de segmentos
+* Contornos coherentes con el estilo elegido
+* Clusters intencionales, sin píxeles huérfanos
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Pedro Medeiros (Saint11) — tutoriales sobre líneas y curvas](https://saint11.art/blog/pixel-art-tutorials/)
 * [Lospec — Pixel Art Tutorials (filtrar por "lines")](https://lospec.com/pixel-art-tutorials)
 * Libro: *Pixel Logic* — Michael Azzi (capítulos de líneas, jaggies y clusters)

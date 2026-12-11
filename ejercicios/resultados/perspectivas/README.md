@@ -1,4 +1,4 @@
-# Resoluciones — Perspectivas y proyecciones
+# Resoluciones — PA11 Perspectivas y proyecciones
 
 * [Ejercicio 1: Personaje 3/4 en 4 direcciones](ej1/README.md)
 * [Ejercicio 2: Habitación 3/4](ej2/README.md)

@@ -1,4 +1,4 @@
-# Resoluciones — Color y paletas
+# Resoluciones — PA05 Color y paletas
 
 * [Ejercicio 1: Rampas con hue shift](ej1/README.md)
 * [Ejercicio 2: Paleta de 16 colores](ej2/README.md)

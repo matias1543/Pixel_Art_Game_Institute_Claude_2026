@@ -1,4 +1,4 @@
-# Resoluciones — Sprites y personajes
+# Resoluciones — PA07 Sprites y personajes
 
 * [Ejercicio 1: Del boceto al sprite](ej1/README.md)
 * [Ejercicio 2: Escalas](ej2/README.md)

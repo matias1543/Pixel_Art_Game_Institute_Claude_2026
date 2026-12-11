@@ -1,4 +1,4 @@
-# Ejercicios — Tilesets y entornos
+# Ejercicios — PA10 Tilesets y entornos
 
 * [Ejercicio 1: Tile seamless](ej1.md)
 * [Ejercicio 2: Plataforma 3x3](ej2.md)

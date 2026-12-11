@@ -1,4 +1,4 @@
-# Resoluciones — Animación
+# Resoluciones — PA08 Animación
 
 * [Ejercicio 1: Pelota](ej1/README.md)
 * [Ejercicio 2: Idle](ej2/README.md)

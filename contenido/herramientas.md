@@ -1,4 +1,15 @@
-# Herramientas
+# PA03 — Herramientas
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Pixel Art · **Clases:** 2 · **Correlativas:** PA02
+>
+> **Objetivos de aprendizaje**
+> * Configurar Aseprite (o Pixelorama) para trabajar con comodidad
+> * Usar capas, frames, tags, tintas y modos de color
+> * Exportar sprite sheets y usar la línea de comandos
+>
+> **Conocimientos previos:** PA02
+>
+> **Nota para tu perfil:** La línea de comandos y los scripts de Lua van a resultarte naturales. Usalos para **eliminar trabajo repetitivo**, no para reemplazar la práctica de dibujo. Aprender Aseprite no es aprender pixel art
 
 ## Software
 
@@ -105,7 +116,21 @@ aseprite -b heroe.aseprite --scale 4 --save-as heroe_x4.gif
 
 * **Scripts en Lua** (*File > Scripts*): automatizan tareas repetitivas (generar rampas, exportar todo un proyecto, renombrar capas). Ejemplo en [Producción y pipeline](pipeline.md#automatización)
 
-## Videos y lecturas
+## Errores frecuentes
+* Trabajar siempre con zoom y nunca mirar el preview al 100 %
+* Usar herramientas de selección y transformación (rotar, escalar) que destruyen los píxeles
+* Aprender atajos y scripts antes de aprender a dibujar
+
+## Actividades prácticas
+* [Ejercicios de PA03](../ejercicios/consignas/herramientas/README.md) · [Resoluciones](../ejercicios/resultados/herramientas/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Configuración y organización del archivo (capas, tags, nombres)
+* Exportación correcta (1x para el motor, ampliado con escala entera para mostrar)
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [Aseprite — documentación oficial](https://www.aseprite.org/docs/)
 * [Aseprite — referencia de la CLI](https://www.aseprite.org/docs/cli/)
 * [Aseprite — API de scripting](https://www.aseprite.org/api/)

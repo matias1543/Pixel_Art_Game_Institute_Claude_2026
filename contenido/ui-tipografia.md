@@ -1,4 +1,13 @@
-# Interfaz (UI) y tipografía pixel
+# PA12 — Interfaz (UI) y tipografía pixel
+
+> **Departamento:** Arte y Dirección Visual · **Profesor responsable:** Profesor de Arte 2D (interfaz) · **Clases:** 2 · **Correlativas:** PA05
+>
+> **Objetivos de aprendizaje**
+> * Diseñar HUD, paneles e íconos legibles
+> * Usar 9-slice
+> * Diseñar o elegir una fuente pixel adecuada
+>
+> **Conocimientos previos:** PA05; se recomienda cursar en paralelo Game Design GD15 (UX)
 
 ## La UI en pixel art
 
@@ -53,7 +62,23 @@
 * Feedback de botones: presionado (1 px más abajo, más oscuro), resaltado, deshabilitado
 * Animaciones cortas en la UI (aparecer, desaparecer, selección) dan "juice"
 
-## Videos y lecturas
+## Errores frecuentes
+* HUD que compite con el juego
+* Fuentes ilegibles a tamaño real
+* Fuentes sin caracteres del español
+* Íconos que dependen solo del color
+
+## Actividades prácticas
+* [Ejercicios de PA12](../ejercicios/consignas/ui/README.md) · [Resoluciones](../ejercicios/resultados/ui/README.md) (modo examen: intentá primero)
+* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
+
+## Criterios de evaluación
+* Legibilidad desde el jugador, no solo estética
+* Familia visual coherente
+* Fuente completa y probada con texto real
+* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
+
+## Bibliografía y material complementario
 * [BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/)
 * [Game UI Database](https://www.gameuidatabase.com/) (referencias de interfaces de juegos)
 * [Godot — NinePatchRect](https://docs.godotengine.org/en/stable/classes/class_ninepatchrect.html)

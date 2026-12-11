@@ -1,4 +1,4 @@
-# Resoluciones — Luz, volumen y texturas
+# Resoluciones — PA06 Luz, volumen y texturas
 
 * [Ejercicio 1: Pillow vs. luz](ej1/README.md)
 * [Ejercicio 2: Materiales](ej2/README.md)

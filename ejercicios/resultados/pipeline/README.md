@@ -1,4 +1,4 @@
-# Resoluciones — Producción y pipeline
+# Resoluciones — PA14 Producción y pipeline
 
 * [Ejercicio 1: Guía de estilo](ej1/README.md)
 * [Ejercicio 2: Exportación automática](ej2/README.md)

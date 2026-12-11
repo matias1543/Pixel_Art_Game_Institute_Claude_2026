@@ -24,4 +24,6 @@ entregas/
 * Los videos de pruebas en el motor: subilos a YouTube (no listado) o Drive y pegá el link en el `README.md`
 * No subas proyectos completos de Unity/Godot acá: dejá el link a tu repositorio del proyecto
 * Los archivos pesados van con Git LFS (ya configurado en `.gitattributes`)
-* Las resoluciones de referencia están en `ejercicios/resultados/`: intentá resolver cada ejercicio antes de mirarlas
+* Cada entrega lleva una [autocrítica](plantillas/autocritica.md)
+* Actualizá tu [registro de progreso](plantillas/registro-progreso.md) al terminar cada materia
+* **Modo examen:** las resoluciones están en `ejercicios/resultados/`. Intentá cada ejercicio antes de mirarlas
