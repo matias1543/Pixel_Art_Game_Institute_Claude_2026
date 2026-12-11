@@ -1,0 +1,120 @@
+# Herramientas
+
+## Software
+
+| Programa | Precio | Fortalezas |
+|---|---|---|
+| **Aseprite** | Pago (bajo costo) / código fuente disponible para compilar | El estándar de la industria: animación, capas, tags, paletas, tilemaps, scripting en Lua, exportación de sprite sheets |
+| **LibreSprite** | Gratis | Fork libre de una versión antigua de Aseprite |
+| **Pixelorama** | Gratis, open source | Hecho en Godot, animación, capas, tilemaps; corre también en navegador |
+| **Pyxel Edit** | Pago | Muy bueno para **tilesets** (edición en vivo de tiles repetidos) |
+| **Photoshop / Krita / GIMP** | Varios | Usables configurando lápiz sin anti-aliasing y escalado por vecino más cercano |
+| **Piskel** | Gratis, en navegador | Rápido para aprender y prototipar |
+| **Tiled / LDtk** | Gratis | **Editores de niveles** con tilesets (no de dibujo) |
+
+* En esta carrera usamos **Aseprite** como herramienta principal (todo lo visto se puede hacer en Pixelorama)
+
+## Hardware
+
+* **Mouse**: suficiente y, para muchos artistas, preferido para pixel art (precisión de clic)
+* **Tableta gráfica**: útil para bocetar y para pixel art de alta resolución o "pintado"
+* **Monitor**: calibrado lo mejor posible; revisar el trabajo también en pantallas de celular y TV
+* **Atajos**: un teclado con atajos personalizados (o un macro pad) acelera muchísimo
+
+## Aseprite: la interfaz
+
+* **Canvas**: el lienzo. Zoom con la rueda; activar la **grilla de píxeles** (*View > Pixel Grid*) y una **grilla de tiles** (*View > Grid*, configurable en *View > Grid Settings*)
+* **Paleta**: los colores del archivo. Se puede cargar, guardar y ordenar
+* **Timeline** (`Tab` la muestra/oculta): **capas** (filas) y **frames** (columnas)
+* **Barra de contexto**: opciones de la herramienta actual (tamaño, tinta, *Pixel-perfect*)
+* **Preview** (*View > Preview*, o `F7`): una ventana chica con la imagen al 100 %. **Dejala siempre abierta**: es como la ve el jugador
+
+## Aseprite: herramientas y atajos esenciales
+
+| Atajo | Herramienta / acción |
+|---|---|
+| `B` | Lápiz (*Pencil*) |
+| `E` | Goma |
+| `G` | Bote de pintura (*Paint Bucket*) — desactivar *Contiguous* para reemplazar un color en toda la imagen |
+| `I` o `Alt` (mantener) | Cuentagotas |
+| `M` | Selección rectangular |
+| `V` | Mover |
+| `Shift` + clic | Línea recta desde el último punto |
+| `X` | Intercambiar color de frente y fondo |
+| `Ctrl+Z` / `Ctrl+Y` | Deshacer / rehacer |
+| `Enter` | Reproducir la animación |
+| `,` y `.` | Frame anterior / siguiente |
+| `Alt+N` | Nuevo frame |
+
+* **Pixel-perfect** (casilla en la barra del lápiz): elimina los "dobles" en las esquinas de los trazos a mano alzada. Ver [Líneas y formas](lineas-formas.md#pixel-perfect)
+* **Tintas** (*Ink*):
+  * *Simple*: pinta el color
+  * **Shading**: cada pasada mueve el color a la siguiente posición en la **rampa** seleccionada en la paleta. Ideal para sombrear
+  * *Lock Alpha*: pinta solo sobre píxeles ya pintados (no se sale del sprite)
+* **Simetría** horizontal/vertical: para personajes de frente y objetos
+* **Brushes personalizados**: seleccionar un área y `Ctrl+B` la convierte en pincel (útil para texturas y tiles)
+
+## Modos de color
+
+* **RGB**: cada píxel guarda su color. Flexible
+* **Indexed** (*Sprite > Color Mode > Indexed*): cada píxel guarda **el número del color en la paleta**. Si cambiás el color en la paleta, cambia en toda la imagen al instante
+  * Ideal para trabajar con paletas limitadas, hacer **variantes de color** (*palette swaps*) y probar paletas
+* **Grayscale**: escala de grises
+
+## Capas, frames y tags
+
+* **Capas**: separar boceto, contorno, color, sombras, efectos. Las capas se pueden agrupar
+* **Capas de referencia** (*Reference Layer*): no se exportan, sirven para calcar o tener referencias
+* **Frames**: cada cuadro de la animación, con **duración en milisegundos** individual (*Frame Properties*)
+* **Cels**: el contenido de una capa en un frame. Se pueden **vincular** (*linked cels*) para reutilizar el mismo dibujo en varios frames
+* **Tags**: nombran rangos de frames (`idle`, `walk`, `attack`). Se usan al exportar y en los motores
+* **Onion skin** (papel cebolla): muestra frames anteriores y siguientes semitransparentes
+* **Slices**: marcan zonas con nombre (útiles para 9-slice de UI y hitboxes)
+
+## Tilemaps en Aseprite
+
+* Desde la versión 1.3, Aseprite tiene **capas de tilemap** (*Layer > New > New Tilemap Layer*)
+* Se define el tamaño del tile (8, 16, 32…) y se dibuja: Aseprite detecta tiles repetidos y los guarda en un **tileset**
+* Modos: **dibujar píxeles** sobre los tiles (se actualizan todas las copias) o **colocar tiles** del tileset
+* Lo profundizamos en [Tilesets y entornos](tilesets-entornos.md)
+
+## Exportar
+
+* **File > Export Sprite Sheet** (`Ctrl+E`):
+  * *Layout*: por filas, columnas, empaquetado
+  * Separar por **tags** o por **capas**
+  * **Padding / extrude**: margen entre frames para evitar que se "contaminen" los bordes en el motor
+  * **JSON data**: archivo con la posición y duración de cada frame (lo leen motores y librerías)
+* **File > Export As**: PNG, GIF animado (para redes), secuencias de PNG
+* Exportar siempre en **escala 1x** para el motor; escalar ×N solo para mostrar en redes o portfolio
+
+## Línea de comandos y scripts
+
+* Aseprite se puede usar sin interfaz (*batch mode*) para exportar automáticamente:
+
+```bash
+# Exportar una sprite sheet con su JSON, separando por tags
+aseprite -b heroe.aseprite \
+  --sheet heroe_sheet.png --sheet-type packed \
+  --data heroe_sheet.json --format json-array \
+  --list-tags --split-tags
+
+# Exportar una versión ampliada x4 para redes
+aseprite -b heroe.aseprite --scale 4 --save-as heroe_x4.gif
+```
+
+* **Scripts en Lua** (*File > Scripts*): automatizan tareas repetitivas (generar rampas, exportar todo un proyecto, renombrar capas). Ejemplo en [Producción y pipeline](pipeline.md#automatización)
+
+## Videos y lecturas
+* [Aseprite — documentación oficial](https://www.aseprite.org/docs/)
+* [Aseprite — referencia de la CLI](https://www.aseprite.org/docs/cli/)
+* [Aseprite — API de scripting](https://www.aseprite.org/api/)
+* [Pixelorama](https://orama-interactive.itch.io/pixelorama)
+* [LDtk](https://ldtk.io/) y [Tiled](https://www.mapeditor.org/)
+
+## Autoevaluación
+1. ¿Para qué sirve la casilla *Pixel-perfect* del lápiz?
+2. ¿Qué ventaja tiene trabajar en modo de color *Indexed*?
+3. ¿Qué es un tag y para qué se usa al exportar?
+4. ¿Por qué conviene dejar siempre abierta la ventana de preview?
+5. Escribí el comando de Aseprite para exportar un archivo como sprite sheet con JSON.

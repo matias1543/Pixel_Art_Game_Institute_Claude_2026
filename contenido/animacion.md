@@ -1,0 +1,127 @@
+# Animación
+
+## Conceptos básicos
+
+* Animar en pixel art es dibujar **cuadro por cuadro** (*frame by frame*)
+* **Frame**: cada dibujo. **Timing**: cuánto dura cada uno (en ms en Aseprite)
+* Referencias de velocidad:
+  * 12 fps (≈ 83 ms por frame) = animación "en dos" del cine de animación clásico
+  * La mayoría de los juegos usa **duraciones variables por frame** (60–200 ms), no una frecuencia fija
+* **Key frames** (poses clave), **breakdowns** (poses intermedias que definen el arco) e **in-betweens** (intermedios)
+* Menos frames bien elegidos > muchos frames sin intención
+
+## Los 12 principios aplicados al pixel art
+
+| Principio | En pixel art |
+|---|---|
+| **Squash & stretch** (aplastar y estirar) | Aplastar en el impacto, estirar en la velocidad. Mantener el volumen |
+| **Anticipación** | Un frame en dirección contraria antes de la acción (agacharse antes de saltar) |
+| **Puesta en escena** | La pose tiene que leerse en silueta |
+| **Pose a pose / directo** | En juegos casi siempre pose a pose (key frames primero) |
+| **Acción continuada y superpuesta** | Pelo, capa, cola y ropa llegan **después** que el cuerpo (secondary motion) |
+| **Aceleración y desaceleración** (*ease in/out*) | Frames más juntos (o más duración) cerca de las poses extremas |
+| **Arcos** | Las partes se mueven en curvas, no en línea recta |
+| **Acción secundaria** | Detalles que acompañan: parpadeo, respiración, polvo al aterrizar |
+| **Timing** | Duración de cada frame: define peso y personalidad |
+| **Exageración** | Imprescindible con pocos píxeles |
+| **Dibujo sólido** | El volumen se mantiene entre frames (no "temblar") |
+| **Atractivo** (*appeal*) | Personalidad en cada animación |
+
+## Squash and stretch
+
+![Pelota con squash and stretch](../assets/animacion/pelota_squash.gif)
+
+![Frames de la pelota](../assets/animacion/pelota_frames.png)
+
+* Cuadros más **espaciados** = más velocidad (la pelota cae acelerando)
+* Frame de **impacto** aplastado y con un poco más de duración
+* El rebote sale **estirado** y desacelera hacia arriba
+
+## Ciclo idle
+
+* La animación de "quieto". Es la que más se ve en todo el juego
+* 2 a 6 frames: respiración, balanceo leve, parpadeo ocasional, movimiento de pelo/capa
+* El movimiento puede ser de **1 píxel**: subir el torso y la cabeza 1 px, y dejar los pies fijos
+
+![Slime idle](../assets/animacion/slime_idle.gif)
+
+![Frames del slime](../assets/animacion/slime_frames.png)
+
+## Ciclo de caminata
+
+* Poses clave de un paso (lateral):
+  1. **Contacto**: piernas abiertas, talón adelantado tocando el piso
+  2. **Bajada** (*down*): el cuerpo baja, absorbe el peso
+  3. **Paso / cruce** (*passing*): la pierna de atrás pasa al lado de la de apoyo
+  4. **Subida** (*up*): el cuerpo en su punto más alto, empujando
+* Ciclos comunes: **4 frames** (contacto, paso, contacto, paso), **6 frames** u **8 frames** (los dos pasos completos con bajada y subida)
+* Los **brazos** van en oposición a las piernas
+* La **cabeza** sube y baja 1 px siguiendo el cuerpo
+* En perspectiva top-down se necesitan **4 u 8 direcciones** (o 3 dibujadas + espejo)
+
+## Correr y saltar
+
+* **Correr**: inclinación hacia adelante, fase en el aire (ningún pie en el piso), brazos más activos. 6–8 frames típicos
+* **Salto**: separar en partes que el código encadena:
+  * Anticipación (agacharse)
+  * Despegue
+  * Subida (puede ser 1 frame que se mantiene)
+  * Ápice (punto más alto, a veces un frame especial)
+  * Caída
+  * Aterrizaje (squash + polvo)
+
+## Ataques e impactos
+
+* Estructura de un ataque: **anticipación → acción → impacto → recuperación**
+* La **anticipación** tiene que leerse pero no ser tan larga que el control se sienta lento (en ataques del jugador suele ser muy breve)
+* **Smear frames**: un frame con la forma estirada/borroneada que sugiere velocidad (el arma deja una estela)
+* **Frame de impacto**: mantener 1–2 frames más (+ el efecto de *hit stop* que congela el juego unos milisegundos, implementado en código)
+* **Hit / daño**: retroceso, parpadeo blanco (*hit flash*, en shader), sacudida
+* **Muerte**: más larga, con caída, desintegración o efecto
+
+## Animación sub-píxel
+
+* Cuando el movimiento es menor que un píxel (respiración muy sutil, un ojo que se mueve), se **desplaza el color** en lugar del píxel
+* Ejemplo: un borde que pasa de oscuro → medio → claro en 3 frames da la sensación de que se movió medio píxel
+* Se usa en idles, en movimientos lentos y para suavizar animaciones con pocos frames
+
+## Animación secundaria
+
+* Partes que reaccionan al movimiento principal: pelo, bufanda, capa, cola, orejas, armas colgando, ropa
+* Llegan **tarde** (*drag*) y **se pasan** (*overshoot*) antes de asentarse
+* Agregan muchísima vida con poco trabajo extra
+
+## Organizar animaciones en Aseprite
+
+* Un archivo por personaje con **tags** por animación (`idle`, `walk`, `run`, `jump_up`, `jump_fall`, `attack`, `hurt`, `death`)
+* Tipos de tag: *forward*, *reverse*, *ping-pong*
+* **Onion skin** activado para ver frames vecinos
+* **Linked cels** para partes que no cambian
+* Capas separadas para el personaje y los efectos (se exportan juntos o por separado)
+
+## Lista de animaciones de un personaje de plataformas
+
+| Animación | Frames típicos |
+|---|---|
+| Idle | 4–6 |
+| Caminar | 6–8 |
+| Correr | 6–8 |
+| Salto (subida / ápice / caída) | 1–2 cada uno |
+| Aterrizar | 2–3 |
+| Ataque | 4–8 |
+| Recibir daño | 2–3 |
+| Muerte | 6–12 |
+| Agacharse, trepar, deslizarse, dash… | según el diseño |
+
+## Videos y lecturas
+* Libro: *The Animator's Survival Kit* — Richard Williams
+* Libro: *The Illusion of Life: Disney Animation* — Frank Thomas & Ollie Johnston
+* [Pedro Medeiros (Saint11) — tutoriales de animación](https://saint11.art/blog/pixel-art-tutorials/)
+* [Aseprite — documentación de animación y tags](https://www.aseprite.org/docs/animation/)
+
+## Autoevaluación
+1. ¿Qué diferencia hay entre key frames, breakdowns e in-betweens?
+2. Nombrá las 4 poses clave de un paso de caminata.
+3. ¿Qué es un smear frame?
+4. ¿Cómo se anima un movimiento menor a un píxel?
+5. ¿Por qué el salto se divide en varias animaciones separadas?

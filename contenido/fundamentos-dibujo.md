@@ -1,0 +1,92 @@
+# Fundamentos de dibujo para pixel art
+
+> Módulo de nivelación. El pixel art es dibujo con una restricción muy fuerte: cada píxel cuenta. Por eso los fundamentos (forma, luz, color, composición, anatomía) importan **más**, no menos. Un mal dibujo no se arregla con buenos píxeles.
+
+## Ver antes de dibujar
+
+* Dibujar es, sobre todo, **observar**: medir proporciones, ángulos, relaciones de tamaño y de valor
+* Hábitos que vamos a practicar en todo el curso:
+  * Dibujar del natural (objetos, personas, animales) aunque sea 10 minutos por día
+  * Usar **referencias** siempre: fotos propias, videos, poses, otros juegos
+  * Bocetar rápido y sucio antes de "pixelear"
+  * Mirar el trabajo **chico** (al 100 %) y **de lejos**: así lo ve el jugador
+
+## Forma y silueta
+
+* Todo objeto se puede reducir a **formas básicas**: esfera, cubo, cilindro, cono
+* La **silueta** es la forma rellena de un solo color. En juegos es lo primero que se lee: si la silueta no se entiende, el sprite no funciona
+* **Lenguaje de formas**:
+  * **Círculos**: amables, blandos, inofensivos (slimes, personajes simpáticos)
+  * **Cuadrados**: estables, fuertes, pesados (golems, tanques, tanques humanos)
+  * **Triángulos**: dinámicos, peligrosos, agresivos (enemigos, armas, villanos)
+* **Contraste de formas**: grande/chico, recto/curvo, simple/detallado. Un diseño con todo del mismo tamaño se vuelve plano
+
+## Gesto y línea de acción
+
+* El **gesto** es la idea del movimiento o la actitud en pocos trazos
+* La **línea de acción** es una curva que atraviesa el cuerpo y define la pose. Una "C" o una "S" dan energía; una línea recta vertical da rigidez
+* En pixel art, con 16 o 32 píxeles de alto, el gesto es lo único que sobrevive: **exagerar** la pose
+
+## Proporción y anatomía básica
+
+* La unidad más usada es la **cabeza**:
+  * Adulto realista: ≈ 7,5 a 8 cabezas
+  * Héroe estilizado: 8 a 9
+  * Chibi / super deformed: 2 a 3 (muy común en pixel art de 16 a 32 px)
+* Estructura simplificada: caja torácica, pelvis, columna; articulaciones como esferas; extremidades como cilindros
+* **Manos y pies**: en sprites chicos se simplifican a 1–3 píxeles, pero tienen que leerse en la pose
+* **Animales**: estudiar la estructura de patas (digitígrados, plantígrados), peso y centro de gravedad
+
+## Volumen, luz y sombra
+
+* Para que algo parezca tener volumen necesitamos **luz**. Las zonas de luz sobre una forma:
+  * **Luz directa** (highlight): donde la superficie mira a la fuente
+  * **Medios tonos**: superficie inclinada respecto de la luz
+  * **Terminador**: el borde entre luz y sombra
+  * **Sombra propia** (core shadow): la parte que no mira a la luz
+  * **Luz rebotada** (reflected light): luz que vuelve del entorno sobre la sombra (nunca más clara que la luz directa)
+  * **Sombra proyectada** (cast shadow): la que el objeto tira sobre otras superficies
+  * **Oclusión ambiental**: zonas muy oscuras donde dos superficies se tocan
+* **Una sola fuente de luz principal** por escena (al menos al aprender). Lo vemos aplicado en [Luz, volumen y texturas](luz-volumen.md)
+
+## Valor
+
+* El **valor** es qué tan claro u oscuro es un color, independientemente del tono
+* La legibilidad de una imagen depende mucho más del valor que del color
+* Ejercicio permanente: **pasar tu trabajo a escala de grises**. Si en gris no se entiende, en color tampoco
+
+## Perspectiva básica
+
+* **Línea de horizonte**: a la altura de los ojos del observador
+* **Punto de fuga**: donde convergen las líneas paralelas
+* Perspectiva de 1, 2 y 3 puntos
+* En juegos 2D casi nunca se usa perspectiva real: se usan **proyecciones** (lateral, cenital, 3/4, isométrica). Lo vemos en [Perspectivas y proyecciones](perspectivas.md)
+
+## Composición
+
+* Dónde está la mirada: **punto focal** con más contraste, detalle y saturación
+* **Regla de tercios**, **líneas guía**, **masas** de luz y sombra
+* **Espacio negativo**: lo que no se dibuja también compone
+* En juegos, la composición tiene una restricción extra: **la jugabilidad**. El fondo no debe competir con el personaje ni con lo interactivo
+
+## Diseño visual
+
+* **Claridad > detalle**: un diseño con pocas ideas fuertes se lee mejor que uno lleno de adornos
+* **Jerarquía**: qué se ve primero, segundo y tercero
+* **Ritmo y repetición** con variación
+* **Coherencia**: mismo nivel de detalle, mismo tipo de luz, misma paleta en todo el juego
+
+## Videos y lecturas
+* Libro: *Drawing on the Right Side of the Brain* — Betty Edwards (observación)
+* Libro: *Figure Drawing for All It's Worth* — Andrew Loomis
+* Libro: *Color and Light* — James Gurney
+* Libro: *Framed Ink* — Marcos Mateu-Mestre (composición)
+* [Proko — anatomía y dibujo de figura (YouTube)](https://www.youtube.com/@ProkoTV)
+* [Line of Action — práctica de poses con tiempo](https://line-of-action.com/)
+
+## Autoevaluación
+1. ¿Por qué la silueta es tan importante en un videojuego?
+2. ¿Qué transmite un diseño basado en triángulos? ¿Y en círculos?
+3. Nombrá las zonas de luz sobre una esfera, de la más clara a la más oscura.
+4. ¿Por qué conviene revisar el trabajo en escala de grises?
+5. ¿Cuántas cabezas de alto tiene un personaje chibi típico?

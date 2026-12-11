@@ -1,0 +1,100 @@
+# Tilesets y entornos
+
+## ¿Qué es un tileset?
+
+* Un **tile** es un bloque cuadrado (8×8, 16×16, 32×32…) que se repite para construir el escenario
+* Un **tileset** es el conjunto de tiles de un tipo de terreno o zona
+* Un **tilemap** es el nivel armado con esos tiles
+* Ventajas: memoria y producción eficientes, niveles fáciles de editar, colisiones simples
+
+## Tamaño de tile
+
+* **16×16** es el más usado. 8×8 para estilos muy retro; 32×32 para más detalle
+* El tile define la grilla de todo el juego: altura del personaje, de las plataformas, del salto
+* Relación típica: personaje de 1 a 2 tiles de alto
+
+## Tiles que se repiten sin costuras (seamless)
+
+* Un tile es **seamless** cuando sus bordes calzan con copias de sí mismo
+* Técnica en Aseprite: *View > Tiled Mode* (dibujar viendo el tile repetido alrededor) o usar una capa de tilemap
+* Evitar elementos llamativos en el tile base: **se nota la repetición**. Los detalles se ponen en **tiles de variación** o como **decoración** aparte
+
+## Tileset de plataforma básico
+
+* El esquema mínimo es un **3×3**: esquinas, bordes y centro
+
+![Tileset 3x3 de plataforma](../assets/tiles/plataforma_3x3.png)
+
+* Se completa con:
+  * Plataformas de 1 tile de ancho / alto
+  * Esquinas interiores (cuando dos bloques se unen en L)
+  * Pendientes (si el juego las soporta)
+  * Variaciones del centro y del borde superior
+  * Bordes que se apoyan contra otros materiales
+
+## Autotiling
+
+* El **autotiling** elige automáticamente el tile correcto según los vecinos. Los sistemas más usados:
+
+| Sistema | Tiles | Descripción |
+|---|---|---|
+| **Wang 2-corner** | 16 | Cada esquina es "terreno A" o "terreno B". Ideal para transiciones entre dos terrenos (pasto/tierra) |
+| **Wang 2-edge** | 16 | Cada lado conecta o no. Ideal para caminos, cables, cañerías |
+| **Blob (47)** | 47 | Combina esquinas y lados. Cubre todas las combinaciones de un terreno con bordes y esquinas interiores |
+| **Plantilla de RPG Maker (A2)** | Se arma a partir de partes | Un formato muy difundido en ese motor |
+
+![Plantilla 2-corner de 16 tiles](../assets/tiles/autotile_2corner_16.png)
+
+* En la plantilla, cada tile indica qué esquinas tienen pasto (bits NO, NE, SO, SE)
+* Implementación en motores:
+  * **Godot**: *TileSet > Terrains* (modos *Match Corners and Sides*, *Match Corners*, *Match Sides*)
+  * **Unity**: **Rule Tile** (paquete *2D Tilemap Extras*)
+  * **LDtk / Tiled**: reglas de autotile y *Wang sets*
+
+## Escenarios por capas
+
+* **Capas de profundidad**:
+  * **Fondo lejano** (cielo, montañas): desaturado, poco contraste, sin contorno
+  * **Fondo medio** (árboles, edificios)
+  * **Capa de juego** (donde está el personaje): máximo contraste y claridad
+  * **Primer plano** (*foreground*): elementos que pasan por delante, oscuros o desenfocados por diseño, sin tapar la acción
+* **Parallax**: cada capa se mueve a distinta velocidad con la cámara (las lejanas más lento)
+* Los fondos de parallax suelen ser **tiras horizontales repetibles**
+
+## Legibilidad del nivel
+
+* El jugador tiene que saber **al instante**:
+  * Qué es sólido y qué no
+  * Qué es peligroso (pinchos, ácido, lava)
+  * Qué es interactivo (palancas, puertas, cofres)
+* Técnicas:
+  * Bordes y contornos claros en lo sólido; fondos sin contorno
+  * Valor: capa de juego con más contraste que el fondo
+  * Colores reservados para peligros e interactivos
+  * Decoración que **no** parece plataforma
+
+## Decoración y props
+
+* Árboles, rocas, carteles, pasto, muebles: **props** independientes de la grilla
+* Rompen la repetición de los tiles
+* Agrupar props para crear "momentos" visuales en el nivel
+
+## Iluminación y atmósfera
+
+* Definir la **luz de la zona**: hora del día, clima, fuente (sol, antorchas, cristales)
+* Cambiar la **paleta por zona** (bosque verde frío, desierto cálido, cueva violeta)
+* Elementos animados que dan vida: agua, antorchas, pasto con viento, partículas en el aire
+* Luces dinámicas 2D en el motor (con cuidado de no romper la estética)
+
+## Videos y lecturas
+* [Slynyrd — Pixelblog: tiles y entornos](https://www.slynyrd.com/blog)
+* [Boris the Brave — Classification of Tilesets (autotiling)](https://www.boristhebrave.com/2021/11/14/classification-of-tilesets/)
+* [Godot — Using TileSets / Terrains](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html)
+* [Unity — 2D Tilemap Extras (Rule Tile)](https://docs.unity3d.com/Packages/com.unity.2d.tilemap.extras@latest)
+
+## Autoevaluación
+1. ¿Qué diferencia hay entre tile, tileset y tilemap?
+2. ¿Por qué no conviene poner un elemento llamativo en el tile base?
+3. ¿Cuántos tiles tiene un set Wang 2-corner? ¿Y un blob completo?
+4. ¿Qué características tiene un fondo lejano respecto de la capa de juego?
+5. Nombrá tres técnicas para que el jugador distinga lo sólido de lo decorativo.

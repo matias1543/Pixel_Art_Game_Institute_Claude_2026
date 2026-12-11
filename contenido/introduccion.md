@@ -1,0 +1,84 @@
+# Introducción al pixel art
+
+## ¿Qué es el pixel art?
+
+* El **pixel art** es una forma de arte digital donde la imagen se construye **píxel por píxel**, con control deliberado de cada uno
+* No es "cualquier imagen de baja resolución": una foto achicada no es pixel art. Lo que lo define es la **intención** sobre cada píxel y una paleta controlada
+* Características:
+  * Resolución baja y fija
+  * **Paleta limitada** de colores elegidos
+  * Bordes nítidos: sin desenfoque ni interpolación
+  * Se muestra ampliado con **escala entera** (cada píxel se convierte en un cuadrado de 2×2, 3×3, 4×4…)
+* Hoy es una **elección estética**, no una limitación técnica: juegos como *Celeste*, *Stardew Valley*, *Dead Cells*, *Eastward*, *Blasphemous*, *Owlboy*, *Sea of Stars* o *Terraria* lo usan por su claridad, su encanto y su costo de producción manejable
+
+## Historia breve
+
+* **Década de 1970–80: arcade y primeras consolas**. Cada píxel costaba memoria. El arte nacía de las restricciones del hardware
+* **8 bits** (NES / Famicom, Master System, Commodore 64, ZX Spectrum, MSX):
+  * NES: resolución de 256×240, una paleta del sistema de unas 54 colores utilizables
+  * Los sprites del NES se arman con piezas de **8×8** píxeles; cada sprite usa **3 colores + transparente**, y hay límite de sprites por línea (por eso los famosos parpadeos)
+  * Game Boy (1989): 160×144 y **4 tonos** de gris/verde
+* **16 bits** (Super Nintendo, Mega Drive / Genesis, PC Engine, Neo Geo):
+  * SNES: 256×224 con colores elegidos de una paleta de 32.768
+  * Mega Drive: 320×224, cuatro paletas de 16 colores (incluyendo transparencia) en pantalla
+  * Época dorada del sprite: *Chrono Trigger*, *Super Metroid*, *Street Fighter II*, *Metal Slug* (Neo Geo)
+* **PC**: VGA (320×200, 256 colores) — aventuras gráficas como las de LucasArts y Sierra
+* **Portátiles** (GBA, Nintendo DS): el pixel art siguió vivo cuando las consolas de sobremesa pasaron al 3D
+* **2008 en adelante: renacimiento indie**. *Cave Story*, *Braid*, *Fez*, *Super Meat Boy*, *Shovel Knight*, *Undertale*, *Celeste*… el pixel art se convierte en un lenguaje propio
+* **Consolas de fantasía** (PICO-8: 128×128 y 16 colores) y **game jams**: la restricción como herramienta creativa
+
+## Estilos
+
+| Estilo | Características | Ejemplos |
+|---|---|---|
+| **1-bit y paletas mínimas** | Dos colores, o dos más uno de acento | *Minit*, *Downwell* |
+| **"8-bit"** | Resoluciones muy bajas, pocas tintas, sprites de 8–16 px | *Shovel Knight*, *Celeste* |
+| **"16-bit"** | Sprites de 32–64 px, sombreado detallado, más colores | *Sea of Stars*, *Chained Echoes* |
+| **Hi-bit / HD pixel art** | Pixel art moderno con muchos colores, iluminación, partículas y efectos | *Eastward*, *Blasphemous*, *Owlboy* |
+| **Isométrico** | Proyección 2:1 para simular 3D | *Into the Breach* |
+| **Mixto (2D-HD)** | Sprites pixel sobre escenarios 3D | *Octopath Traveler*, *Triangle Strategy* |
+
+* "8-bit" y "16-bit" se usan como **etiquetas estéticas**: casi ningún juego moderno respeta las limitaciones reales del hardware
+
+## Resolución y escala
+
+* La decisión más importante del proyecto: **¿cuál es la resolución base del juego?**
+* Se elige una resolución interna y se escala con un **número entero** a la pantalla:
+
+| Resolución base | Escala a 1920×1080 | Uso típico |
+|---|---|---|
+| 320×180 | ×6 | Pixel art muy "retro", sprites de 16 px |
+| 384×216 | ×5 | Intermedio |
+| 480×270 | ×4 | Sprites de 24–32 px |
+| 640×360 | ×3 | Pixel art con más detalle, sprites de 32–64 px |
+| 960×540 | ×2 | Hi-bit, mucho detalle |
+
+* 1280×720 (HD) también se cubre con escala entera desde 320×180 (×4) y 640×360 (×2)
+* **Escala entera**: cada píxel ocupa exactamente N×N píxeles de pantalla. Si la escala no es entera, algunos píxeles se ven más anchos que otros
+
+![Escalado entero vs. no entero vs. filtrado](../assets/motores/escalado.png)
+
+* **Regla de oro**: todo el juego (personajes, fondos, UI) a la **misma escala**. Mezclar píxeles de distinto tamaño (*mixels*) rompe la coherencia (salvo que sea una decisión de estilo deliberada)
+
+## Ventajas y desafíos
+
+* **Ventajas**: legibilidad, identidad fuerte, archivos livianos, producción por una sola persona o equipos chicos, animación expresiva con pocos cuadros
+* **Desafíos**:
+  * Cada píxel tiene que justificar su lugar
+  * La animación se hace cuadro por cuadro (no hay interpolación automática)
+  * Mantener la **coherencia de estilo** entre muchas personas y muchos assets
+  * Rotaciones y escalados en tiempo real rompen la grilla
+
+## Videos y lecturas
+* [Lospec — tutoriales y paletas](https://lospec.com/)
+* [Pedro Medeiros (Saint11) — tutoriales de pixel art](https://saint11.art/blog/pixel-art-tutorials/)
+* [Slynyrd — Pixelblog](https://www.slynyrd.com/blog)
+* Libro: *Pixel Logic* — Michael Azzi
+* Documental: *The Pixel Painters* (artistas de pixel art) — buscar entrevistas de artistas como Paul Robertson, Kris Kunz, Arne Niklas Jansson, Pedro Medeiros
+
+## Autoevaluación
+1. ¿Por qué una foto reducida no es pixel art?
+2. ¿Cuántos colores tenía un sprite del NES (sin contar transparencia)?
+3. ¿Qué resolución base elegirías para un juego con personajes de 16 px que se juegue a 1080p? ¿Con qué escala?
+4. ¿Qué son los mixels y por qué conviene evitarlos?
+5. Nombrá 3 juegos modernos en pixel art y describí el estilo de cada uno.

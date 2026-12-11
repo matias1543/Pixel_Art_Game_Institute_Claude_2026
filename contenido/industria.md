@@ -1,0 +1,70 @@
+# Industria, portfolio y trabajo profesional
+
+## Roles
+
+* **Pixel Artist / 2D Artist**: sprites, tiles, fondos, UI
+* **Animador/a 2D**: personajes y efectos
+* **Environment Artist**: tilesets, fondos, props
+* **Character Artist**: diseño y producción de personajes
+* **UI Artist**: interfaz, íconos, tipografía
+* **Art Director / Lead Artist**: define el estilo y coordina
+* **Technical Artist**: shaders, pipelines, herramientas, integración
+* En estudios chicos, una misma persona hace casi todo esto
+
+## Portfolio
+
+* **Calidad antes que cantidad**: 10–15 piezas excelentes > 50 regulares
+* Mostrar lo que hace un trabajo de juegos:
+  * **Animaciones** (GIF) de personajes en loop
+  * **Tilesets** y **mockups** de niveles (una captura de cómo se vería el juego)
+  * Sprites **en contexto**, no solo sueltos sobre blanco
+  * Proceso (boceto → final) en algunas piezas
+* Presentar siempre **ampliado con escala entera** (×4, ×6, ×8) y sin filtros
+* Plataformas: **ArtStation**, **itch.io** (juegos de game jams), **Behance**, redes sociales (Bluesky, X, Instagram, Tumblr), **Lospec**
+* Un portfolio orientado al trabajo que buscás: si querés animar, mostrar animación
+
+## Game jams
+
+* **Global Game Jam**, **Ludum Dare**, **GMTK Game Jam**, jams de **itch.io**
+* Ventajas: proyectos terminados, trabajo en equipo, contactos, piezas para el portfolio
+* Hay jams específicas de arte y de pixel art (desafíos con paletas, temas, Lospec jams)
+
+## Freelance y comisiones
+
+* **Brief** claro antes de empezar: qué, cuántos, tamaño, frames, formato, plazo, uso
+* **Presupuesto** por asset o por hora; anticipo (habitual 30–50 %) antes de empezar
+* **Revisiones** incluidas (ej. 2 rondas) y costo de las adicionales
+* **Contrato** escrito:
+  * Alcance y entregables
+  * Plazos
+  * Pagos
+  * **Derechos**: cesión total (*buyout*) o licencia de uso; derecho a mostrarlo en portfolio
+  * Créditos
+* Consultar a un profesional para contratos importantes y para cuestiones fiscales de tu país
+
+## Licencias y propiedad intelectual
+
+* Lo que dibujás es tuyo salvo que lo cedas por contrato
+* Assets de terceros (packs, fuentes, paletas): **revisar la licencia** (CC0, CC-BY, uso comercial, atribución)
+* **Fan art**: útil para practicar, pero no se puede vender ni usar en un juego comercial sin permiso
+* **IA generativa**: muchas tiendas, editores y clientes piden declarar su uso y algunos lo prohíben. Informarse de las políticas de cada plataforma y del cliente, y de la regulación vigente
+
+## Trabajar en un estudio
+
+* Saber recibir **feedback** sin tomarlo personal y darlo con respeto
+* Cumplir **plazos** y avisar antes si algo se atrasa
+* Respetar la **guía de estilo** aunque no sea tu estilo favorito
+* Entender las necesidades de **programación y diseño** (hitboxes, pivotes, nombres)
+
+## Videos y lecturas
+* [ArtStation](https://www.artstation.com/)
+* [itch.io — game jams](https://itch.io/jams)
+* [Global Game Jam](https://globalgamejam.org/)
+* [Ludum Dare](https://ldjam.com/)
+
+## Autoevaluación
+1. ¿Qué piezas no pueden faltar en un portfolio de pixel art para juegos?
+2. ¿Por qué hay que mostrar los sprites en contexto?
+3. Nombrá 5 puntos que tiene que tener un contrato de freelance.
+4. ¿Qué diferencia hay entre una cesión total y una licencia de uso?
+5. ¿Qué tenés que revisar antes de usar un asset de terceros?
