@@ -9,7 +9,7 @@
 >
 > **Conocimientos previos:** PA06
 >
-> **Nota para tu perfil:** Coordiná con la carrera de Game Design (GD12): un enemigo bien dibujado que no comunica su rol es un problema de diseño, no solo de arte
+> **Nota del departamento:** Coordiná con la carrera de Game Design (GD12): un enemigo bien dibujado que no comunica su rol es un problema de diseño, no solo de arte
 
 ## ¿Qué es un sprite?
 

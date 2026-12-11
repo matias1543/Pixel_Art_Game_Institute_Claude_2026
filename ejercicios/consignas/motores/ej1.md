@@ -6,6 +6,8 @@ Crear un proyecto de Godot 4 con resolución base 320×180:
 * Movimiento con posición redondeada al píxel
 * Verificar en 1280×720 y en pantalla completa
 
+**Ruta sin código:** la configuración del proyecto y las animaciones con `AnimatedSprite2D` no requieren programar. Para el movimiento, usá un `CharacterBody2D` con la plantilla de script que trae Godot (*Basic Movement*) y activá *Snap 2D Transforms to Pixel*.
+
 ---
 
 **Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).

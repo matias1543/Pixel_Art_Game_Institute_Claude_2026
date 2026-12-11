@@ -9,7 +9,7 @@
 >
 > **Conocimientos previos:** PA02
 >
-> **Nota para tu perfil:** La línea de comandos y los scripts de Lua van a resultarte naturales. Usalos para **eliminar trabajo repetitivo**, no para reemplazar la práctica de dibujo. Aprender Aseprite no es aprender pixel art
+> **Nota del departamento:** la línea de comandos y los scripts de Lua son opcionales; si programás, te van a resultar naturales. Usalos para **eliminar trabajo repetitivo**, no para reemplazar la práctica de dibujo. Aprender Aseprite no es aprender pixel art
 
 ## Software
 

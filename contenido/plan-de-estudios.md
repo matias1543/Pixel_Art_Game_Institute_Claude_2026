@@ -3,20 +3,29 @@
 > **Departamentos:** Arte y Dirección Visual (responsable) · Animación y Arte Técnico (PA08, PA09, PA13) · Negocios e Industria (PA16)
 > **Responsable del plan:** Dirección Académica
 
-## Perfil del estudiante
+## Perfil de ingreso
 
-* Formación como **Analista de Sistemas** y experiencia como **desarrollador Full Stack**
-* Cursa una licenciatura en desarrollo y diseño de videojuegos; está aprendiendo **Unity y C#**
-* Objetivo: **Game Developer y Game Designer** con interés en el desarrollo **independiente**; quiere desarrollar sus capacidades artísticas
-* Su experiencia en programación es mucho mayor que en arte: **el dibujo es su área a desarrollar desde los fundamentos**
+* **No hay requisitos obligatorios.** La carrera sirve para quien nunca dibujó, para quien ya dibuja en papel y quiere pasar al píxel, y para quien programa o diseña juegos y quiere producir el arte de sus proyectos
+* Al empezar se hace una [evaluación diagnóstica](evaluacion-diagnostica.md) que define la **ruta** de cada estudiante
+* Si estudian varias personas juntas, cada una lleva su propio [registro de progreso](../plantillas/registro-progreso.md), su [sketchbook](../plantillas/sketchbook.md) y sus entregas en su carpeta (ver [cómo entregar](../ENTREGAS.md)). La crítica entre pares es parte de la carrera
 
-**Cómo se adapta la carrera a este perfil:**
-* La [nivelación de dibujo](fundamentos-dibujo.md) no es opcional: es la base de todo lo demás y se acompaña con **práctica diaria** ([sketchbook](../plantillas/sketchbook.md))
+## Principios de la carrera
+
 * **Aprender Aseprite no es lo mismo que entender el pixel art.** Cada materia enseña primero el principio (forma, valor, color, luz, timing) y después la herramienta
-* En las materias técnicas (PA13 motores, PA14 pipeline) el estudiante parte con ventaja. Esa ventaja tiene un riesgo: **automatizar y programar para no dibujar**. La academia lo señala cuando aparece
+* La [nivelación de dibujo](fundamentos-dibujo.md) es la base de todo lo demás y se acompaña con **práctica diaria** ([sketchbook](../plantillas/sketchbook.md))
 * Las resoluciones de código se presentan como **guía y pseudocódigo**; la implementación completa queda disponible para comparar después de intentarlo
-* Se empieza con una [evaluación diagnóstica](evaluacion-diagnostica.md) para ajustar ritmo y profundidad
-* El objetivo **no** es formar un artista profesional en 6 meses, sino alguien capaz de **producir arte coherente para sus juegos** y de **dirigir y evaluar** el trabajo de artistas con criterio
+* El objetivo mínimo es que cada estudiante pueda **producir arte coherente para un juego** y **evaluar y dirigir** el trabajo de otros artistas con criterio. Quien quiera dedicarse profesionalmente al arte tiene en PA15 y PA16 el camino para seguir
+
+## Rutas según la experiencia previa
+
+| Si venís de... | Qué te va a servir | Riesgo a cuidar | Qué reforzar |
+|---|---|---|---|
+| **Sin experiencia en dibujo** | Ninguna mala costumbre que corregir | Frustrarse porque "no sale lindo" | PA01 con sketchbook diario obligatorio; ejercicios extra de observación |
+| **Dibujo tradicional o ilustración** | Forma, luz, composición | Querer meter demasiado detalle en pocos píxeles; achicar dibujos en lugar de redibujar | PA04 (técnica de píxel) y PA07 (legibilidad a tamaño real) |
+| **Programación o desarrollo de juegos** | PA03 (scripts), PA13 (motores), PA14 (pipeline) | Automatizar y programar para no dibujar; saltear la práctica | PA01 y PA05–PA06 con práctica diaria |
+| **Diseño gráfico** | Color, tipografía, composición | Pensar el sprite como un ícono plano sin volumen ni animación | PA06 (luz y volumen) y PA08 (animación) |
+
+* Las materias técnicas (PA13 y PA14) tienen ejercicios con código y una **ruta sin código** (configuración del motor y uso de shaders ya hechos), para que no programar no sea un obstáculo
 
 ## Competencias del egresado
 

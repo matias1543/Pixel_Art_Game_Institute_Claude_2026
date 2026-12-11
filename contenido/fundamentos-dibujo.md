@@ -8,9 +8,9 @@
 > * Entender la luz sobre las formas y el valor
 > * Aplicar principios básicos de composición y diseño visual
 >
-> **Conocimientos previos:** Ninguno. Es la materia más importante para un perfil técnico: el resto de la carrera se apoya en ella
+> **Conocimientos previos:** Ninguno. Es la materia más importante de la carrera: el resto se apoya en ella
 >
-> **Nota para tu perfil:** Es normal que esta materia cueste más que cualquier materia técnica. El dibujo es una habilidad motriz y perceptiva: mejora con **horas de práctica**, no con más teoría. Por eso el sketchbook diario forma parte de la nota
+> **Nota del departamento:** si nunca dibujaste, es normal que esta materia cueste. El dibujo es una habilidad motriz y perceptiva: mejora con **horas de práctica**, no con más teoría. Por eso el sketchbook diario forma parte de la nota. Si ya dibujás, usá esta materia para revisar fundamentos que se suelen saltear (medir, valor, luz)
 
 > Módulo de nivelación. El pixel art es dibujo con una restricción muy fuerte: cada píxel cuenta. Por eso los fundamentos (forma, luz, color, composición, anatomía) importan **más**, no menos. Un mal dibujo no se arregla con buenos píxeles.
 

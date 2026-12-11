@@ -9,7 +9,7 @@
 >
 > **Conocimientos previos:** PA14
 >
-> **Nota para tu perfil:** Tu objetivo es Game Developer y Game Designer, no necesariamente artista. El portfolio de arte te sirve para **demostrar** que podés producir y dirigir arte coherente en tus propios juegos
+> **Nota del departamento:** no todos los que cursan buscan trabajar como artistas. Si tu objetivo es desarrollar o diseñar juegos, el portfolio de arte te sirve para **demostrar** que podés producir y dirigir arte coherente en tus propios proyectos
 
 ## Roles
 

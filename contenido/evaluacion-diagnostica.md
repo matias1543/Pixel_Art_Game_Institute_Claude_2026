@@ -61,11 +61,13 @@ Elegí una captura de un juego en pixel art que te guste y escribí:
 
 | Resultado | Qué significa | Ajuste |
 |---|---|---|
-| Parte A ≤ 1 en dibujo y luz | Punto de partida típico de un perfil técnico | Ritmo normal; sketchbook diario obligatorio; ejercicios extra de PA01 |
+| Parte A ≤ 1 en dibujo y luz | Punto de partida de quien empieza a dibujar | Ritmo normal; sketchbook diario obligatorio; ejercicios extra de PA01 |
 | C1–C2 con proporciones muy alteradas | Falta entrenamiento de observación | Ejercicios de medición y dibujo ciego durante PA01 y PA02 |
 | C3 sin contorno claro o sin luz | Esperable antes de PA04–PA06 | Usarlo como "antes" en el portfolio |
 | C4 con colores del mismo valor | Falta noción de valor | Foco especial en PA05 (chequeo en grises) |
 | C5 con timing uniforme | Esperable antes de PA08 | — |
-| Parte A ≥ 3 en motor y herramientas | Ventaja técnica | Avanzar rápido en PA03 y PA13; **no** usar ese tiempo para saltear práctica de dibujo |
+| Parte A ≥ 3 en motor y herramientas | Experiencia técnica | Avanzar rápido en PA03 y PA13; **no** usar ese tiempo para saltear práctica de dibujo |
+| Parte A ≥ 3 en dibujo y luz | Experiencia en dibujo | Avanzar más rápido en PA01; foco en PA04 (técnica de píxel) y PA07 (legibilidad a tamaño real) |
+| Sin experiencia en programación | — | Ruta sin código en PA13 y PA14 |
 
 * Registrar los resultados en el [registro de progreso](../plantillas/registro-progreso.md)

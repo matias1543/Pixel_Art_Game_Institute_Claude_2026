@@ -4,6 +4,8 @@ Organizar tus archivos `.aseprite` en `fuentes/` y escribir un script que export
 * Bash (Linux/macOS) o PowerShell / .bat (Windows)
 * Probarlo agregando un archivo nuevo
 
+**Ruta sin código:** usá la exportación de Aseprite (*File > Export Sprite Sheet*) con un **preset** guardado y documentá el procedimiento paso a paso para que cualquiera del equipo obtenga el mismo resultado.
+
 ---
 
 **Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).

@@ -10,7 +10,7 @@
 >
 > **Conocimientos previos:** PA07
 >
-> **Nota para tu perfil:** La animación también es diseño: una anticipación de 300 ms puede arruinar el control (ver Game Design GD06, game feel). Probá las animaciones **en el juego**, no solo en Aseprite
+> **Nota del departamento:** La animación también es diseño: una anticipación de 300 ms puede arruinar el control (ver Game Design GD06, game feel). Probá las animaciones **en el juego**, no solo en Aseprite
 
 ## Conceptos básicos
 

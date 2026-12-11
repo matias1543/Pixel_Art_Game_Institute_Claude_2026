@@ -8,10 +8,10 @@ Formación en pixel art aplicado a juegos: desde los fundamentos del dibujo, el 
 
 * **Duración:** 49 clases de 3 hs + 2 seminarios (≈ 6 meses, 2 clases por semana) · [Cronograma](contenido/cronograma.md)
 * **Estructura:** 4 niveles con proyecto de nivel y 18 materias con correlatividades · [Plan de estudios](contenido/plan-de-estudios.md)
-* **Perfil de ingreso:** pensado para un estudiante con formación en sistemas y experiencia como desarrollador, cuya área a desarrollar es el arte. Empieza con una [evaluación diagnóstica](contenido/evaluacion-diagnostica.md) y se apoya en práctica diaria
+* **Perfil de ingreso:** abierto, sin requisitos: desde quien nunca dibujó hasta quien ya dibuja o programa juegos. La [evaluación diagnóstica](contenido/evaluacion-diagnostica.md) define la [ruta de cada estudiante](contenido/plan-de-estudios.md#rutas-según-la-experiencia-previa) y la carrera se apoya en práctica diaria
 * **Principio de la academia:** aprender Aseprite no es entender el pixel art. Primero el principio (forma, valor, color, luz, timing), después la herramienta
 * **Herramientas:** Aseprite (o Pixelorama, gratis), Godot o Unity, Git. Opcional: Blender, Krita
-* **Salida laboral:** Pixel Artist / 2D Artist, animador/a 2D, Environment Artist, UI Artist, Technical Artist 2D; y, para un perfil de Game Developer, la capacidad de producir y dirigir el arte de sus propios juegos
+* **Salida laboral:** Pixel Artist / 2D Artist, animador/a 2D, Environment Artist, UI Artist, Technical Artist 2D; y, para quien desarrolla juegos, la capacidad de producir y dirigir el arte de sus propios proyectos
 
 ## Cómo usar este repositorio
 

@@ -6,7 +6,7 @@
 
 **1. Importación:** cada textura de arte necesita *Sprite*, PPU = tamaño del tile, filtro **Point**, sin compresión, sin mipmaps, pivote abajo al centro.
 * Opción manual: crear un **Preset** y asignarlo por defecto en el *Preset Manager*
-* Opción automática (tu fuerte): un `AssetPostprocessor` en una carpeta `Editor` que aplique esos valores **solo la primera vez** que se importa un archivo dentro de `Assets/Arte/`
+* Opción automática (si programás): un `AssetPostprocessor` en una carpeta `Editor` que aplique esos valores **solo la primera vez** que se importa un archivo dentro de `Assets/Arte/`
 
 ```
 al preprocesar una textura:

@@ -10,7 +10,7 @@
 >
 > **Conocimientos previos:** PA06
 >
-> **Nota para tu perfil:** Esta materia se cruza con Game Design GD14 (level design): un tileset se diseña para que el nivel **comunique**, no solo para que se vea bien
+> **Nota del departamento:** Esta materia se cruza con Game Design GD14 (level design): un tileset se diseña para que el nivel **comunique**, no solo para que se vea bien
 
 ## ¿Qué es un tileset?
 

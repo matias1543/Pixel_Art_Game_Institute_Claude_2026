@@ -7,9 +7,9 @@
 > * Resolver movimiento sub-píxel y cámara
 > * Usar shaders útiles para pixel art (flash, contorno, cambio de paleta)
 >
-> **Conocimientos previos:** PA08, PA10. Conocimientos de Unity/C# (el estudiante ya los tiene)
+> **Conocimientos previos:** PA08, PA10. Programar **no** es obligatorio: cada ejercicio tiene una ruta sin código
 >
-> **Nota para tu perfil:** Es tu área fuerte. Las resoluciones dan **guía y pseudocódigo** y la implementación completa queda para comparar después. Evitá la sobreingeniería: un script de 20 líneas que resuelve el problema es mejor que un sistema genérico
+> **Nota del departamento:** si programás, las resoluciones dan **guía y pseudocódigo** y la implementación completa queda para comparar después; evitá la sobreingeniería (un script de 20 líneas que resuelve el problema es mejor que un sistema genérico). Si no programás, la parte esencial es la **configuración** del motor, que no requiere código, y los shaders se pueden usar ya hechos entendiendo qué hacen
 
 ## Principios
 
