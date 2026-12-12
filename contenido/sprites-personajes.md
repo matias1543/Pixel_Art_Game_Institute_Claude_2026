@@ -88,6 +88,61 @@
   * Luz consistente con el resto del juego
   * Sistema de color por **rareza** (común, raro, épico…) sin depender solo del color
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulos 4 y 7. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Legibilidad: lo que se tiene que ver
+
+* Antes de elegir el tamaño, preguntate cuál es **la parte más chica que tiene que leerse**: ¿se ven las manos? ¿la boca se anima? ¿la expresión importa? ¿la espada tiene una gema que importa en el juego?
+* Esa parte decide el **tamaño mínimo** del sprite. Si lo que importa son las expresiones, la cara necesita espacio; si no, las manos pueden ser un píxel
+* Lo que no entra, **se sacrifica**. Copiar todos los detalles del arte conceptual en 16 px produce manchas
+* **Un píxel cambia la lectura**:
+
+![Cuatro caras que difieren en muy pocos píxeles](../assets/sprites/un_pixel_cambia.png)
+
+## Espaciado y tangentes
+
+![La boca toca el mentón y la boca con aire](../assets/sprites/tangentes.png)
+
+* Cuando dos partes del dibujo **se tocan** (una boca que toca el mentón, un ojo que toca el pelo), el ojo no sabe dónde termina una y empieza la otra. A eso se lo llama **tangente**
+* Hay que dejar **aire**, como el espacio entre letras de una tipografía: una boca necesita espacio arriba y abajo para leerse como boca
+* Si no hay lugar para el aire, se separa con **contraste de color**
+
+## Manos y ojos en pocos píxeles
+
+* **Manos**, de lo simple a lo complejo:
+  1. Dibujarlas como un **guante** (una forma), sin dedos
+  2. Separar **índice y pulgar**: son los que definen agarrar, señalar o pellizcar
+  3. Si hay lugar, **tres dedos y un pulgar**, separados por color o por luz y sombra más que por contorno
+  4. Truco con fecha límite: dibujar la mano grande, achicarla y usarla **como referencia** (no como resultado)
+* **Ojos**: son lo primero que mira el público
+  * Si no hay lugar para el ojo, alcanza con la **sombra** que proyecta la frente
+  * Con anteojos, quedarse con el marco y omitir el ojo
+  * Un **brillo blanco** de un píxel cambia mucho la expresión
+
+## Proporciones según el uso
+
+* El mismo personaje puede tener **proporciones distintas** según dónde aparece: chibi en el mapa, más realista en combate, detallado en el retrato del diálogo
+* Cabezas grandes = más espacio para emociones; proporciones realistas = la actuación pasa al **lenguaje corporal** y la silueta
+
+## Cómo detectar problemas de legibilidad
+
+* Mirar siempre la **vista previa al 100 %**
+* **Desenfocar** la imagen (o mirarla de lejos con los ojos entrecerrados): si se ve mal borrosa, hay que arreglarla en píxeles
+* Mostrarla a alguien **sin decirle qué es** (mejor si no sabe de pixel art) y escuchar qué ve
+* Hacer **varias versiones** y que otros voten; si estás solo, compararlas al día siguiente
+
+## Sprites contra fondos
+
+* Lo jugable tiene que **despegarse** del fondo: contorno más marcado en los sprites, colores más suaves y menos contraste en el fondo
+
+## Limpieza: de lo tosco a lo limpio
+
+* Un orden habitual: **colores planos → sombreado → detalles → limpieza**. La limpieza es repasar todo con lupa, como en animación tradicional
+* Mientras se limpia, revisá: silueta, diseño, colores, formas de los clusters, luz y legibilidad
+* La **herramienta de selección** permite arreglar proporciones al final sin redibujar
+* Un ejercicio muy formativo: **achicar un sprite** y limpiarlo, o **rotarlo** y limpiarlo; obliga a decidir cada píxel
+* Nada es definitivo: hasta los sprites de juegos publicados se retocan entre versiones
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: prueba de silueta
@@ -120,6 +175,7 @@
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * [Pedro Medeiros (Saint11) — tutoriales de personajes](https://saint11.art/blog/pixel-art-tutorials/)
 * [Slynyrd — Pixelblog: personajes y sprites](https://www.slynyrd.com/blog)
 * Libro: *Creating Characters with Personality* — Tom Bancroft

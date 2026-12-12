@@ -79,6 +79,26 @@
   * Evitar clusters de tamaño y forma **todos iguales** (se ve como ruido o patrón mecánico)
 * **Píxeles huérfanos** (*orphan pixels*): un píxel solo de un color, sin vecinos iguales. Casi siempre es ruido; usarlos solo como brillos o detalles deliberados
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulos 1 y 7. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Cinco familias de contorno
+
+![Cinco contornos sobre fondo oscuro](../assets/lineas/contornos_fondo_oscuro.png)
+![Los mismos sobre fondo claro](../assets/lineas/contornos_fondo_claro.png)
+
+* **Sin contorno**: la forma se define por contraste de color. Igual hay que limpiar los jaggies de los bordes
+* **Negro también por dentro** (*black inline*): el negro marca el borde y las divisiones internas. Fue muy útil con pocos colores; hoy tiende a "embarrar" sprites chicos
+* **Negro solo afuera**: el contorno exterior es negro y las divisiones internas se hacen con color. Se despega bien de cualquier fondo; es el más común en juegos actuales
+* **De color**: cada zona tiene un contorno del tono más oscuro de su propio color
+* **Selectivo** (*selout*): el contorno se aclara del lado de la luz. Se integra muy bien con fondos oscuros, pero se pierde sobre fondos claros o mezclados. Si el sprite va a cruzar fondos de todo tipo, conviene un selectivo "más completo" o directamente otro tipo
+* Cuanto **más grueso** el contorno, **más anti-aliasing** va a necesitar para no verse tosco
+
+## Formas, no trazos
+
+* El pixel art se lee por **formas** (grupos de píxeles del mismo color), no por líneas sueltas. Ayuda pensar cada cluster como una pieza que encaja con las vecinas
+* Una línea que no describe nada (ni volumen, ni material, ni dirección) es una **línea perezosa**: está "por estar". Antes de poner una línea, preguntate qué cuenta
+* Truco para detectar jaggies: imaginá (o dibujá en otra capa) una **curva vectorial** encima de tu línea; los píxeles que se alejan de la curva son los que hay que corregir
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: pendientes limpias
@@ -118,7 +138,7 @@
 ## Bibliografía y material complementario
 * [Pedro Medeiros (Saint11) — tutoriales sobre líneas y curvas](https://saint11.art/blog/pixel-art-tutorials/)
 * [Lospec — Pixel Art Tutorials (filtrar por "lines")](https://lospec.com/pixel-art-tutorials)
-* Libro: *Pixel Logic* — Michael Azzi (capítulos de líneas, jaggies y clusters)
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019): capítulos de arte de línea, anti-aliasing y limpieza
 
 ## Autoevaluación
 1. ¿Qué es un "doble" y cómo se evita en Aseprite?

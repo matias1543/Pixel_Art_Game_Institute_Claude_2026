@@ -98,6 +98,15 @@
 * Elementos animados que dan vida: agua, antorchas, pasto con viento, partículas en el aire
 * Luces dinámicas 2D en el motor (con cuidado de no romper la estética)
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulo 9. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Tres formas de paralaje
+
+* **Capas a distintas velocidades**: lo cercano se mueve rápido y lo lejano despacio; el cielo, el sol o las montañas muy lejanas casi no se mueven
+* **Por líneas**: cada fila de píxeles del fondo se desplaza a una velocidad distinta (con código), y el suelo parece tener perspectiva. Muy usado en pisos y en agua
+* **Capas que se estiran**: un mismo fondo se estira o comprime a medida que la cámara sube y baja, para mostrar más de un lado
+* El paralaje también sirve en vistas desde arriba (por ejemplo, nubes que pasan por encima del mapa)
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: tile repetible
@@ -131,6 +140,7 @@
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * [Slynyrd — Pixelblog: tiles y entornos](https://www.slynyrd.com/blog)
 * [Boris the Brave — Classification of Tilesets (autotiling)](https://www.boristhebrave.com/2021/11/14/classification-of-tilesets/)
 * [Godot — Using TileSets / Terrains](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html)

@@ -55,6 +55,9 @@ ENTREGAS.md                cómo entregar
 * [Estilos](contenido/introduccion.md#estilos)
 * [Resolución y escala](contenido/introduccion.md#resolución-y-escala)
 * [Ventajas y desafíos](contenido/introduccion.md#ventajas-y-desafíos)
+* [Píxeles con intención: lo que no es pixel art](contenido/introduccion.md#píxeles-con-intención-lo-que-no-es-pixel-art)
+* [¿De qué tamaño es el lienzo?](contenido/introduccion.md#de-qué-tamaño-es-el-lienzo)
+* [Cómo se hacían los sprites antes](contenido/introduccion.md#cómo-se-hacían-los-sprites-antes)
 * [Trabajos prácticos](ejercicios/consignas/introduccion/README.md) · [Resoluciones](ejercicios/resultados/introduccion/README.md)
 
 ### [PA03 — Herramientas](contenido/herramientas.md)
@@ -67,6 +70,9 @@ ENTREGAS.md                cómo entregar
 * [Tilemaps en Aseprite](contenido/herramientas.md#tilemaps-en-aseprite)
 * [Exportar](contenido/herramientas.md#exportar)
 * [Línea de comandos y scripts](contenido/herramientas.md#línea-de-comandos-y-scripts)
+* [Las cuatro herramientas mínimas](contenido/herramientas.md#las-cuatro-herramientas-mínimas)
+* [La vista previa a tamaño real](contenido/herramientas.md#la-vista-previa-a-tamaño-real)
+* [Selección sin suavizado y rotaciones](contenido/herramientas.md#selección-sin-suavizado-y-rotaciones)
 * [Trabajos prácticos](ejercicios/consignas/herramientas/README.md) · [Resoluciones](ejercicios/resultados/herramientas/README.md)
 
 ### [PA04 — Líneas y formas](contenido/lineas-formas.md)
@@ -76,6 +82,8 @@ ENTREGAS.md                cómo entregar
 * [Curvas](contenido/lineas-formas.md#curvas)
 * [Contornos (outlines)](contenido/lineas-formas.md#contornos-outlines)
 * [Clusters](contenido/lineas-formas.md#clusters)
+* [Cinco familias de contorno](contenido/lineas-formas.md#cinco-familias-de-contorno)
+* [Formas, no trazos](contenido/lineas-formas.md#formas-no-trazos)
 * [Trabajos prácticos](ejercicios/consignas/lineas/README.md) · [Resoluciones](ejercicios/resultados/lineas/README.md)
 
 ### [PA05 — Color y paletas](contenido/color.md)
@@ -86,6 +94,10 @@ ENTREGAS.md                cómo entregar
 * [El color en contexto](contenido/color.md#el-color-en-contexto)
 * [Color para videojuegos](contenido/color.md#color-para-videojuegos)
 * [Paletas y variantes (palette swap)](contenido/color.md#paletas-y-variantes-palette-swap)
+* [Negros y grises con intención](contenido/color.md#negros-y-grises-con-intención)
+* [Saturación, no solo tono](contenido/color.md#saturación-no-solo-tono)
+* [Rampas cortas y colores compartidos](contenido/color.md#rampas-cortas-y-colores-compartidos)
+* [Un color principal por personaje](contenido/color.md#un-color-principal-por-personaje)
 * [Trabajos prácticos](ejercicios/consignas/color/README.md) · [Resoluciones](ejercicios/resultados/color/README.md)
 
 ### [PA06 — Luz, volumen y texturas](contenido/luz-volumen.md)
@@ -97,6 +109,10 @@ ENTREGAS.md                cómo entregar
 * [Dithering](contenido/luz-volumen.md#dithering)
 * [Anti-aliasing manual](contenido/luz-volumen.md#anti-aliasing-manual)
 * [Sub-píxeles](contenido/luz-volumen.md#sub-píxeles)
+* [Anti-aliasing: cuánto y dónde](contenido/luz-volumen.md#anti-aliasing-cuánto-y-dónde)
+* [Bandas que copian el contorno](contenido/luz-volumen.md#bandas-que-copian-el-contorno)
+* [Más patrones de tramado](contenido/luz-volumen.md#más-patrones-de-tramado)
+* [Sub-píxeles en imágenes quietas](contenido/luz-volumen.md#sub-píxeles-en-imágenes-quietas)
 * [Trabajos prácticos](ejercicios/consignas/luz/README.md) · [Resoluciones](ejercicios/resultados/luz/README.md)
 
 ## Nivel 2 — Desarrollo de competencias
@@ -110,6 +126,13 @@ ENTREGAS.md                cómo entregar
 * [Construir un sprite paso a paso](contenido/sprites-personajes.md#construir-un-sprite-paso-a-paso)
 * [Expresión facial en pocos píxeles](contenido/sprites-personajes.md#expresión-facial-en-pocos-píxeles)
 * [Ítems, armas e íconos](contenido/sprites-personajes.md#ítems-armas-e-íconos)
+* [Legibilidad: lo que se tiene que ver](contenido/sprites-personajes.md#legibilidad-lo-que-se-tiene-que-ver)
+* [Espaciado y tangentes](contenido/sprites-personajes.md#espaciado-y-tangentes)
+* [Manos y ojos en pocos píxeles](contenido/sprites-personajes.md#manos-y-ojos-en-pocos-píxeles)
+* [Proporciones según el uso](contenido/sprites-personajes.md#proporciones-según-el-uso)
+* [Cómo detectar problemas de legibilidad](contenido/sprites-personajes.md#cómo-detectar-problemas-de-legibilidad)
+* [Sprites contra fondos](contenido/sprites-personajes.md#sprites-contra-fondos)
+* [Limpieza: de lo tosco a lo limpio](contenido/sprites-personajes.md#limpieza-de-lo-tosco-a-lo-limpio)
 * [Trabajos prácticos](ejercicios/consignas/sprites/README.md) · [Resoluciones](ejercicios/resultados/sprites/README.md)
 
 ### [PA08 — Animación](contenido/animacion.md)
@@ -124,6 +147,10 @@ ENTREGAS.md                cómo entregar
 * [Animación secundaria](contenido/animacion.md#animación-secundaria)
 * [Organizar animaciones en Aseprite](contenido/animacion.md#organizar-animaciones-en-aseprite)
 * [Lista de animaciones de un personaje de plataformas](contenido/animacion.md#lista-de-animaciones-de-un-personaje-de-plataformas)
+* [Tiempos: en unos, en dos y en milisegundos](contenido/animacion.md#tiempos-en-unos-en-dos-y-en-milisegundos)
+* [Sub-píxel, paso a paso](contenido/animacion.md#sub-píxel-paso-a-paso)
+* [Cuatro formas de construir una animación](contenido/animacion.md#cuatro-formas-de-construir-una-animación)
+* [Trucos para pocos cuadros](contenido/animacion.md#trucos-para-pocos-cuadros)
 * [Trabajos prácticos](ejercicios/consignas/animacion/README.md) · [Resoluciones](ejercicios/resultados/animacion/README.md)
 
 ### [PA09 — Efectos visuales (VFX)](contenido/vfx.md)
@@ -143,6 +170,7 @@ ENTREGAS.md                cómo entregar
 * [Legibilidad del nivel](contenido/tilesets-entornos.md#legibilidad-del-nivel)
 * [Decoración y props](contenido/tilesets-entornos.md#decoración-y-props)
 * [Iluminación y atmósfera](contenido/tilesets-entornos.md#iluminación-y-atmósfera)
+* [Tres formas de paralaje](contenido/tilesets-entornos.md#tres-formas-de-paralaje)
 * [Trabajos prácticos](ejercicios/consignas/tiles/README.md) · [Resoluciones](ejercicios/resultados/tiles/README.md)
 
 ### [PA11 — Perspectivas y proyecciones](contenido/perspectivas.md)
@@ -151,6 +179,11 @@ ENTREGAS.md                cómo entregar
 * [Vista 3/4 (top-down RPG)](contenido/perspectivas.md#vista-34-top-down-rpg)
 * [Isométrico](contenido/perspectivas.md#isométrico)
 * [Perspectiva "falsa" y trucos](contenido/perspectivas.md#perspectiva-falsa-y-trucos)
+* [Variantes de la vista desde arriba](contenido/perspectivas.md#variantes-de-la-vista-desde-arriba)
+* [Oblicua "militar" y otras paralelas](contenido/perspectivas.md#oblicua-militar-y-otras-paralelas)
+* [Baldosas isométricas sin cruces gruesos](contenido/perspectivas.md#baldosas-isométricas-sin-cruces-gruesos)
+* [Construir con primitivas](contenido/perspectivas.md#construir-con-primitivas)
+* [Objetos que se leen mal desde arriba](contenido/perspectivas.md#objetos-que-se-leen-mal-desde-arriba)
 * [Trabajos prácticos](ejercicios/consignas/perspectivas/README.md) · [Resoluciones](ejercicios/resultados/perspectivas/README.md)
 
 ### [PA12 — Interfaz y tipografía pixel](contenido/ui-tipografia.md)

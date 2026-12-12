@@ -61,6 +61,45 @@
 * **Sombras** bajo los personajes en top-down/isométrico: ayudan a ubicar la altura (saltos)
 * **Sprites pre-renderizados** desde 3D: ver [Especialidades](especialidades.md#pixel-art-asistido-por-3d)
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulo 6. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Variantes de la vista desde arriba
+
+* "Desde arriba" no es una sola vista: cambia cuánto se ve del **frente** y cuánto de la **tapa** de cada objeto
+  * Mucho frente y poca tapa: como en los juegos de peleas callejeras (*beat 'em up*)
+  * Frente y tapa parecidos: el ángulo más común en juegos de rol 2D, y el más fácil para tilesets
+  * Mucha tapa y poco frente: sirve para mostrar alturas
+  * **Cenital pura** (90°): como un plano o un mapa; muestra bien el espacio pero no tiene profundidad
+* **El problema de la pared sur**: en muchas mazmorras la habitación se dibuja casi como perspectiva de un punto y los personajes con cámara inclinada. Cerca de la pared norte se ve bien; cerca de la pared sur, los personajes parecen acostados. Por eso muchos juegos **no dibujan** la pared sur (una "cuarta pared" invisible)
+
+## Oblicua "militar" y otras paralelas
+
+* **Isométrica**: los tres ejes son iguales; en pixel art se usa la línea 2:1
+* **Dimétrica**: dos ejes iguales
+* **Oblicua**: el frente es plano (como en la vista lateral) y los costados se inclinan, normalmente a **45°** (línea 1:1). Pensala como "vista lateral más dos planos". Una variante con la tapa plana se llama **planométrica** o "militar"
+
+## Baldosas isométricas sin cruces gruesos
+
+![Baldosas con líneas y sin líneas](../assets/perspectiva/baldosas_iso.png)
+
+* Las baldosas con **ancho par** encajan en una grilla, pero donde se cruzan dos contornos la línea queda **doble**
+* Solución: dibujar las baldosas como **formas** que alternan color (como un tablero de ajedrez), sin línea
+* Aunque dibujes fondos libres, el juego necesita una **grilla** para las colisiones: planificala desde el principio
+
+## Construir con primitivas
+
+![Cubo, cilindro, pirámide y cono isométricos](../assets/perspectiva/primitivas_iso.png)
+
+* Casi cualquier objeto se arma con **cubo, cilindro, pirámide y cono**: un cilindro es un tronco o un barril; una pirámide, un techo o una carpa; un cono, una torre
+* Hay dos caminos: **observar** (estimar a ojo, rápido) o **construir** (con líneas guía, más lento y preciso). Al principio conviene construir
+* **Pasar un objeto de vista lateral a isométrica**: 1) dibujarlo de costado; 2) separar sus partes y acomodarlas sobre la grilla 2:1 para darles profundidad; 3) limpiar y rellenar los huecos
+
+## Objetos que se leen mal desde arriba
+
+* Visto solo desde arriba, un objeto alto y largo puede confundirse con otra cosa (un barco que parece una torre). Se corrige mostrando un poco del **costado** o eligiendo un ángulo más claro
+* Pedí opiniones: si alguien no reconoce el objeto, ajustalo
+* Las tomas en **ángulo bajo** casi no se usan en el juego (no se ve por dónde se camina); quedan para escenas
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: encajar tiles isométricos
@@ -92,6 +131,7 @@ Ver el [cubo isométrico](../assets/perspectiva/cubo_isometrico.png) y la [líne
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * [Slynyrd — Pixelblog: isométrico](https://www.slynyrd.com/blog)
 * [Lospec — Isometric Pixel Art tutorials](https://lospec.com/pixel-art-tutorials)
 * Libro: *Perspective Made Easy* — Ernest Norling

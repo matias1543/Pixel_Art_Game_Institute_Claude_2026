@@ -116,6 +116,32 @@ aseprite -b heroe.aseprite --scale 4 --save-as heroe_x4.gif
 
 * **Scripts en Lua** (*File > Scripts*): automatizan tareas repetitivas (generar rampas, exportar todo un proyecto, renombrar capas). Ejemplo en [Producción y pipeline](pipeline.md#automatización)
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), prólogo y capítulo 7. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Las cuatro herramientas mínimas
+
+* Cualquier programa sirve si tiene estas cuatro, **sin suavizado**:
+
+| Herramienta | Para qué | Cuidado con |
+|---|---|---|
+| Lápiz de 1 px | Poner píxeles exactos | Que no tenga suavizado ni presión |
+| Cuentagotas | Tomar un color de la imagen (suele estar en el clic derecho o en Alt) | — |
+| Goma | Borrar (o pintar con el color de fondo) | — |
+| Balde | Rellenar zonas | Un hueco en el contorno y se llena todo el lienzo |
+
+* **Evitar** al principio: pinceles con suavizado, degradados automáticos, desenfoques y filtros. El resultado no se puede predecir, y el pixel art se trata de control
+* **Mouse o tableta**: los dos sirven. El mouse da precisión de clic (bueno para limpiar); la tableta da trazos más naturales (buena para bocetar). El **teclado** es la tercera herramienta: aprender los atajos ahorra horas
+
+## La vista previa a tamaño real
+
+* Mientras se trabaja con mucho zoom, hay que tener **siempre** una ventana con la imagen al **100 %** (en Aseprite: *View > Preview*)
+* Lo que importa es cómo se ve a tamaño real; con zoom los errores se esconden o se exageran
+
+## Selección sin suavizado y rotaciones
+
+* La **herramienta de selección** (rectángulo y lazo) es la mejor aliada para corregir proporciones al final: se selecciona una parte y se mueve, sin redibujar. El lazo tiene que estar **sin suavizado**
+* Rotar un sprite con la herramienta común deforma las líneas. Aseprite incluye el algoritmo **RotSprite**, que da mejores resultados, pero **siempre** hay que limpiar a mano después
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: exportar desde la línea de comandos
@@ -147,6 +173,7 @@ aseprite -b heroe.aseprite \
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * [Aseprite — documentación oficial](https://www.aseprite.org/docs/)
 * [Aseprite — referencia de la CLI](https://www.aseprite.org/docs/cli/)
 * [Aseprite — API de scripting](https://www.aseprite.org/api/)

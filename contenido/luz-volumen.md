@@ -101,6 +101,50 @@
 * Con colores intermedios se puede sugerir **detalle menor que un píxel**: una línea que "parece" de medio píxel, un movimiento de medio píxel en animación
 * Se usa en animación (ver [Animación](animacion.md#animación-sub-píxel)) y en detalles finos
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulos 2, 5 y 8. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Anti-aliasing: cuánto y dónde
+
+![Sin AA, AA justo y AA de más](../assets/luz/aa_cantidad.png)
+
+* **Cuánto**: como guía, el tramo de AA mide **alrededor de la mitad** del escalón que suaviza. Mejor quedarse corto que pasarse: demasiado AA vuelve el pixel art borroso, parecido a una imagen vectorial
+* **Cuántos tonos**: empezá con **uno**; dos si el escalón es muy largo y tenés colores; tres solo con mucha experiencia
+* **Curvas planas** (casi horizontales): escalones largos → AA más largo
+* **Líneas de 45°**: casi nunca necesitan AA
+* **Cuándo sí**: estilos suaves y redondeados, retratos, arte que se ve grande, paletas con mucho contraste entre dos colores
+* **Cuándo no**: estilos que buscan un trazo crudo o "de crayón", sprites muy simples, colores con poco contraste entre sí
+
+### El AA cambia el grosor aparente
+
+![Boca con AA oscuro y con AA claro](../assets/luz/aa_grosor.png)
+
+* Con el **mismo** ancho de 1 px, un AA más **oscuro** hace que la línea parezca más gruesa y uno más **claro**, más fina
+* Esto es la base del **sub-píxel**: mover un color intermedio de lugar hace que la línea parezca moverse menos de un píxel
+
+## Bandas que copian el contorno
+
+![Banda pegada al contorno y banda cortada](../assets/luz/bandas_contorno.png)
+
+* Cuando una fila de sombra **copia exactamente** los escalones del contorno, las dos filas se "abrazan" y se ve una línea doble y tosca, sobre todo a tamaño real
+* Soluciones: **sacar** un píxel o dos de la fila, **agregar** uno para romper el paralelo, o usar anti-aliasing
+
+## Más patrones de tramado
+
+![Líneas paralelas, entrelazado, aleatorio sin limpiar y estilizado](../assets/luz/tramado_mas_patrones.png)
+
+* **Líneas paralelas**: muy usadas en consolas que se veían en televisores de tubo (CRT), donde la imagen borrosa mezclaba las líneas como si fueran un color nuevo. Hoy se ven como rayas
+* **Entrelazado**: parches de damas que se "tejen", con zonas que van y vuelven entre claro y oscuro. Da degradados más orgánicos
+* **Aleatorio**: suele salir de filtros; sin limpieza parece ruido. Si se usa, hay que acomodarlo a mano
+* **Estilizado**: formas propias (rombos, cruces, ladrillos) que funcionan a la vez como degradado y como **textura**
+* **Tramado como pincel suave**: aun con colores de sobra, unas pocas damas en el borde de una sombra la "difuminan" sin agregar un tono nuevo
+* Reglas: en tramado a mano alzada, **nunca** dejar dos píxeles del mismo color tocándose en un patrón de damas (aparece un "grumo"); y **no** tramar entre dos colores de **mucho contraste**
+
+## Sub-píxeles en imágenes quietas
+
+* Un **píxel dividido**: el valor de un píxel se reparte en dos píxeles vecinos, cada uno con la mitad de intensidad. Visto a tamaño real, la línea parece estar "entre" dos píxeles
+* Dónde se pone el AA **empuja** la forma: con el mismo contorno, mover los píxeles intermedios hace que una curva parezca inclinarse hacia un lado
+* La animación con sub-píxeles está en [Animación](animacion.md#sub-píxel-paso-a-paso)
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: pillow shading y luz direccional
@@ -134,6 +178,7 @@
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * [Pedro Medeiros (Saint11) — tutoriales de materiales y sombreado](https://saint11.art/blog/pixel-art-tutorials/)
 * [Slynyrd — Pixelblog: sombreado y texturas](https://www.slynyrd.com/blog)
 * Libro: *Color and Light* — James Gurney (luz en la naturaleza)

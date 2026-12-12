@@ -3,7 +3,7 @@
 ## Libros
 
 ### Pixel art
-* *Pixel Logic: A Guide to Pixel Art* — Michael Azzi
+* *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Libro de referencia de la carrera: sus nueve capítulos (arte de línea, anti-aliasing, color, legibilidad, tramado, perspectivas, limpieza, sub-píxel y animación) están trabajados en PA02–PA11. Se consigue en el sitio del autor (michafrar.com)
 * *Make Your Own Pixel Art* — Jennifer Dawe & Matthew Humphries
 
 ### Dibujo, color y diseño

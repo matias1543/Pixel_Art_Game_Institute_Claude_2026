@@ -5,3 +5,4 @@
 * [Ejercicio 3: Caminar y correr](ej3.md)
 * [Ejercicio 4: Salto completo](ej4.md)
 * [Ejercicio 5: Ataque](ej5.md)
+* [Ejercicio 6: Idle con sub-píxel](ej6.md)

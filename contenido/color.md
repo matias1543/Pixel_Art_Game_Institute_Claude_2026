@@ -86,6 +86,37 @@
 * Con modo **Indexed** o con un shader en el motor se pueden crear **variantes de color** de un mismo sprite: enemigos de distinto nivel, jugador 2, estados (envenenado, congelado)
 * Ver el shader de palette swap en [Integración en motores](motores.md#shaders-útiles)
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulo 3. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Negros y grises con intención
+
+![Negro puro, negro con tinte y grises bajo luz de color](../assets/color/negros_y_grises.png)
+
+* El **negro puro** (`#000000`) rara vez es necesario. Un violeta muy oscuro, un marrón o un azul profundo funcionan como negro y combinan mejor con el resto de la paleta
+* Las **sombras** también pueden tener tinte: una pared rosada con sombra violeta apagada se ve más rica que con sombra gris
+* Los **grises** son camaleones: bajo una luz de color (noche violeta, alarma roja, brillo tóxico verde) parecen del color de la luz. Mezclar dos complementarios da casi un gris, por eso sirven de puente entre colores
+
+## Saturación, no solo tono
+
+![Cuatro formas de mover la saturación en una rampa](../assets/color/saturacion_rampas.png)
+
+* El hue shift crea la atmósfera; la **saturación** decide qué zona llama la atención
+* Combinaciones habituales: saturación alta en los medios tonos (lo más común), luces vivas con sombras apagadas (sol fuerte) o sombras vivas con luces apagadas (materiales que absorben luz, como terciopelo)
+* No hay una fórmula: lo que importa es **probar** y comparar
+
+## Rampas cortas y colores compartidos
+
+* La cantidad de colores de una rampa depende del **tamaño**: en un sprite de 16 px, **2 o 3** tonos alcanzan; dos tonos casi iguales no se distinguen a esa escala
+* **Reutilizar** colores entre rampas mantiene la paleta chica y armónica: la sombra del pelo puede ser la misma que la de la madera
+* Cuidado: si dos objetos **que se tocan** usan los mismos colores, se funden en uno solo. Se separan con un color propio (por ejemplo, pelo rojo contra una pared de tono piel)
+* Cuando hay que reducir colores, se hace **por pasos**: primero unir tonos casi iguales, después compartir colores entre zonas y al final eliminar lo que casi no se ve (por ejemplo, un anti-aliasing de un color que aparece 2 veces)
+
+## Un color principal por personaje
+
+* Ayuda que cada personaje tenga un **color principal** (la mayor parte del cuerpo o lo más importante) y un **color secundario** que contraste y marque los detalles clave (boca, aletas, un ojo)
+* Muchos personajes muy reconocibles se resumen en **2 o 3 colores**
+* Un color mal elegido confunde: una nariz naranja en un murciélago puede leerse como un pico
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: hue shifting
@@ -121,6 +152,7 @@
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * [Lospec — Palette List](https://lospec.com/palette-list)
 * [Slynyrd — Pixelblog: paletas y hue shifting](https://www.slynyrd.com/blog)
 * [Coblis — simulador de daltonismo](https://www.color-blindness.com/coblis-color-blindness-simulator/)

@@ -125,6 +125,63 @@
 | Muerte | 6–12 |
 | Agacharse, trepar, deslizarse, dash… | según el diseño |
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), capítulos 8 y 9. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Tiempos: en unos, en dos y en milisegundos
+
+* **En unos**: cada cuadro es un dibujo distinto. **En dos**: cada dibujo dura dos cuadros. **En tres**: tres cuadros
+* Aseprite y muchos motores piden la duración en **milisegundos**. Referencia a 60 fps:
+
+| Ritmo | Cuadros de juego | Milisegundos |
+|---|---|---|
+| En unos | 1 | ≈ 17 ms |
+| En dos | 2 | ≈ 33 ms |
+| En tres | 3 | 50 ms |
+| En cuatro | 4 | ≈ 67 ms |
+| En seis | 6 | 100 ms |
+
+* No hace falta que todos los cuadros duren lo mismo: alargar las **poses clave** y acortar los intermedios da más fuerza
+
+## Sub-píxel, paso a paso
+
+![A, dos intermedios con sub-píxel y B](../assets/animacion/subpixel_cuadros.png)
+
+| Sin sub-píxel (2 cuadros) | Con sub-píxel (intermedios) |
+|---|---|
+| ![sin](../assets/animacion/subpixel_sin.gif) | ![con](../assets/animacion/subpixel_con.gif) |
+
+* **La idea**: un píxel no se puede partir, pero se puede **fingir** que algo se movió menos de un píxel cambiando el **color** de los píxeles vecinos
+* **Los vasos de agua**: imaginá cada píxel como un vaso. Para mover medio píxel, pasás la mitad del agua (el valor del color) al vaso de al lado. Los dos quedan "a medias", y el total sigue siendo un píxel
+* Reglas prácticas:
+  * Usá colores que **ya están** en el sprite; no inventes tonos nuevos
+  * La dirección del sub-píxel sigue el **ángulo de la forma**, no la del movimiento: si el pecho sube pero su borde es horizontal, los píxeles intermedios aparecen en filas horizontales
+  * Cuando una curva "gana" una fila nueva de píxeles, que aparezcan **2 o 3 píxeles** a la vez, no uno suelto
+  * **No** lo uses en la cara ni en los ojos: se deforman y se nota
+  * No hace falta en todo el cuerpo: solo donde ayuda (respiración, telas, pelo)
+  * Se usa sobre todo en los **intermedios muy cercanos a las poses clave** (las entradas y salidas lentas)
+* **Píxeles que nadan**: con pocos colores, en lugar de AA se mueven píxeles enteros **dentro** de la silueta, que no cambia. Sirve para frío, temblor o un idle muy sutil
+* Un atajo para estudiar (no para entregar): agrandar al 200 %, mover 1 píxel, volver al 100 % con suavizado y **limpiar a mano**. Muestra hacia dónde van los colores, pero nunca queda bien sin limpieza
+
+## Cuatro formas de construir una animación
+
+| Método | Cómo | Bueno para |
+|---|---|---|
+| **Siluetas** | Manchas planas de la pose, después se pinta y se limpia | Movimientos grandes; planificar rápido |
+| **Reciclaje** | Duplicar cuadros y mover, rotar, estirar o inclinar partes con la selección, después limpiar | Mantener al personaje "en modelo"; gestos chicos |
+| **Tradicional** | Animar grande (en papel o digital), achicar y limpiar en píxeles | Mucha animación con un estilo dibujado |
+| **Arte de línea** | Línea → color → sombreado → limpieza, cuadro por cuadro | Control total |
+
+* En reciclaje, **nunca** dejes partes solo deslizadas: sin retocar, el movimiento se ve robótico, como interpolado
+* Se combinan con *pose a pose* (primero las claves) o *todo seguido* (cuadro tras cuadro)
+
+## Trucos para pocos cuadros
+
+* Un ciclo convincente puede tener **3 cuadros**; con 4, uno se reutiliza
+* La **piel de cebolla** ayuda con formas simples, pero con muchos colores confunde; y en pixel art **no se puede dibujar "entre" dos líneas** que están a un píxel: mejor hacer intermedios que **se parezcan** a la clave más cercana
+* **Píxeles retrasados**: cuando una parte se mueve, los píxeles de alrededor la siguen uno o dos cuadros después (superposición en miniatura)
+* Evitá el **temblor de línea** (*boiling*): si cada cuadro se redibuja desde cero, los píxeles tiemblan aunque el personaje esté quieto. Usá la selección para mover partes
+* ¿Cuesta un ciclo de caminata? Hacé que el personaje **cruce la pantalla**, marcá dónde apoya cada pie y después volvé a centrar los cuadros
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: espaciado y timing
@@ -158,6 +215,7 @@
 * Escala de 1 a 10 según las [rúbricas](evaluacion.md)
 
 ## Bibliografía y material complementario
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Referencia de la sección de profundización de esta materia
 * Libro: *The Animator's Survival Kit* — Richard Williams
 * Libro: *The Illusion of Life: Disney Animation* — Frank Thomas & Ollie Johnston
 * [Pedro Medeiros (Saint11) — tutoriales de animación](https://saint11.art/blog/pixel-art-tutorials/)

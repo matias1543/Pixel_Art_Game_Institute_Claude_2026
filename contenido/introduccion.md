@@ -78,6 +78,30 @@
   * Mantener la **coherencia de estilo** entre muchas personas y muchos assets
   * Rotaciones y escalados en tiempo real rompen la grilla
 
+> 📖 **Profundización** con referencia en *Pixel Logic: A Guide to Pixel Art* (Michael Azzi, 2019), prólogo. Las ideas están explicadas con nuestras palabras y los ejemplos son propios.
+
+## Píxeles con intención: lo que no es pixel art
+
+* El pixel art se suele confundir con otras imágenes que **también tienen bordes duros**:
+  * **Arte con alias** (*aliased art*): cualquier dibujo hecho con herramientas sin suavizado. Puede estar hecho a mano alzada, con presión del lápiz y a mucho zoom, sin decidir píxel por píxel
+  * **Oekaki** y **arte binario**: estilos de dibujo digital con pincel duro, a veces grandes y con muchos colores
+* La diferencia no está en cómo se ve de lejos, sino en el **control**: en pixel art cada píxel se puede justificar. Por eso los filtros y las herramientas automáticas se usan poco
+* Una manera útil de pensarlo: el pixel art se parece a la **escultura en 2D**. Se arranca con una masa (silueta o boceto) y se **cincela** quitando y agregando píxeles
+
+## ¿De qué tamaño es el lienzo?
+
+* Se decide **al principio**, porque redimensionar pixel art sin romperlo es casi imposible
+* Para personajes jugables, conviene mirar la **proporción entre el sprite y la pantalla**:
+  * Un personaje que ocupa mucho alto de pantalla (por ejemplo, 16 px en una pantalla de 144 px de alto, ≈ 11 %) se ve bien pero deja poco nivel a la vista
+  * Uno chico (16 px en 360 px, ≈ 4 %) deja ver mucho nivel pero cuesta leer sus gestos
+* Si hay que cambiar el tamaño, **siempre con números enteros** (×2, ×3; nunca ×1,5) y **nunca** mezclar tamaños de píxel en una misma imagen
+
+## Cómo se hacían los sprites antes
+
+* En los años 80 y 90 muchos estudios dibujaban los sprites en **papel cuadriculado**, los apoyaban sobre una **tableta digitalizadora** y los copiaban píxel a píxel con un disco con mira (un "mouse" de precisión)
+* Otros trabajaban directo en la computadora con mouse y teclado, como se sigue haciendo hoy
+* La lección sigue vigente: **la herramienta no define al artista**. Se puede hacer buen pixel art con un mouse y un programa gratuito
+
 ## Ejemplos resueltos
 
 ### Ejemplo resuelto: elegir la resolución base
@@ -112,7 +136,7 @@
 * [Lospec — tutoriales y paletas](https://lospec.com/)
 * [Pedro Medeiros (Saint11) — tutoriales de pixel art](https://saint11.art/blog/pixel-art-tutorials/)
 * [Slynyrd — Pixelblog](https://www.slynyrd.com/blog)
-* Libro: *Pixel Logic* — Michael Azzi
+* Libro: *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019)
 * Para estudiar referentes: buscar el trabajo y las entrevistas de artistas como Paul Robertson, Arne Niklas Jansson o Pedro Medeiros
 
 ## Autoevaluación

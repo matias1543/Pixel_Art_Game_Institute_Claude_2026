@@ -6,6 +6,7 @@
 | **9-slice / 9-patch** | División de un panel en 9 partes para escalarlo sin deformar las esquinas |
 | **Anti-aliasing (AA)** | Colores intermedios que suavizan escalones de líneas y curvas; en pixel art se hace a mano |
 | **Anticipación** | Movimiento previo en dirección contraria a la acción principal |
+| **Arte con alias** | Dibujo hecho con herramientas sin suavizado, pero sin decidir cada píxel; parecido al pixel art de lejos, distinto en el control |
 | **Atlas (texture atlas)** | Una textura que contiene muchos sprites distintos |
 | **Autotiling** | Selección automática del tile correcto según los vecinos |
 | **Banding** | Bandas de color paralelas que siguen el contorno y forman escalones visibles |
@@ -18,6 +19,7 @@
 | **Dimétrica 2:1** | Proyección que en juegos se llama "isométrica": 2 px horizontales por 1 vertical |
 | **Dithering** | Alternar píxeles de dos colores para simular un tercero o una transición |
 | **Doble (double)** | Píxel extra en una esquina que engorda una línea (forma de L) |
+| **En unos / en dos** | Animar con un dibujo por cuadro (en unos) o con cada dibujo repetido dos cuadros (en dos) |
 | **Extrude** | Repetir el borde de un tile hacia afuera para evitar costuras |
 | **Frame** | Cada cuadro de una animación |
 | **Hi-bit** | Pixel art moderno con muchos colores y efectos |
@@ -32,6 +34,7 @@
 | **Jaggies** | Escalones irregulares en una línea |
 | **Key frame** | Pose clave de una animación |
 | **Line of action** | Curva que define la dirección y energía de una pose |
+| **Línea perezosa** | Línea que no describe nada (ni volumen, ni material, ni dirección); está solo por estar |
 | **Mixels** | Píxeles de distinto tamaño mezclados en la misma imagen |
 | **Mockup** | Imagen falsa de cómo se verá el juego, a resolución real |
 | **Nearest neighbor** | Escalado/filtrado que conserva los píxeles nítidos |
@@ -45,6 +48,8 @@
 | **Pixels Per Unit (PPU)** | Cuántos píxeles equivalen a una unidad del motor (Unity) |
 | **Placeholder** | Arte temporal con el tamaño correcto |
 | **Prop** | Objeto decorativo o interactivo del escenario |
+| **Píxel dividido** | Valor de un píxel repartido entre dos vecinos para que una línea parezca estar entre ellos |
+| **Píxeles que nadan** | Píxeles enteros que se mueven dentro de una silueta quieta para sugerir un movimiento sutil |
 | **Rampa** | Secuencia de colores de oscuro a claro para un material |
 | **Resolución base** | Resolución interna del juego antes de escalar |
 | **Rim light** | Luz que delinea el borde de una forma a contraluz |
@@ -59,12 +64,15 @@
 | **Squash & stretch** | Aplastar y estirar para dar peso y elasticidad |
 | **Sub-píxel** | Sugerir detalle o movimiento menor a un píxel mediante color |
 | **Tag** | Rango de frames con nombre (Aseprite) |
+| **Tangente** | Dos partes del dibujo que se tocan y se confunden (una boca pegada al mentón) |
+| **Temblor de línea (boiling)** | Píxeles que tiemblan entre cuadros porque cada uno se redibujó desde cero |
 | **Terminador** | Borde entre la zona iluminada y la sombra |
 | **Terrain** | Sistema de autotiling de Godot |
 | **Tile** | Bloque cuadrado repetible que forma el escenario |
 | **Tilemap** | Nivel construido con tiles |
 | **Tileset** | Conjunto de tiles |
 | **Timing** | Duración de cada frame |
+| **Tramado entrelazado** | Parches de damas que se tejen entre sí para un degradado más orgánico |
 | **Valor** | Qué tan claro u oscuro es un color |
 | **Wang tiles (2-corner / 2-edge)** | Sistemas de autotile de 16 tiles por esquinas o lados |
 | **Y-sorting** | Dibujar delante lo que está más abajo en pantalla |
