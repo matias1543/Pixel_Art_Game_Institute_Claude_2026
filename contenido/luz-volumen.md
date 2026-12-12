@@ -9,6 +9,8 @@
 >
 > **Conocimientos previos:** PA04, PA05
 
+> 🎬 **Video de la clase:** [Luz, volumen y texturas, con Pixi (1:27)](../videos/PA06_luz_volumen_y_texturas.mp4) · verlo antes o después de leer
+
 ## Sombrear con una fuente de luz
 
 * Definir **de dónde viene la luz** antes de sombrear. La convención más usada en juegos: **arriba a la izquierda** o **arriba al frente**

@@ -10,6 +10,8 @@
 >
 > **Conocimientos previos:** PA13
 
+> 🎬 **Video de la clase:** [Producción y pipeline, con Pixi (1:10)](../videos/PA14_produccion_y_pipeline.mp4) · verlo antes o después de leer
+
 ## La guía de estilo (art bible)
 
 * Documento que garantiza que **todo el arte del juego** parezca hecho por la misma mano. Plantilla:

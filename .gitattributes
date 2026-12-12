@@ -5,3 +5,6 @@
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.sh text eol=lf
+
+# Los videos de las clases (videos/) son archivos comunes, no LFS: pesan pocos MB
+videos/*.mp4 -filter -diff -merge -text

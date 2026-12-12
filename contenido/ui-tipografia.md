@@ -9,6 +9,8 @@
 >
 > **Conocimientos previos:** PA05; se recomienda cursar en paralelo Game Design GD15 (UX)
 
+> 🎬 **Video de la clase:** [Interfaz y tipografía pixel, con Pixi (0:59)](../videos/PA12_interfaz_y_tipografia.mp4) · verlo antes o después de leer
+
 ## La UI en pixel art
 
 * La interfaz es la parte del juego que **más se lee**: tiene que ser clara antes que bonita

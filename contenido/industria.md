@@ -11,6 +11,8 @@
 >
 > **Nota del departamento:** no todos los que cursan buscan trabajar como artistas. Si tu objetivo es desarrollar o diseñar juegos, el portfolio de arte te sirve para **demostrar** que podés producir y dirigir arte coherente en tus propios proyectos
 
+> 🎬 **Video de la clase:** [Industria y portfolio, con Pixi (1:09)](../videos/PA16_industria_y_portfolio.mp4) · verlo antes o después de leer
+
 ## Roles
 
 * **Pixel Artist / 2D Artist**: sprites, tiles, fondos, UI

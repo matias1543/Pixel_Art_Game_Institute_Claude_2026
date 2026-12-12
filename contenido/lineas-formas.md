@@ -10,6 +10,8 @@
 >
 > **Conocimientos previos:** PA01, PA03
 
+> 🎬 **Video de la clase:** [Líneas y formas, con Pixi (1:35)](../videos/PA04_lineas_y_formas.mp4) · verlo antes o después de leer
+
 ## El píxel como unidad
 
 * En pixel art no hay trazos "finos" ni "gruesos" intermedios: el trazo mínimo es **1 píxel**

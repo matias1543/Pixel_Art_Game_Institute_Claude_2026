@@ -9,6 +9,8 @@
 >
 > **Conocimientos previos:** Ninguno
 
+> 🎬 **Video de la clase:** [Introducción al pixel art, con Pixi (2:27)](../videos/PA02_introduccion_al_pixel_art.mp4) · verlo antes o después de leer
+
 ## ¿Qué es el pixel art?
 
 * El **pixel art** es una forma de arte digital donde la imagen se construye **píxel por píxel**, con control deliberado de cada uno

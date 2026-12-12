@@ -12,6 +12,8 @@
 >
 > **Nota del departamento:** si nunca dibujaste, es normal que esta materia cueste. El dibujo es una habilidad motriz y perceptiva: mejora con **horas de práctica**, no con más teoría. Por eso el sketchbook diario forma parte de la nota. Si ya dibujás, usá esta materia para revisar fundamentos que se suelen saltear (medir, valor, luz)
 
+> 🎬 **Video de la clase:** [Fundamentos de dibujo, con Pixi (1:36)](../videos/PA01_fundamentos_de_dibujo.mp4) · verlo antes o después de leer
+
 > Módulo de nivelación. El pixel art es dibujo con una restricción muy fuerte: cada píxel cuenta. Por eso los fundamentos (forma, luz, color, composición, anatomía) importan **más**, no menos. Un mal dibujo no se arregla con buenos píxeles.
 
 ## Ver antes de dibujar

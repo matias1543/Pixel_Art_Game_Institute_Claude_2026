@@ -8,6 +8,8 @@
 >
 > **Conocimientos previos:** PA08, PA11
 
+> 🎬 **Video de la clase:** [Especialidades y estilos avanzados, con Pixi (1:03)](../videos/PA15_especialidades.mp4) · verlo antes o después de leer
+
 ## Retratos
 
 * Usados en diálogos, menús de personaje y cinemáticas: 48×48 a 128×128

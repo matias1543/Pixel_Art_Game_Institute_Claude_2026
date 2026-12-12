@@ -9,6 +9,8 @@
 >
 > **Conocimientos previos:** PA08
 
+> 🎬 **Video de la clase:** [Efectos visuales, con Pixi (1:08)](../videos/PA09_efectos_visuales.mp4) · verlo antes o después de leer
+
 ## El rol de los efectos
 
 * Los VFX dan **feedback** (el golpe conectó), **comunican** (este ataque viene), y dan **impacto** y **juice**

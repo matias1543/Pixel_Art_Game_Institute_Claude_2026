@@ -9,6 +9,8 @@
 >
 > **Conocimientos previos:** PA10
 
+> 🎬 **Video de la clase:** [Perspectivas y proyecciones, con Pixi (1:18)](../videos/PA11_perspectivas.mp4) · verlo antes o después de leer
+
 ## Proyecciones en juegos 2D
 
 * Los juegos 2D casi nunca usan perspectiva real con puntos de fuga. Usan **proyecciones** que mantienen la grilla:

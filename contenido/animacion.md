@@ -12,6 +12,8 @@
 >
 > **Nota del departamento:** La animación también es diseño: una anticipación de 300 ms puede arruinar el control (ver Game Design GD06, game feel). Probá las animaciones **en el juego**, no solo en Aseprite
 
+> 🎬 **Video de la clase:** [Animación, con Pixi (1:29)](../videos/PA08_animacion.mp4) · verlo antes o después de leer
+
 ## Conceptos básicos
 
 * Animar en pixel art es dibujar **cuadro por cuadro** (*frame by frame*)

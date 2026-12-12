@@ -11,6 +11,8 @@
 >
 > **Nota del departamento:** Coordiná con la carrera de Game Design (GD12): un enemigo bien dibujado que no comunica su rol es un problema de diseño, no solo de arte
 
+> 🎬 **Video de la clase:** [Sprites y personajes, con Pixi (1:20)](../videos/PA07_sprites_y_personajes.mp4) · verlo antes o después de leer
+
 ## ¿Qué es un sprite?
 
 * Un **sprite** es una imagen 2D que representa un objeto del juego: personaje, enemigo, ítem, proyectil, efecto

@@ -27,6 +27,7 @@ ENTREGAS.md                cómo entregar
 
 * Cada materia indica **departamento, profesor responsable, correlativas, objetivos y conocimientos previos**, y termina con errores frecuentes, actividades, criterios de evaluación, bibliografía y autoevaluación
 * [Plan de estudios](contenido/plan-de-estudios.md) · [Cronograma](contenido/cronograma.md) · [Evaluación y rúbricas](contenido/evaluacion.md) · [Glosario](contenido/glosario.md) · [Bibliografía](contenido/bibliografia.md) · [Plantillas](plantillas/README.md) · [Resoluciones](ejercicios/resultados/README.md) · [Cómo entregar](ENTREGAS.md)
+* 🎬 [Videos de las clases](videos/README.md): uno por materia, animados y presentados por Pixi
 
 ## Programa
 

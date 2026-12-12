@@ -10,6 +10,8 @@
 >
 > **Conocimientos previos:** PA01 (valor), PA03
 
+> 🎬 **Video de la clase:** [Color y paletas, con Pixi (1:30)](../videos/PA05_color_y_paletas.mp4) · verlo antes o después de leer
+
 ## Modelos de color
 
 * **RGB**: cómo la pantalla mezcla rojo, verde y azul. Útil técnicamente, poco intuitivo para elegir colores

@@ -11,6 +11,8 @@
 >
 > **Nota del departamento:** la línea de comandos y los scripts de Lua son opcionales; si programás, te van a resultar naturales. Usalos para **eliminar trabajo repetitivo**, no para reemplazar la práctica de dibujo. Aprender Aseprite no es aprender pixel art
 
+> 🎬 **Video de la clase:** [Herramientas, con Pixi (1:26)](../videos/PA03_herramientas.mp4) · verlo antes o después de leer
+
 ## Software
 
 | Programa | Precio | Fortalezas |

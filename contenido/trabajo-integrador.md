@@ -7,6 +7,8 @@
 > * Demostrar criterio artístico **y** funcional: el arte tiene que verse bien y comunicar el juego
 > * Terminar un proyecto con alcance realista
 
+> 🎬 **Video de la clase:** [Proyecto integrador, con Pixi (1:03)](../videos/PA17_proyecto_integrador.mp4) · verlo antes o después de leer
+
 ## Proyectos de nivel previos
 
 | Nivel | Proyecto | Entregables | Aprobación |

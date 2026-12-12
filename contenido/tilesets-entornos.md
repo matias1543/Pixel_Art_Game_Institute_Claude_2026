@@ -12,6 +12,8 @@
 >
 > **Nota del departamento:** Esta materia se cruza con Game Design GD14 (level design): un tileset se diseña para que el nivel **comunique**, no solo para que se vea bien
 
+> 🎬 **Video de la clase:** [Tilesets y entornos, con Pixi (1:03)](../videos/PA10_tilesets_y_entornos.mp4) · verlo antes o después de leer
+
 ## ¿Qué es un tileset?
 
 * Un **tile** es un bloque cuadrado (8×8, 16×16, 32×32…) que se repite para construir el escenario

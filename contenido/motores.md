@@ -11,6 +11,8 @@
 >
 > **Nota del departamento:** si programás, las resoluciones dan **guía y pseudocódigo** y la implementación completa queda para comparar después; evitá la sobreingeniería (un script de 20 líneas que resuelve el problema es mejor que un sistema genérico). Si no programás, la parte esencial es la **configuración** del motor, que no requiere código, y los shaders se pueden usar ya hechos entendiendo qué hacen
 
+> 🎬 **Video de la clase:** [Integración en motores, con Pixi (1:15)](../videos/PA13_integracion_en_motores.mp4) · verlo antes o después de leer
+
 ## Principios
 
 * El motor tiene que mostrar el pixel art **exactamente como lo dibujaste**. Los tres enemigos:
