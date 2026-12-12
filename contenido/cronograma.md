@@ -8,6 +8,8 @@
 
 ## Nivel 1 — Fundamentos
 
+> 📘 Cada clase de este nivel tiene su **lección guiada** en el [libro de clases](../lecciones/README.md): explicación paso a paso, prácticas cortas y el ejercicio partido en pasos.
+
 | Clase | Materia | Tema | Práctica |
 |---|---|---|---|
 | 1 | [PA00](evaluacion-diagnostica.md) | Evaluación diagnóstica | [Diagnóstica](../ejercicios/consignas/diagnostico/ej1.md) |

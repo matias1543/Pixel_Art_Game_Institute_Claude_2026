@@ -10,6 +10,8 @@
 > **Conocimientos previos:** Ninguno
 
 > 🎬 **Video de la clase:** [Introducción al pixel art, con Pixi (2:27)](../videos/PA02_introduccion_al_pixel_art.mp4) · verlo antes o después de leer
+>
+> 📘 **Lecciones guiadas:** [clase 6](../lecciones/clase-06.md) · [clase 7](../lecciones/clase-07.md) · paso a paso, con prácticas cortas
 
 ## ¿Qué es el pixel art?
 

@@ -11,6 +11,8 @@
 > **Conocimientos previos:** PA01 (valor), PA03
 
 > 🎬 **Video de la clase:** [Color y paletas, con Pixi (1:30)](../videos/PA05_color_y_paletas.mp4) · verlo antes o después de leer
+>
+> 📘 **Lecciones guiadas:** [clase 12](../lecciones/clase-12.md) · [clase 13](../lecciones/clase-13.md) · [clase 14](../lecciones/clase-14.md) · paso a paso, con prácticas cortas
 
 ## Modelos de color
 

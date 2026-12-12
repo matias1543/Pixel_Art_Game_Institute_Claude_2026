@@ -11,6 +11,8 @@
 > **Conocimientos previos:** PA01, PA03
 
 > 🎬 **Video de la clase:** [Líneas y formas, con Pixi (1:35)](../videos/PA04_lineas_y_formas.mp4) · verlo antes o después de leer
+>
+> 📘 **Lecciones guiadas:** [clase 10](../lecciones/clase-10.md) · [clase 11](../lecciones/clase-11.md) · paso a paso, con prácticas cortas
 
 ## El píxel como unidad
 

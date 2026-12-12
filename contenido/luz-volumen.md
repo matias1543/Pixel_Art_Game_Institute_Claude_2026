@@ -10,6 +10,8 @@
 > **Conocimientos previos:** PA04, PA05
 
 > 🎬 **Video de la clase:** [Luz, volumen y texturas, con Pixi (1:27)](../videos/PA06_luz_volumen_y_texturas.mp4) · verlo antes o después de leer
+>
+> 📘 **Lecciones guiadas:** [clase 15](../lecciones/clase-15.md) · [clase 16](../lecciones/clase-16.md) · [clase 17](../lecciones/clase-17.md) · paso a paso, con prácticas cortas
 
 ## Sombrear con una fuente de luz
 
