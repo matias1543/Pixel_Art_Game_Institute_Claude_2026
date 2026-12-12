@@ -125,6 +125,21 @@
 | Muerte | 6–12 |
 | Agacharse, trepar, deslizarse, dash… | según el diseño |
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: espaciado y timing
+![Pelota liviana y pesada](../ejercicios/resultados/animacion/ej1/liviana_vs_pesada.gif)
+* La pelota liviana cae con espaciado creciente (acelera), se aplasta mucho y rebota alto. La pesada casi no se deforma y rebota poco. El **mismo** movimiento cuenta materiales distintos según el timing y la deformación
+
+### Ejemplo resuelto: movimiento menor a un píxel
+* Un personaje en idle "respira" 0,5 px. En lugar de mover todo, se cambia **el color** de los píxeles del borde de los hombros en un frame (un tono intermedio): el ojo percibe un movimiento sutil
+
+### Ejemplo en un juego
+* En *Blasphemous* (The Game Kitchen, 2019) los golpes de espada usan estelas (smears) de uno o dos frames: el arma parece moverse más rápido de lo que se podría dibujar frame a frame
+
+### Contraejemplo
+* Todos los frames con la misma duración: el movimiento se ve robótico, sin aceleración ni peso
+
 ## Errores frecuentes
 * Timing uniforme en todos los cuadros
 * El personaje "tiembla" o cambia de volumen entre cuadros
@@ -154,3 +169,14 @@
 3. ¿Qué es un smear frame?
 4. ¿Cómo se anima un movimiento menor a un píxel?
 5. ¿Por qué el salto se divide en varias animaciones separadas?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. **Key frames**: las poses principales que definen la acción. **Breakdowns**: las poses que definen cómo se pasa de una a otra (el arco, el peso). **In-betweens**: los intermedios que suavizan.
+2. **Contacto**, **bajada** (el peso cae), **paso** (la pierna libre pasa) y **subida** (el empuje).
+3. Un frame que dibuja la **estela** o el recorrido de algo que se mueve muy rápido (un arma, un brazo), para que el ojo lea la velocidad.
+4. Cambiando el color o el valor de los píxeles del borde (un tono intermedio) en lugar de mover el contorno: es una forma de anti-aliasing animado.
+5. Porque cada parte depende del juego: la subida dura lo que dure el impulso, el ápice ocurre cuando la velocidad vertical es casi 0 y la caída depende de la altura. Con partes separadas, el motor elige según el estado.
+
+</details>

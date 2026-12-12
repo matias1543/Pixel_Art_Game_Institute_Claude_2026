@@ -116,6 +116,22 @@ aseprite -b heroe.aseprite --scale 4 --save-as heroe_x4.gif
 
 * **Scripts en Lua** (*File > Scripts*): automatizan tareas repetitivas (generar rampas, exportar todo un proyecto, renombrar capas). Ejemplo en [Producción y pipeline](pipeline.md#automatización)
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: exportar desde la línea de comandos
+```bash
+aseprite -b heroe.aseprite \
+  --sheet heroe_sheet.png --sheet-type packed \
+  --data heroe_sheet.json --format json-array --list-tags
+```
+* Resultado: `heroe_sheet.png` con todos los frames y `heroe_sheet.json` con la posición y duración de cada uno, y los tags (`idle`, `walk`...) para que el motor sepa dónde empieza cada animación
+
+### Ejemplo resuelto: palette swap en modo Indexed
+* Un sprite en Indexed guarda **números** de la paleta. Si el color 5 era rojo y lo cambiás a violeta, todos los píxeles con el 5 pasan a violeta al instante. Así se hacen los enemigos de élite y el "jugador 2"
+
+### Contraejemplo
+* Dibujar sin la ventana de Preview y revisar todo con zoom ×800: los errores de legibilidad (silueta, contraste) solo se ven a tamaño real
+
 ## Errores frecuentes
 * Trabajar siempre con zoom y nunca mirar el preview al 100 %
 * Usar herramientas de selección y transformación (rotar, escalar) que destruyen los píxeles
@@ -143,3 +159,14 @@ aseprite -b heroe.aseprite --scale 4 --save-as heroe_x4.gif
 3. ¿Qué es un tag y para qué se usa al exportar?
 4. ¿Por qué conviene dejar siempre abierta la ventana de preview?
 5. Escribí el comando de Aseprite para exportar un archivo como sprite sheet con JSON.
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Evita los **dobles** al dibujar líneas a mano: Aseprite elimina automáticamente el píxel que formaría una "L".
+2. Los píxeles guardan el **índice** de la paleta: se puede cambiar un color y se actualiza todo el sprite (palette swap), y es imposible usar por error un color fuera de la paleta.
+3. Un nombre para un rango de frames (por ejemplo, `walk` del 5 al 12). Al exportar con `--list-tags`, el JSON incluye los tags y el motor sabe qué frames forman cada animación.
+4. Porque muestra el sprite a **tamaño real** mientras trabajás ampliado: la legibilidad se juzga al 100 %.
+5. `aseprite -b archivo.aseprite --sheet archivo_sheet.png --data archivo_sheet.json --format json-array --list-tags`
+
+</details>

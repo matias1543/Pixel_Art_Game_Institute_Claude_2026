@@ -74,6 +74,18 @@
 * **Screen shake** y **hit stop**: no son arte, pero completan el impacto
 * **Luces 2D** (Unity URP 2D, Godot `PointLight2D`) para destellos e iluminación dinámica
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: explosión en 5 pasos
+![Explosión](../ejercicios/resultados/vfx/ej3/explosion.gif)
+* Destello (frames 1 y 2, los más rápidos), bola de fuego (3 y 4), humo (5 y 6), escombros (5 a 10) y disipación (7 a 12, los más lentos)
+
+### Ejemplo en un juego
+* En *Nuclear Throne* (Vlambeer, 2015) los disparos y explosiones son exagerados, pero cortos y acompañados de screen shake: dan impacto sin tapar a los enemigos por mucho tiempo
+
+### Contraejemplo
+* Un efecto de ataque del jugador grande y opaco que dura medio segundo: tapa el ataque del enemigo que viene y el jugador recibe un golpe que no pudo ver
+
 ## Errores frecuentes
 * Efectos largos que tapan la acción
 * Efectos del jugador que esconden peligros
@@ -101,3 +113,14 @@
 3. ¿Por qué los efectos del jugador no deben tapar a los enemigos?
 4. ¿Qué parte de una llama es más clara?
 5. Nombrá dos recursos del motor que complementan los VFX dibujados.
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. **Inicio** (breve, concentra energía), **pico** (el momento de máxima expansión) y **disipación** (se rompe en partes más chicas y desaparece; es la más larga).
+2. Destello, bola de fuego que crece, humo que reemplaza al fuego, escombros que salen en arco y disipación del humo.
+3. Porque el jugador tiene que ver las anticipaciones y los ataques enemigos para reaccionar: un efecto propio que los tapa le hace perder información y se siente injusto.
+4. La **base**, cerca del combustible: es la parte más caliente (amarilla o casi blanca); las puntas son más rojas y oscuras.
+5. Por ejemplo: sistemas de partículas, luces 2D, screen shake, hit stop, shaders (flash, distorsión).
+
+</details>

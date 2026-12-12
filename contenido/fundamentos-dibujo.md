@@ -88,6 +88,23 @@
 * **Ritmo y repetición** con variación
 * **Coherencia**: mismo nivel de detalle, mismo tipo de luz, misma paleta en todo el juego
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: lenguaje de formas
+![Siluetas por forma](../ejercicios/resultados/fundamentos/ej1/siluetas_formas.png)
+* La misma consigna ("un personaje") con tres formas base comunica tres cosas distintas **antes** de agregar color o detalle: amable (círculo), fuerte (cuadrado), peligroso (triángulo)
+
+### Ejemplo resuelto: luz sobre formas
+![Formas iluminadas](../ejercicios/resultados/fundamentos/ej3/formas_iluminadas.png)
+* Luz desde arriba a la izquierda: la cara superior del cubo es la más clara y la derecha la más oscura; en la esfera, la sombra proyectada cae abajo a la derecha y la oclusión es el punto más oscuro
+
+### Ejemplo en un juego: el valor separa al personaje
+![Estudio de valor](../ejercicios/resultados/fundamentos/ej4/estudio_valor.png)
+* Reducida a 4 valores, la escena muestra que el personaje es el único lugar donde conviven el blanco y el negro: por eso se lo ve primero
+
+### Contraejemplo
+* Un personaje con brazos pegados al cuerpo: en silueta es un rectángulo y no se entiende qué hace. Separar los brazos (aunque sea 1 px) lo vuelve legible
+
 ## Errores frecuentes
 * Dibujar "de memoria" lo que uno cree que ve en lugar de observar
 * Empezar por los detalles antes de la forma general
@@ -119,3 +136,14 @@
 3. Nombrá las zonas de luz sobre una esfera, de la más clara a la más oscura.
 4. ¿Por qué conviene revisar el trabajo en escala de grises?
 5. ¿Cuántas cabezas de alto tiene un personaje chibi típico?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Porque el jugador reconoce personajes, enemigos y objetos **en movimiento y en una fracción de segundo**, muchas veces a tamaño chico: la silueta es lo primero (y a veces lo único) que se lee.
+2. Triángulos: peligro, agresividad, dinamismo. Círculos: amabilidad, suavidad, algo inofensivo. (Cuadrados: estabilidad y fuerza.)
+3. Brillo, luz directa, medio tono, terminador, luz rebotada, sombra propia, oclusión (y la sombra proyectada fuera de la esfera). La luz rebotada es siempre más oscura que cualquier zona iluminada.
+4. Porque la legibilidad depende sobre todo del **valor**: en grises se ve si las zonas se separan y si el personaje se distingue del fondo, sin que el color engañe.
+5. Entre **2 y 3** cabezas de alto.
+
+</details>

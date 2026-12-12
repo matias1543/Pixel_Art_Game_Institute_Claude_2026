@@ -2,6 +2,15 @@
 
 [Ver consigna](../../../consignas/motores/ej3.md)
 
+> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+
+## Respuesta
+
+* **Hit flash**: el shader mezcla el color de la textura con blanco según una intensidad (0 a 1) y conserva la transparencia; el script la pone en 1 y la vuelve a 0 a los 0,1 s
+* **Contorno de 1 px**: un píxel transparente se pinta si alguno de sus 4 vecinos es opaco; el sprite necesita 1 px de margen transparente
+* **Palette swap**: reemplazo de colores (simple) o por índice con una textura de paleta (escala mejor)
+* La guía de abajo explica cada decisión; los shaders completos están al final
+
 ## Guía (intentá implementarlo con esto antes de mirar el código)
 
 **Flash de daño:** mezclar el color de la textura con un color de flash según una intensidad (0 a 1), conservando la transparencia.
@@ -34,3 +43,12 @@ si textura.a < 0.5:
 * [`enemigo.gd`](enemigo.gd) (uso desde un script)
 
 </details>
+
+## Autocorrección (sobre 10)
+
+| Criterio | Puntos |
+|---|---|
+| Hit flash duro de 0,1 s | 3 |
+| Contorno de 1 px que no se corta | 3 |
+| Palette swap funcionando y enfoque justificado | 3 |
+| Explicación de cada shader | 1 |

@@ -146,6 +146,18 @@ app.refresh()
 
 * Sumar siempre **revisiones e integración** (30–50 % extra)
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: estimación de horas
+* 8 enemigos × 4 animaciones × 5 frames = **160 frames**. Si medís que tardás 25 minutos por frame: 160 × 25 = 4.000 min ≈ **67 h**, más diseño, revisiones y un margen del 20 %
+
+### Ejemplo resuelto: sprite sheet contra texture atlas
+* **Sprite sheet**: todos los frames de un personaje en una grilla regular
+* **Texture atlas**: muchos sprites distintos empaquetados en una textura, con un archivo de datos que dice dónde está cada uno (menos espacio vacío, menos cambios de textura en el motor)
+
+### Contraejemplo
+* Dos artistas editando el mismo `.aseprite` el mismo día: Git no puede combinar archivos binarios y uno de los dos pierde su trabajo
+
 ## Errores frecuentes
 * Guía de estilo genérica sin números ni ejemplos
 * Exportar a mano cientos de archivos
@@ -174,3 +186,14 @@ app.refresh()
 3. ¿Para qué sirve el extrude en los tiles?
 4. ¿Por qué hay que coordinar quién edita cada archivo `.aseprite`?
 5. ¿Qué es un placeholder y por qué ayuda al equipo?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Por ejemplo: resolución y escala, paleta y uso del color, contorno, luz y sombreado, proporciones de personajes, animación (fps y cantidad de frames), UI y tipografía, y ejemplos de qué hacer y qué no.
+2. La **sprite sheet** ordena los frames de una animación o personaje en una grilla; el **texture atlas** empaqueta muchos sprites distintos de forma optimizada, con un archivo de coordenadas.
+3. Para repetir el borde de cada tile 1 px hacia afuera y evitar que aparezcan líneas finas entre tiles cuando la cámara se mueve o escala.
+4. Porque son archivos binarios: Git no puede combinar dos versiones y una de las dos se pierde. Hay que asignar responsables o usar bloqueo de archivos (Git LFS locking).
+5. Un asset provisorio (formas simples con el tamaño y los tiempos correctos) que permite programar y probar el juego antes de tener el arte final, y descubrir problemas de escala o legibilidad temprano.
+
+</details>

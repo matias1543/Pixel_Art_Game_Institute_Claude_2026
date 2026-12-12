@@ -62,6 +62,18 @@
 * Feedback de botones: presionado (1 px más abajo, más oscuro), resaltado, deshabilitado
 * Animaciones cortas en la UI (aparecer, desaparecer, selección) dan "juice"
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: 9-slice
+![Panel 9-slice](../ejercicios/resultados/ui/ej2/panel_nine_slice.png)
+* Un panel de 24×24 cortado a 8 px de cada borde sirve para cualquier tamaño: las esquinas no cambian y los bordes y el centro se **repiten**
+
+### Ejemplo resuelto: medidas de una fuente
+* Mayúsculas de 7 px + 2 px reservados arriba para los acentos de las mayúsculas + 2 px de descendentes = 11 px de alto total; con 1 px de separación, el interlineado es de **12 px**
+
+### Contraejemplo
+* Estirar el panel en lugar de repetirlo: el borde de 1 px pasa a medir 3 px de un lado y 1 de otro, y los píxeles se deforman
+
 ## Errores frecuentes
 * HUD que compite con el juego
 * Fuentes ilegibles a tamaño real
@@ -90,3 +102,14 @@
 3. ¿Qué caracteres no pueden faltar en una fuente para un juego en español?
 4. ¿Por qué muchos juegos renderizan la UI a una resolución distinta que el juego?
 5. ¿Cómo mostrarías que un botón está deshabilitado sin depender solo del color?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Permite usar un solo panel para cualquier tamaño sin deformar las esquinas. Repetir conserva el tamaño de los píxeles; estirar los deforma.
+2. En la **monoespaciada** todas las letras ocupan el mismo ancho (la `i` igual que la `m`); en la **proporcional** cada letra tiene su ancho. La proporcional se lee mejor y entra más texto.
+3. á é í ó ú ü ñ, sus mayúsculas Á É Í Ó Ú Ü Ñ, y los signos de apertura ¿ ¡.
+4. Para tener más espacio para texto y mejor legibilidad (por ejemplo, el juego a ×4 y la UI a ×2), a costa de cuidar que los estilos combinen.
+5. Con menor contraste o un patrón de dithering, un ícono de candado, sin animación al pasar el cursor y con un texto o tooltip que explique por qué no está disponible.
+
+</details>

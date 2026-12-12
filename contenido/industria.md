@@ -67,6 +67,19 @@
 * Respetar la **guía de estilo** aunque no sea tu estilo favorito
 * Entender las necesidades de **programación y diseño** (hitboxes, pivotes, nombres)
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: presupuesto freelance
+* Encargo: 8 enemigos de 32×32 con 4 animaciones de unos 5 frames → 160 frames
+* 160 × 0,4 h por frame = 64 h + 16 h de diseño + 15 % de revisiones + 4 h de entrega ≈ 96 h, más 20 % de imprevistos ≈ **115 h**
+* Precio = horas × valor por hora (según tu mercado y experiencia); 50 % de anticipo y cesión de derechos al pagar el total
+
+### Ejemplo resuelto: pieza de portfolio en contexto
+* Un personaje animado solo sobre fondo gris muestra la animación; el mismo personaje en un **mockup** de juego muestra además que se lee sobre los fondos reales, que combina con el tileset y que respeta la escala
+
+### Contraejemplo
+* Usar en un juego comercial un tileset de itch.io con licencia "solo uso personal": puede obligar a retirar el juego
+
 ## Errores frecuentes
 * Portfolio con mucha cantidad y poca calidad
 * Sprites sin contexto de juego
@@ -95,3 +108,14 @@
 3. Nombrá 5 puntos que tiene que tener un contrato de freelance.
 4. ¿Qué diferencia hay entre una cesión total y una licencia de uso?
 5. ¿Qué tenés que revisar antes de usar un asset de terceros?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Un personaje con varias animaciones, un **mockup** de juego, un tileset en uso, y un set de íconos o UI. Todo ampliado con escala entera.
+2. Porque el pixel art se juzga por cómo funciona en el juego: legibilidad sobre fondos reales, escala, coherencia con el resto. Un sprite aislado no lo demuestra.
+3. Alcance (cantidad, tamaños, frames), plazos y entregas parciales, precio y forma de pago (anticipo), cantidad de revisiones incluidas, derechos (cesión o licencia), crédito y permiso para portfolio.
+4. En la **cesión total** el cliente pasa a ser el dueño de los derechos del arte. En la **licencia de uso** el artista sigue siendo el dueño y autoriza usos determinados (en un juego, por un tiempo o en ciertas plataformas).
+5. La licencia: si permite uso comercial, si exige atribución, si permite modificarlo y si hay restricciones de plataforma o de cantidad de copias.
+
+</details>

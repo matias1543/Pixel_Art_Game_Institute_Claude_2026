@@ -64,6 +64,20 @@
 * Juegos de lucha y jefes finales: sprites de 100 px o más, decenas de frames por movimiento
 * Técnicas: animar en boceto rápido, limpiar después; reutilizar partes; trabajar con capas por miembro
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: retrato con expresiones
+* A 64×64, la diferencia entre "neutral" y "triste" puede ser de 4 píxeles: los extremos internos de las cejas suben 1 px, los párpados bajan 1 px y las comisuras bajan 1 px
+
+### Ejemplo resuelto: render desde 3D
+* Cámara ortográfica a 30°, resolución 32×32, *Filter Size* 0 y *Color Ramp* constante de 3 tonos: el render sale con bordes duros y pocos colores; después se retoca a mano (contorno, limpieza, paleta)
+
+### Ejemplo en un juego
+* *Dead Cells* usó modelos 3D renderizados a baja resolución como base de sus animaciones, lo que permitió muchas animaciones fluidas con un equipo chico
+
+### Contraejemplo
+* Usar el render 3D sin retocar: los bordes quedan irregulares y los colores no coinciden con la paleta del resto del juego
+
 ## Errores frecuentes
 * Renders 3D sin retoque presentados como pixel art final
 * Efectos hi-bit que rompen la coherencia de estilo
@@ -90,3 +104,14 @@
 3. ¿Qué es un normal map y para qué sirve en un juego 2D?
 4. ¿Qué limitaciones tiene un sprite de NES?
 5. ¿Qué tenés que definir en la guía de estilo si el juego es hi-bit?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Porque son más grandes, no se mueven sobre fondos distintos (suelen estar sobre un panel fijo) y necesitan transiciones suaves en la piel y el pelo.
+2. Ventajas: muchas direcciones y animaciones consistentes con menos trabajo, cambios rápidos. Desventajas: el resultado se ve "de computadora" si no se retoca, y requiere saber modelar y animar en 3D.
+3. Una textura que indica hacia dónde mira cada píxel de la superficie. En 2D permite que luces dinámicas iluminen los sprites de forma coherente (por ejemplo, una antorcha que se mueve).
+4. 3 colores más la transparencia por sprite, bloques de 8×8 (u 8×16), y un límite de sprites por línea horizontal.
+5. Qué efectos se permiten (luces, bloom, partículas, profundidad de campo), a qué resolución se renderizan y cómo se combinan con la grilla del pixel art, para no perder la coherencia.
+
+</details>

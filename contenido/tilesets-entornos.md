@@ -98,6 +98,21 @@
 * Elementos animados que dan vida: agua, antorchas, pasto con viento, partículas en el aire
 * Luces dinámicas 2D en el motor (con cuidado de no romper la estética)
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: tile repetible
+![Pasto repetible](../ejercicios/resultados/tiles/ej1/pasto_repetible.png)
+* El tile base no tiene ningún elemento que llame la atención; la variación (una flor) aparece una vez cada muchos tiles. Repetido 3×3, no se ve la grilla
+
+### Ejemplo resuelto: elegir el tile en un 2-corner
+* Esquinas numeradas como bits: NO = 1, NE = 2, SO = 4, SE = 8. Un tile con pasto en NO y NE (arriba) es 1 + 2 = **3**; con pasto en todas menos SE es 1 + 2 + 4 = **7**. Ver la [plantilla](../assets/tiles/autotile_2corner_16.png)
+
+### Ejemplo en un juego
+* En *Celeste*, el fondo tiene mucho menos contraste que las plataformas: el jugador nunca duda dónde puede pisar
+
+### Contraejemplo
+* Una piedra grande en el tile base de pasto: al repetirse, forma una grilla de piedras que delata los tiles
+
 ## Errores frecuentes
 * Tiles con elementos llamativos que delatan la repetición
 * Fondos más contrastados que la capa de juego
@@ -127,3 +142,14 @@
 3. ¿Cuántos tiles tiene un set Wang 2-corner? ¿Y un blob completo?
 4. ¿Qué características tiene un fondo lejano respecto de la capa de juego?
 5. Nombrá tres técnicas para que el jugador distinga lo sólido de lo decorativo.
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. **Tile**: una pieza (por ejemplo, 16×16). **Tileset**: el conjunto de piezas de un entorno. **Tilemap**: el mapa armado con esas piezas.
+2. Porque se repite en todo el mapa y forma una grilla visible que delata los tiles. Los elementos llamativos van en variaciones de uso poco frecuente.
+3. Wang 2-corner: **16** tiles. Blob completo: **47**.
+4. Menos contraste, menos saturación, colores más cercanos al del cielo, sin contorno y menos detalle; se mueve más lento (parallax).
+5. Borde superior claro en lo sólido, contorno en lo sólido y no en el fondo, y menor contraste y saturación en lo decorativo. (También: sombras de contacto y un color reservado para lo interactivo.)
+
+</details>

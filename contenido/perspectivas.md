@@ -61,6 +61,21 @@
 * **Sombras** bajo los personajes en top-down/isométrico: ayudan a ubicar la altura (saltos)
 * **Sprites pre-renderizados** desde 3D: ver [Especialidades](especialidades.md#pixel-art-asistido-por-3d)
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: encajar tiles isométricos
+* Un tile isométrico de 32×16 (cara superior) se dibuja con aristas 2:1. Para que encajen, cada tile se desplaza **16 px en x y 8 px en y** respecto del vecino: la mitad del ancho y la mitad del alto
+* Fórmula de pantalla para la celda (col, fila): x = (col − fila) × 16; y = (col + fila) × 8
+* Ejemplo: la celda (2, 1) va en x = (2 − 1) × 16 = **16**, y = (2 + 1) × 8 = **24**
+
+Ver el [cubo isométrico](../assets/perspectiva/cubo_isometrico.png) y la [línea 2:1](../assets/perspectiva/linea_2_1.png).
+
+### Ejemplo resuelto: y-sorting
+* Un personaje con pivote en los pies (y = 120) y una mesa con pivote en su base (y = 110): el personaje está **más abajo**, así que se dibuja **adelante**. Si el personaje sube a y = 100, pasa a dibujarse detrás de la mesa
+
+### Contraejemplo
+* Pivote en el centro del sprite: un personaje alto queda dibujado detrás de un objeto bajo aunque esté delante de él
+
 ## Errores frecuentes
 * Mezclar proyecciones en la misma escena
 * Líneas isométricas que no respetan el 2:1
@@ -87,3 +102,14 @@
 3. ¿Por qué la "isométrica" de los juegos se llama en realidad dimétrica 2:1?
 4. ¿Qué tamaños de tile isométrico son comunes?
 5. ¿Qué detalle hay que cuidar al espejar un personaje en vista lateral?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. La **cenital** muestra todo desde arriba (se ve el techo de las cosas). La **3/4** combina la vista desde arriba con el frente de los objetos y personajes: se ven las paredes y las caras.
+2. Es dibujar primero lo que está más arriba en pantalla y después lo que está más abajo, para que lo más cercano tape a lo más lejano. El pivote va en la **base** del objeto, donde toca el piso.
+3. Porque en la isometría real los tres ejes forman ángulos iguales (30°), que en píxeles dan líneas irregulares. La proyección de los juegos usa líneas de **2:1** (≈ 26,57°): dos ejes iguales y uno distinto, es decir, dimétrica.
+4. Caras superiores de **32×16** o **64×32**.
+5. Los elementos **asimétricos**: de qué lado lleva el arma, una cicatriz, el flequillo, un parche. Si se espeja sin corregir, cambian de lado.
+
+</details>

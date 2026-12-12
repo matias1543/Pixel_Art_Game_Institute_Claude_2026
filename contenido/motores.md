@@ -176,6 +176,19 @@ void fragment() {
 * Con **normal maps** dibujados o generados, los sprites reaccionan a la luz como si tuvieran volumen
 * Cuidado: la luz dinámica suaviza y mezcla colores fuera de la paleta. Usarla con criterio o cuantizar el resultado con un shader
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: escala entera en una ventana cualquiera
+* Juego a 320×180 en una ventana de 1000×700: 1000 / 320 = 3,1 y 700 / 180 = 3,9 → escala **×3** → imagen de 960×540 centrada, con bordes de 20 px a los costados y 80 px arriba y abajo. Sin deformación
+
+### Ejemplo resuelto: por qué tiembla un sprite
+* El personaje se mueve 1,5 px por frame. Si el dibujo se redondea cada frame, avanza 1, 2, 1, 2 px: se ve un temblor. Solución: mantener la posición lógica con decimales y redondear **solo el dibujo**, y mover la cámara con el mismo criterio
+
+![Escalado entero y no entero](../assets/motores/escalado.png)
+
+### Contraejemplo
+* Importar las texturas con filtro bilineal: todo el arte queda borroso, como en el tercer panel de la imagen
+
 ## Errores frecuentes
 * Filtro bilineal o compresión activados
 * Escala no entera
@@ -205,3 +218,14 @@ void fragment() {
 3. ¿Qué diferencia hay entre los modos de stretch *viewport* y *canvas_items* en Godot?
 4. ¿Por qué un sprite puede "temblar" al moverse y cómo se soluciona?
 5. Explicá cómo funciona un palette swap con shader.
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Filtro **Nearest** o **Point** (sin suavizado), **sin compresión** y **sin mipmaps**.
+2. Cuántos píxeles de la textura equivalen a una unidad del mundo. Conviene que sea el **tamaño del tile** (por ejemplo, 16): un tile = una unidad.
+3. *viewport* renderiza todo a la resolución base y escala la imagen final: fidelidad total a la grilla. *canvas_items* renderiza a la resolución de la ventana: permite movimientos y rotaciones más suaves, pero los píxeles pueden no respetar la grilla.
+4. Porque la posición tiene decimales y el dibujo se redondea de forma irregular, o la cámara se mueve con decimales. Se soluciona redondeando el dibujo (no la física) y usando una cámara pixel perfect.
+5. El shader lee el color (o el índice guardado en un canal) de cada píxel y lo reemplaza por el color correspondiente de una paleta nueva (una textura o una lista de colores).
+
+</details>

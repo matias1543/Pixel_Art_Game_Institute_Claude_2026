@@ -78,6 +78,21 @@
   * Mantener la **coherencia de estilo** entre muchas personas y muchos assets
   * Rotaciones y escalados en tiempo real rompen la grilla
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: elegir la resolución base
+**Problema:** un juego de plataformas con personajes de 16 px que se va a jugar en monitores de 1080p.
+1. Probamos 320×180: 1920 / 320 = **6** y 1080 / 180 = **6** → escala ×6 exacta, sin bordes
+2. El personaje ocupa 16 / 180 ≈ **9 %** de la altura: se ve bien y deja ver el nivel
+3. Verificamos otras pantallas: 1280×720 → ×4; 2560×1440 → ×8; 3840×2160 → ×12. Todas exactas
+4. **Respuesta:** 320×180 con escala ×6 a 1080p
+
+### Ejemplo en un juego
+* *Celeste* trabaja a 320×180 y Madeline mide unos 8×11 px: un personaje muy chico en una pantalla grande, que hace sentir la montaña enorme. La resolución también es una decisión expresiva
+
+### Contraejemplo: mixels
+* Un juego con el personaje dibujado a escala ×1 y los fondos a escala ×2 (cada "píxel" del fondo mide 2×2): los píxeles tienen tamaños distintos y la imagen pierde coherencia. Ver también [escalado no entero](../assets/motores/escalado.png)
+
 ## Errores frecuentes
 * Confundir "baja resolución" con pixel art
 * Elegir la resolución base por gusto, sin pensar en el tamaño de personajes y tiles
@@ -106,3 +121,14 @@
 3. ¿Qué resolución base elegirías para un juego con personajes de 16 px que se juegue a 1080p? ¿Con qué escala?
 4. ¿Qué son los mixels y por qué conviene evitarlos?
 5. Nombrá 3 juegos modernos en pixel art y describí el estilo de cada uno.
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Porque el pixel art es una decisión sobre **cada píxel** con una **paleta controlada**. Una foto reducida tiene cientos de colores mezclados por el algoritmo, bordes borrosos y ningún criterio de forma.
+2. **3 colores** más la transparencia por sprite (por paleta de sprite).
+3. **320×180** con escala **×6** (1920 / 320 = 6 y 1080 / 180 = 6): el personaje de 16 px ocupa cerca del 9 % de la altura.
+4. Son píxeles de **distinto tamaño** en la misma imagen (por ejemplo, un sprite escalado ×2 junto a otro ×1). Rompen la coherencia visual; solo se aceptan si son una decisión de estilo deliberada.
+5. Respuesta abierta. Ejemplo: *Celeste* (sprites mínimos y expresivos, mucho efecto), *Shovel Knight* (estética NES con más libertad), *Eastward* (hi-bit, iluminación y fondos muy detallados).
+
+</details>

@@ -2,6 +2,16 @@
 
 [Ver consigna](../../../consignas/motores/ej1.md)
 
+> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+
+## Respuesta
+
+* **Configuración**: viewport 320×180, *Stretch Mode* `viewport`, *Scale Mode* `integer`, filtro de texturas `Nearest`
+* **Escena**: `CharacterBody2D` con `AnimatedSprite2D` y una `CollisionShape2D` un poco más chica que el dibujo (perdona roces del jugador)
+* **Sub-píxel**: el cuerpo se mueve con decimales y **solo el dibujo** se redondea a la grilla
+* **Verificación**: 1280×720 → ×4 sin bordes; 1920×1080 → ×6; ventana de 1000×700 → ×3 con bordes negros, sin deformación
+* La guía de abajo explica cada decisión; el código completo está al final
+
 ## Guía (intentá implementarlo con esto antes de mirar el código)
 
 **1. Configuración del proyecto** — qué ajustar y **por qué**:
@@ -31,9 +41,18 @@ cada frame de dibujo:
 **Verificación:** 1280×720 → ×4 sin bordes · 1920×1080 → ×6 · ventana de 1000×700 → bordes negros, sin deformación.
 
 <details>
-<summary>Implementación completa (abrir después de intentarlo)</summary>
+<summary>Respuesta completa: código (abrir después de intentarlo)</summary>
 
 * [`heroe.gd`](heroe.gd)
 * [`project_settings.md`](project_settings.md)
 
 </details>
+
+## Autocorrección (sobre 10)
+
+| Criterio | Puntos |
+|---|---|
+| Configuración de stretch y filtro correcta | 3 |
+| Animaciones según el estado y espejo según la dirección | 2 |
+| Dibujo redondeado sin romper la física | 3 |
+| Verificado en 2 resoluciones | 2 |

@@ -88,6 +88,21 @@
   * Luz consistente con el resto del juego
   * Sistema de color por **rareza** (común, raro, épico…) sin depender solo del color
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: prueba de silueta
+![Sprite y silueta](../assets/sprites/heroe_silueta.png)
+* En silueta se entiende la forma del pelo, la postura y las piernas separadas. Si la silueta fuera un rectángulo, el personaje no se leería en movimiento
+
+### Ejemplo resuelto: costo de duplicar el tamaño
+* Un sprite de 16×16 tiene 256 píxeles; uno de 32×32 tiene **1.024** (cuatro veces más). Con 40 frames de animación, son 10.240 píxeles contra **40.960** para decidir. Por eso se elige el tamaño más chico que permite expresar lo necesario
+
+### Ejemplo en un juego
+* En *Hyper Light Drifter* (Heart Machine, 2016) los enemigos peligrosos usan siluetas angulosas y colores de acento saturados; los débiles son más redondos y apagados
+
+### Contraejemplo
+* Reducir un dibujo de 512 px a 32 px con un filtro: aparecen colores intermedios, bordes borrosos y detalles que se convierten en ruido. Siempre se **redibuja**
+
 ## Errores frecuentes
 * Achicar un dibujo grande en lugar de redibujar a escala
 * Detalle que no se ve al 100 %
@@ -116,3 +131,14 @@
 3. Describí la prueba de silueta.
 4. ¿Por qué no conviene achicar un dibujo grande para obtener el sprite?
 5. ¿Cómo comunicarías que un enemigo es peligroso sin usar texto?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. El punto de referencia del sprite para posicionarlo y rotarlo. En personajes suele ir **abajo al centro**, entre los pies, para que apoyen en el piso y el y-sorting funcione.
+2. Porque el área crece al cuadrado: el doble de lado es **cuatro veces** más píxeles por frame, multiplicado por todos los frames de todas las animaciones.
+3. Rellenar el sprite con un solo color sobre un fondo de otro color y comprobar que se entiende qué es, hacia dónde mira y qué hace.
+4. Porque el filtro mezcla colores y produce bordes borrosos y detalles ilegibles. Hay que redibujar decidiendo qué rasgos sobreviven y exagerarlos.
+5. Con la forma (puntas y ángulos), el tamaño (más alto que el héroe), colores de acento reservados para el peligro (rojo saturado), postura agresiva y animaciones de anticipación claras.
+
+</details>

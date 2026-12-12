@@ -79,6 +79,23 @@
   * Evitar clusters de tamaño y forma **todos iguales** (se ve como ruido o patrón mecánico)
 * **Píxeles huérfanos** (*orphan pixels*): un píxel solo de un color, sin vecinos iguales. Casi siempre es ruido; usarlos solo como brillos o detalles deliberados
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: pendientes limpias
+![Pendientes](../ejercicios/resultados/lineas/ej1/pendientes.png)
+* Cada pendiente repite **el mismo** patrón de escalones (1:2 = dos píxeles por escalón). La línea roja mezcla escalones de 3, 1, 2 y 4: se ve temblorosa
+
+### Ejemplo resuelto: limpiar un contorno
+![Limpieza](../ejercicios/resultados/lineas/ej4/limpieza.png)
+* En rojo, los errores: dobles en las diagonales, espigas que sobresalen y un píxel huérfano. Después: contorno de 1 px con segmentos que se achican hacia la diagonal y crecen después
+
+### Ejemplo: el mismo objeto con 4 contornos
+![Manzanas sobre fondo oscuro](../ejercicios/resultados/lineas/ej3/manzanas_fondo_oscuro.png)
+* Sobre fondo oscuro, el contorno negro se funde con el fondo y el selout queda integrado; sobre fondo claro pasa lo contrario ([ver](../ejercicios/resultados/lineas/ej3/manzanas_fondo_claro.png))
+
+### Contraejemplo
+* Una curva con segmentos 4-1-3-1: el escalón de 1 entre dos largos se ve como un "diente". La progresión correcta es 4-3-2-1
+
 ## Errores frecuentes
 
 * **Pillow shading**: sombrear desde el borde hacia el centro, sin una fuente de luz (ver [Luz, volumen y texturas](luz-volumen.md#pillow-shading))
@@ -109,3 +126,14 @@
 3. ¿Por qué la secuencia 4-1-3-1 se ve mal en una curva?
 4. ¿Qué es el selout?
 5. ¿Qué es un píxel huérfano y cuándo es válido usarlo?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. Un píxel que forma una "L" en una línea diagonal o curva (toca a sus vecinos por el costado y por arriba a la vez), y hace que la línea se vea gruesa en ese punto. En Aseprite se evita con la casilla **Pixel-perfect** del lápiz.
+2. Escalones de **2 píxeles**: 2, 2, 2... (dos horizontales por cada uno vertical).
+3. Porque los segmentos no cambian de forma progresiva: después de uno largo viene uno de 1, después otro largo. La curva se ve abollada. Tiene que ser una progresión (4-3-2-1 o 3-2-1-1).
+4. Un contorno que en lugar de un solo color usa el **tono oscuro de cada zona** que bordea (y se aclara del lado de la luz). Integra el sprite con el fondo.
+5. Un píxel aislado, sin vecinos de su mismo color. Casi siempre se lee como ruido; es válido cuando es un **detalle intencional**: un brillo, un ojo, una chispa.
+
+</details>

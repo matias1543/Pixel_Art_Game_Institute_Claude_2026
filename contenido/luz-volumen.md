@@ -101,6 +101,22 @@
 * Con colores intermedios se puede sugerir **detalle menor que un píxel**: una línea que "parece" de medio píxel, un movimiento de medio píxel en animación
 * Se usa en animación (ver [Animación](animacion.md#animación-sub-píxel)) y en detalles finos
 
+## Ejemplos resueltos
+
+### Ejemplo resuelto: pillow shading y luz direccional
+![Pillow y luz en cubo y cilindro](../ejercicios/resultados/luz/ej1/pillow_vs_luz_formas.png)
+* En las versiones pillow el oscuro rodea toda la forma y el claro está al centro: no hay luz. En las versiones con luz, cada cara tiene el valor que le corresponde según hacia dónde mira
+
+### Ejemplo resuelto: dithering como decisión de estilo
+![Roca con y sin dithering](../ejercicios/resultados/luz/ej3/roca_dithering.png)
+* La misma roca: sin dithering se ve limpia y moderna; con clusters irregulares se ve áspera y más retro. Las dos son correctas; lo que no es correcto es mezclar los dos criterios en el mismo juego
+
+### Ejemplo en un juego
+* En *Dead Cells* (Motion Twin, 2018) los personajes se dibujaron con ayuda de modelos 3D y luz direccional marcada: el volumen se lee incluso en movimiento rápido
+
+### Contraejemplo
+* Anti-aliasing en el borde exterior de un personaje que cruza un cielo claro y una cueva oscura: sobre uno de los dos fondos, el AA se ve como un halo
+
 ## Errores frecuentes
 * Pillow shading
 * Banding
@@ -128,3 +144,14 @@
 3. ¿Qué diferencia hay entre sombrear metal y tela?
 4. ¿Cuándo conviene usar dithering y cuándo no?
 5. ¿Por qué no conviene el anti-aliasing en el borde exterior de un sprite móvil?
+
+<details>
+<summary>Respuestas (abrir después de responder)</summary>
+
+1. 1) Color base plano; 2) sombra propia del lado opuesto a la luz; 3) medios tonos en el terminador; 4) luces donde la superficie mira a la fuente; 5) brillos y, si hace falta, luz rebotada y oclusión.
+2. Es sombrear siguiendo el contorno (oscuro alrededor, claro al centro) en lugar de la luz. Se corrige definiendo la dirección de la luz y sombreando según hacia dónde mira cada parte de la forma.
+3. El **metal** tiene contraste muy alto, brillos duros y chicos, y refleja el entorno. La **tela** tiene poco contraste, transiciones suaves, sin brillos, y sus pliegues marcan la forma.
+4. Conviene para gradientes grandes con pocos colores (cielos), texturas ásperas y estilo retro. No conviene en sprites chicos, en movimiento (titila) ni en superficies lisas donde ensucia.
+5. Porque el AA se calcula contra un color de fondo, y en un sprite que se mueve el fondo cambia: sobre otro fondo el AA se ve como un halo claro u oscuro.
+
+</details>
