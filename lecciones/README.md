@@ -1,5 +1,7 @@
 # 📘 Libro de clases
 
+> **[Correo nocturno · Taller de Pixel Logic](../academia/README.md)** · 49 clases, 2 seminarios y 255 ejercicios con lecturas, ejemplos y entregas. Abrí el visor local de la carpeta academia para registrar tu práctica.
+
 Una **lección guiada por cada clase** del [cronograma](../contenido/cronograma.md). Las materias ([contenido](../contenido/)) son la referencia: dicen *qué* hay que saber. Este libro dice **cómo aprenderlo, paso a paso**: explica cada idea con calma, te hace practicarla enseguida con ejercicios cortos, parte el trabajo grande en pasos con puntos de control y te ayuda a revisar si lo hiciste bien.
 
 Si las materias te parecen muy resumidas o no sabés por dónde empezar cada día, **empezá por acá**.

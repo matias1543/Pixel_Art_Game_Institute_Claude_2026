@@ -1,5 +1,7 @@
 # Carrera de Pixel Art para Videojuegos
 
+> **[Correo nocturno · Taller de Pixel Logic](academia/README.md)** · 49 clases, 2 seminarios y 255 ejercicios con lecturas, ejemplos y entregas. Abrí el visor local de la carpeta academia para registrar tu práctica.
+
 **Departamento de Arte y Dirección Visual** (con el Departamento de Animación y Arte Técnico) — Instituto de Artes, Tecnología y Producción de Videojuegos.
 
 Formación en pixel art aplicado a juegos: desde los fundamentos del dibujo, el valor, el color y la luz, hasta personajes, animación, efectos, tilesets, interfaz, integración en motores, producción en equipo y portfolio, con un proyecto integrador evaluado por un comité de profesores.
