@@ -1,64 +1,57 @@
-# Registro de progreso académico — Pixel Art
+# Registro de progreso
 
-> Se actualiza al terminar cada materia. Lo completa el estudiante y lo revisa la Dirección Académica.
+Duplicá las filas para cada ejercicio. Usá A y B para las versiones inicial y corregida. En el control final indicá cuánto tardaste y qué pudiste repetir sin ayuda.
 
-## Evaluación diagnóstica (PA00)
-* Fecha:
-* Promedio de la parte A (0–4):
-* Fortalezas:
-* Áreas a reforzar:
-* Ajustes acordados:
-
-## Materias
-| Código | Materia | Estado | Nota (1–10) | Fortalezas | A mejorar | Errores recurrentes |
-|---|---|---|---|---|---|---|
-| PA01 | Fundamentos de dibujo | | | | | |
-| PA02 | Introducción al pixel art | | | | | |
-| PA03 | Herramientas | | | | | |
-| PA04 | Líneas y formas | | | | | |
-| PA05 | Color y paletas | | | | | |
-| PA06 | Luz, volumen y texturas | | | | | |
-| PA07 | Sprites y personajes | | | | | |
-| PA08 | Animación | | | | | |
-| PA09 | VFX | | | | | |
-| PA10 | Tilesets y entornos | | | | | |
-| PA11 | Perspectivas | | | | | |
-| PA12 | Interfaz y tipografía | | | | | |
-| PA13 | Integración en motores | | | | | |
-| PA14 | Producción y pipeline | | | | | |
-| PA15 | Especialidades | | | | | |
-| PA16 | Industria y portfolio | | | | | |
-| PA17 | Proyecto integrador | | | | | |
-
-## Proyectos de nivel
-| Nivel | Proyecto | Estado | Nota | Link |
-|---|---|---|---|---|
-| 1 | Lámina de fundamentos | | | |
-| 2 | Personaje y mundo | | | |
-| 3 | Arte integrado y portfolio | | | |
-| 4 | Proyecto integrador | | | |
-
-## Sketchbook
-| Mes | Días practicados | Minutos totales | Observación |
-|---|---|---|---|
-
-## Competencias (0 = no iniciada · 1 = en desarrollo · 2 = lograda · 3 = destacada)
-| # | Competencia | Nivel | Evidencia |
-|---|---|---|---|
-| 1 | Observar y dibujar forma, volumen y luz | | |
-| 2 | Valor y color con intención | | |
-| 3 | Técnica de píxel | | |
-| 4 | Sprites legibles | | |
-| 5 | Animación | | |
-| 6 | Efectos visuales | | |
-| 7 | Entornos y tilesets | | |
-| 8 | Proyecciones | | |
-| 9 | Interfaz y tipografía | | |
-| 10 | Integración en motores | | |
-| 11 | Producción en equipo | | |
-| 12 | Presentación y crítica | | |
-
-## Comparación antes / después
-Repetir la parte C de la diagnóstica al terminar la carrera y pegar ambas versiones lado a lado.
-
-## Próximos objetivos
+| Clase | Páginas | Ejercicio | Minutos | Archivos A y B | Hallazgo | Próxima revisión | Nota |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | 6–8, 17–21 |  |  |  |  |  | Sin nota |
+| 02 | 95–96, 103, 106–108 |  |  |  |  |  |  |
+| 03 | 97–103, 106–108 |  |  |  |  |  |  |
+| 04 | 65–69, 105, 170–173 |  |  |  |  |  |  |
+| 05 | 79, 109–112, 135–139 |  |  |  |  |  |  |
+| 06 | 7–14, 23–24, 30–37 |  |  |  |  |  |  |
+| 07 | 19–21, 88–94, 177–179 |  |  |  |  |  |  |
+| 08 | 14–18, 63–66 |  |  |  |  |  |  |
+| 09 | 17–18, 216–217, 228–229 |  |  |  |  |  |  |
+| 10 | 25–29, 45–49, 53–57 |  |  |  |  |  |  |
+| 11 | 30–37, 55–59, 162–166, 170–175 |  |  |  |  |  |  |
+| 12 | 63–71, 74–77 |  |  |  |  |  |  |
+| 13 | 65–66, 72–75, 79–85, 104 |  |  |  |  |  |  |
+| 14 | 70–75, 78–80, 104–105, 109–113 |  |  |  |  |  |  |
+| 15 | 49, 67–69, 105, 170–173 |  |  |  |  |  |  |
+| 16 | 53–54, 116–122, 125–129, 170–173 |  |  |  |  |  |  |
+| 17 | 39–45, 55–59, 115–125, 188–195 |  |  |  |  |  |  |
+| 18 | 87–96, 101–108, 162–166 |  |  |  |  |  |  |
+| 19 | 91–102, 174–176, 181–183 |  |  |  |  |  |  |
+| 20 | 95–96, 103–113, 179–181 |  |  |  |  |  |  |
+| 21 | 214–221, 232–233 |  |  |  |  |  |  |
+| 22 | 188–195, 199–205, 208–212, 224–226 |  |  |  |  |  |  |
+| 23 | 215–221, 227–229, 233–234 |  |  |  |  |  |  |
+| 24 | 215–223, 228–233 |  |  |  |  |  |  |
+| 25 | 215–226, 233 |  |  |  |  |  |  |
+| 26 | 215–226, 232–234 |  |  |  |  |  |  |
+| 27 | 125–129, 215–224, 232 |  |  |  |  |  |  |
+| 28 | 118–125, 199–203, 220–226 |  |  |  |  |  |  |
+| 29 | 116–129, 139–142, 170–173 |  |  |  |  |  |  |
+| 30 | 79, 109–112, 137–140 |  |  |  |  |  |  |
+| 31 | 137–142, 147–151, 158–159 |  |  |  |  |  |  |
+| 32 | 83–85, 109–113, 235–236 |  |  |  |  |  |  |
+| 33 | 135–145, 152–157 |  |  |  |  |  |  |
+| 34 | 145–151, 157–160 |  |  |  |  |  |  |
+| 35 | 53–54, 79–81, 95–96, 106–112 |  |  |  |  |  |  |
+| 36 | 25–29, 53–57, 91–96, 106–113 |  |  |  |  |  |  |
+| 37 | 19–21, 109–113, 232–234 |  |  |  |  |  |  |
+| 38 | 19–21, 106–113, 174–179 |  |  |  |  |  |  |
+| 39 | 190–198, 208–211, 235–236 |  |  |  |  |  |  |
+| 40 | 30–37, 79–85, 162–169 |  |  |  |  |  |  |
+| 41 | 17–21, 177–179, 232–234 |  |  |  |  |  |  |
+| 42 | 45–54, 95–103, 181–185 |  |  |  |  |  |  |
+| 43 | 134–151, 174–179, 227–231 |  |  |  |  |  |  |
+| 44 | 91–100, 162–169, 184–185 |  |  |  |  |  |  |
+| 45 | 79–85, 101–113, 134–145 |  |  |  |  |  |  |
+| 46 | 86–94, 106–113, 157–159 |  |  |  |  |  |  |
+| 47 | 139–145, 218–226, 232–234 |  |  |  |  |  |  |
+| 48 | 109–113, 208–211, 222–226, 235–236 |  |  |  |  |  |  |
+| 49 | 6–8, 162–169, 184–185, 238–239 |  |  |  |  |  |  |
+| S1 | 86–94, 162–169, 181–185 |  |  |  |  |  |  |
+| S2 | 190–198, 208–211, 218–226 |  |  |  |  |  |  |

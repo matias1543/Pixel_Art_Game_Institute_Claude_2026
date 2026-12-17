@@ -1,11 +1,17 @@
-# Ejercicio 5: Legibilidad del nivel
+# T45 · Luces que compiten
 
-Armar un **mockup** de 320×180 de un nivel con: personaje, 2 enemigos, plataformas, un peligro (pinchos o ácido), un interactivo (palanca o cofre) y fondo.
-* Hacer la prueba en escala de grises
-* Pedirle a alguien que no conoce el juego que señale qué es sólido, qué es peligroso y qué se puede usar
+PA10 · 25 min · [32 · Profundidad por capas](../../../lecciones/clase-32.md)
 
----
+**Pixel Logic** · pp. 79, 109–113, 157–159 · [Color](../../../contenido/capitulos/03.md) · [Legibilidad](../../../contenido/capitulos/04.md) · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA10) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/tiles/ej5/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Tomá cinco capturas de un trayecto. Marcá en cada una la zona más brillante y contá cuántas veces una ventana coincide con la cabeza. Prepará B bajando solo el contraste de esas ventanas.
+
+## Comprobación
+
+Mostrá una toma en gris y pedí que señalen el camino sin explicar la escena.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/tiles/ej5/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

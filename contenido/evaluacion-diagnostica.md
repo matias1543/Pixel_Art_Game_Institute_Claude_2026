@@ -1,73 +1,47 @@
-# PA00 — Evaluación diagnóstica
+# PA00 · Evaluación diagnóstica
 
-> **Departamento:** Arte y Dirección Visual · **Responsable:** Dirección Académica · **Duración:** 1 clase (3 h)
->
-> **Objetivo:** conocer el punto de partida real en dibujo, color y pixel art para ajustar el ritmo de la carrera. No se aprueba ni se desaprueba.
->
-> **Materiales:** lápiz y papel, y una computadora con Aseprite o [Pixelorama](https://orama-interactive.itch.io/pixelorama) (gratis)
+[Plan de estudios](plan-de-estudios.md) · Principiante · 3 h de clase · Requisitos · —
 
-## Cómo se usa
+## El primer registro
 
-* Respondé **sin buscar** información y sin referencias (salvo cuando se indica)
-* Guardá **todo**, incluso lo que no te guste: al terminar la carrera se repite la parte C y se comparan los resultados lado a lado
-* La [resolución de referencia](../ejercicios/resultados/diagnostico/ej1/README.md) se mira **después**
+Para evaluar tu progreso necesitás repetir las condiciones. Anotá tamaño, tiempo y herramientas. Si en la segunda versión tarda menos en reconocerse el objeto, vas a poder separar la mejora de lectura del hecho de haber trabajado más horas.
 
-## Parte A — Autoevaluación (0 a 4)
+**Pixel Logic** · pp. 6–8, 17–21 · [Herramientas y límites](capitulos/00.md)
 
-0 = nunca lo escuché · 1 = me suena · 2 = lo puedo explicar · 3 = lo apliqué alguna vez · 4 = lo aplico con criterio
+![La misma base de 6×4 admite una solapa cerrada o una abierta. Contá cuántas filas usa cada una.](../assets/laminas/01.png)
 
-| Área | Tema | 0–4 |
-|---|---|---|
-| Dibujo | Dibujar del natural, medir proporciones | |
-| Dibujo | Formas básicas, gesto, línea de acción | |
-| Luz | Luz, sombra propia, sombra proyectada, luz rebotada | |
-| Valor | Valor vs. color, lectura en escala de grises | |
-| Color | Tono, saturación, valor; hue shifting | |
-| Color | Armar una paleta limitada | |
-| Píxel | Jaggies, dobles, píxeles huérfanos, clusters | |
-| Píxel | Dithering y anti-aliasing manual | |
-| Sprites | Silueta, legibilidad a tamaño real | |
-| Animación | Principios de animación, timing, ciclos | |
-| Entornos | Tiles, autotiling, parallax | |
-| Motor | Filtro nearest, escala entera, pixel perfect | |
-| Herramientas | Aseprite: capas, frames, tags, modo indexado | |
+La misma base de 6×4 admite una solapa cerrada o una abierta. Contá cuántas filas usa cada una.
 
-## Parte B — Preguntas conceptuales (30 min)
+[Tira PNG](../assets/tiras/01.png) · 3 celdas de 8×8 px
 
-1. ¿Qué diferencia hay entre **valor** y **color**? ¿Por qué importa en un juego?
-2. ¿Por qué una foto achicada a 64×64 no es pixel art?
-3. Nombrá las zonas de luz sobre una esfera iluminada desde un lado.
-4. ¿Qué pasa si un juego en pixel art se escala a 2,5× en lugar de a 2× o 3×?
-5. ¿Qué hace que un personaje se distinga del fondo?
-6. ¿Por qué un ciclo de caminata con todos los cuadros de igual duración puede verse "robótico"?
-7. ¿Qué crees que te va a costar más de esta carrera y por qué?
+### Video de la materia
 
-## Parte C — Práctica (2 h)
+[Ver demostración de 24 segundos](../videos/PA00.mp4) · Sin audio · [01 · El primer encargo](../lecciones/clase-01.md)
 
-1. **Dibujo del natural (15 min, papel):** dibujá una taza o un zapato que tengas cerca. No borres
-2. **Formas y luz (15 min, papel):** una esfera, un cubo y un cilindro con una luz que venga de arriba a la izquierda
-3. **Sprite (40 min, Aseprite):** un **cofre del tesoro de 32×32** con **4 colores como máximo** más la transparencia
-4. **Paleta (20 min):** armá una paleta de **8 colores** para un bosque de noche y pintá con ella un tile de 16×16 de pasto
-5. **Animación (30 min):** una pelota que rebota, en **6 cuadros**, de 32×32
+1. Partí de un bloque de seis por cuatro.
+2. El vértice interior lo convierte en una carta.
+3. Al subir la solapa cambia el perfil.
+4. Guardá un original para la clase 49.
 
-## Parte D — Lectura de una imagen (15 min)
+## Clases y lecturas
 
-Elegí una captura de un juego en pixel art que te guste y escribí:
-* ¿Qué es lo primero que mirás? ¿Por qué?
-* ¿Cómo se separa el personaje del fondo?
-* ¿Cuántos colores crees que usa el personaje?
+| Clase | Materia | Pixel Logic · pp. | Modalidad | Prácticos extra |
+| --- | --- | --- | --- | --- |
+| [01 · El primer encargo](../lecciones/clase-01.md) | PA00 | 6–8, 17–21 | Práctica | T01 |
+
+## Prácticos resueltos de profundización
+
+- [T01 · La postal del día cero](../ejercicios/consignas/diagnostico/ej1.md) · 15 min · [Resolución](../ejercicios/resultados/diagnostico/ej1/README.md)
+
 
 ## Interpretación
 
-| Resultado | Qué significa | Ajuste |
-|---|---|---|
-| Parte A ≤ 1 en dibujo y luz | Punto de partida de quien empieza a dibujar | Ritmo normal; sketchbook diario obligatorio; ejercicios extra de PA01 |
-| C1–C2 con proporciones muy alteradas | Falta entrenamiento de observación | Ejercicios de medición y dibujo ciego durante PA01 y PA02 |
-| C3 sin contorno claro o sin luz | Esperable antes de PA04–PA06 | Usarlo como "antes" en el portfolio |
-| C4 con colores del mismo valor | Falta noción de valor | Foco especial en PA05 (chequeo en grises) |
-| C5 con timing uniforme | Esperable antes de PA08 | — |
-| Parte A ≥ 3 en motor y herramientas | Experiencia técnica | Avanzar rápido en PA03 y PA13; **no** usar ese tiempo para saltear práctica de dibujo |
-| Parte A ≥ 3 en dibujo y luz | Experiencia en dibujo | Avanzar más rápido en PA01; foco en PA04 (técnica de píxel) y PA07 (legibilidad a tamaño real) |
-| Sin experiencia en programación | — | Ruta sin código en PA13 y PA14 |
+Anotá qué reconocés a 1× sin saber la consigna. Si el asa se cierra, empezá por 02. Si la figura pierde equilibrio, trabajá 03. Si el problema aparece al agregar sombras, revisá 04. Con experiencia previa podés hacer el cierre 17 para ubicar tu nivel. Guardá las piezas iniciales sin corregir y recuperalas en 49.
 
-* Registrar los resultados en el [registro de progreso](../plantillas/registro-progreso.md)
+## Evidencia de aprendizaje
+
+Diagnóstico inicial con fecha y condiciones.
+
+- **01** · ¿Podés señalar qué cambió al borrar un píxel? Este diagnóstico se guarda sin nota.
+
+[Cómo evaluar](evaluacion.md) · [Plantillas](../plantillas/README.md) · [Todas las clases](../lecciones/README.md)

@@ -1,52 +1,29 @@
-# Resolución — Ejercicio 2: Brief y presupuesto
+# Resolución de T65 · El cliente agrega cuatro íconos
 
-[Ver consigna](../../../consignas/industria/ej2.md)
+[Volver a la consigna](../../../consignas/industria/ej2.md) · [44 · Mostrar el trabajo y definir el encargo](../../../../lecciones/clase-44.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 65–66, 81–85, 174–176 · [Color](../../../../contenido/capitulos/03.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-**Preguntas al cliente:**
-1. ¿Cuál es la resolución base del juego y el tamaño exacto de los sprites?
-2. ¿Qué perspectiva (lateral, top-down, 3/4)?
-3. ¿Hay una guía de estilo, una paleta o arte de referencia?
-4. ¿Cuántos frames por animación y a qué velocidad?
-5. ¿En qué formato se entregan (sprite sheet, JSON, archivos fuente `.aseprite`)?
-6. ¿Cuál es el plazo y hay entregas parciales?
-7. ¿El uso es comercial? ¿En qué plataformas?
-8. ¿Figura mi nombre en los créditos? ¿Puedo mostrar el trabajo en mi portfolio?
-9. ¿Habrá más trabajo después?
+Simulá un pedido de seis íconos de 16×16. Reservá 15 minutos por boceto, 25 por acabado, 40 para una revisión del lote y 20 para entregar. Presupuestá después cuatro íconos adicionales.
 
-**Presupuesto de ejemplo:**
+## Una solución razonada
 
-| Concepto | Cálculo | Horas |
-|---|---|---|
-| Diseño de 8 enemigos (silueta, color, aprobación) | 8 × 2 h | 16 |
-| Animaciones: 8 enemigos × 4 animaciones × ≈ 5 frames = 160 frames | 160 × 0,4 h | 64 |
-| Revisiones (2 rondas incluidas) | 15 % | 12 |
-| Exportación y entrega | | 4 |
-| **Subtotal** | | **96** |
-| Margen de imprevistos | 20 % | 19 |
-| **Total** | | **≈ 115 h** |
+El encargo inicial ocupa 300 minutos. Con diez son 460 si revisión y entrega permanecen fijas. Indicá al cliente que se agregan 160 minutos y que una nueva ronda modificaría la estimación. El precio depende de tu tarifa y del uso acordado.
 
-* **Precio** = horas × tu valor por hora (investigá referencias de tu mercado y experiencia; no hay un número universal)
-* **Condiciones:** 50 % de anticipo; entrega por etapas (diseños → 4 enemigos → 4 enemigos); 2 rondas de revisión incluidas, las extra se cobran por hora; cesión de derechos al pagar el total; permiso para mostrar en el portfolio; crédito en el juego
+## Comprobación
 
-## Cómo se llega
+Redactá un mensaje de cuatro líneas que deje claras las cantidades, fuentes incluidas y fecha propuesta.
 
-* Medí tus propios tiempos en los ejercicios de la carrera (cuánto tardás por frame) para que el presupuesto sea realista
+«Hola, puedo ampliar de seis a diez íconos de 16×16. / Incluyo PNG y fuentes de Aseprite. / Con una revisión, sumamos 160 min. / Propongo entregar el viernes si confirmás el cambio hoy».
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Presupuestar sin preguntar el tamaño y la cantidad de frames
-* Revisiones ilimitadas
-* Ceder los derechos antes de cobrar
+![Para la lámina, mostrá el obstáculo de lectura, la corrección y el resultado con la interfaz visible.](../../../../assets/laminas/44.png)
 
-## Autocorrección (sobre 10)
+Para la lámina, mostrá el obstáculo de lectura, la corrección y el resultado con la interfaz visible.
 
-| Criterio | Puntos |
-|---|---|
-| Preguntas que cubren técnica, plazos, uso y derechos | 3 |
-| Cálculo de horas desglosado | 3 |
-| Condiciones de pago, revisiones y derechos | 3 |
-| Margen de imprevistos | 1 |
+[Tira PNG](../../../../assets/tiras/44.png) · 3 celdas de 96×54 px
+
+[Más resoluciones de la materia](../README.md)

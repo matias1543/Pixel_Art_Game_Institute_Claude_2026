@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 2: Plataforma 3x3
+# Resolución de T42 · Una plataforma que cambia de largo
 
-[Ver consigna](../../../consignas/tiles/ej2.md)
+[Volver a la consigna](../../../consignas/tiles/ej2.md) · [30 · Una plataforma que se entiende](../../../../lecciones/clase-30.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 109–113, 139–141 · [Legibilidad](../../../../contenido/capitulos/04.md) · [Perspectivas del juego](../../../../contenido/capitulos/06.md)
 
-## Respuesta
+## Problema
 
-**Referencia del 3×3:** [plataforma 3×3](../../../../assets/tiles/plataforma_3x3.png).
+Dibujá nueve celdas de 16×16 para una plataforma rectangular. Conservá dos filas de luz en la cara superior. Armá versiones de 3×3 y 7×3 repitiendo únicamente los centros.
 
-| Grupo | Tiles | Cantidad |
-|---|---|---|
-| 3×3 básico | Esquinas superiores, borde superior, esquinas inferiores, bordes laterales, borde inferior, centro | 9 |
-| Plataforma de 1 tile de alto | Izquierda, centro, derecha | 3 |
-| Columna de 1 tile de ancho | Arriba, medio, abajo | 3 |
-| Bloque suelto | 1×1 con los 4 bordes | 1 |
-| Esquinas interiores | Las 4 (donde dos superficies se encuentran hacia adentro) | 4 |
-| Variaciones del borde superior | Con pasto largo, con piedra | 2 |
-| **Total** | | **22** |
+## Una solución razonada
 
-**Nivel de prueba de 20×12 tiles:** tiene que usar **todos** los tiles al menos una vez: un piso con escalones (esquinas interiores), una plataforma flotante de 1 de alto, una columna, un bloque suelto y un hueco.
+Tres piezas por fila dan 48 px y siete dan 112. Las esquinas conservan 16 px de ancho. Si aparece una marca brillante cada 16 px en la plataforma larga, trasladá esa marca a una variante decorativa del centro.
 
-## Cómo se llega
+## Comprobación
 
-1. Dibujá primero el 3×3 completo como un bloque y recortalo en tiles
-2. Derivá las plataformas finas y la columna de los bordes del 3×3
-3. Dibujá las esquinas interiores probándolas en contexto
-4. Armá el nivel y marcá cada tile usado; si alguno no aparece, el nivel no prueba bien el set (o el tile sobra)
+Superponé una guía en la línea de colisión y verificá los extremos.
 
-## Errores frecuentes
+La primera y última celda transitable coinciden con el borde superior. Un remate colgante no amplía el apoyo.
 
-* Olvidar las esquinas interiores: los escalones quedan con bordes cortados
-* Borde superior sin luz clara: no se lee dónde se pisa
-* Variaciones que cambian el grosor del borde y no encajan
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![La franja clara aparece únicamente arriba. Comprobá qué pasa al ensanchar el piso o subir una plataforma.](../../../../assets/laminas/30.png)
 
-| Criterio | Puntos |
-|---|---|
-| Los 22 tiles | 4 |
-| Encajan sin costuras en todas las combinaciones | 3 |
-| Borde superior legible | 1 |
-| Nivel de prueba que usa todos los tiles | 2 |
+La franja clara aparece únicamente arriba. Comprobá qué pasa al ensanchar el piso o subir una plataforma.
+
+[Tira PNG](../../../../assets/tiras/30.png) · 3 celdas de 56×24 px
+
+[Más resoluciones de la materia](../README.md)

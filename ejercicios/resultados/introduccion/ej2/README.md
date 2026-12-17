@@ -1,42 +1,29 @@
-# Resolución — Ejercicio 2: Resolución y escala
+# Resolución de T07 · ¿Cuánto ocupa el personaje?
 
-[Ver consigna](../../../consignas/introduccion/ej2.md)
+[Volver a la consigna](../../../consignas/introduccion/ej2.md) · [07 · Elegir la resolución](../../../../lecciones/clase-07.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 19–21, 87–94 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Legibilidad](../../../../contenido/capitulos/04.md)
 
-## Respuesta
+## Problema
 
-**Propuesta:** resolución base **384×216**. Un personaje de 24 px ocupa 24 / 216 ≈ **11 %** de la altura: es grande y legible, pero deja espacio para ver el nivel.
+Probá siluetas de 16, 24 y 32 píxeles de alto en una ventana de 160×90. Medí cuánto alto queda para el suelo y el salto si el HUD tapa las primeras diez filas y el salto desplaza el cuerpo cuarenta.
 
-| Pantalla | Escala entera máxima | Área usada | Bordes |
-|---|---|---|---|
-| 1280×720 | ×3 (1280 / 384 = 3,33 → 3) | 1152×648 | 64 px a cada lado, 36 px arriba y abajo |
-| 1920×1080 | ×5 (1920 / 384 = 5) | 1920×1080 | ninguno |
-| 2560×1440 | ×6 (2560 / 384 = 6,67 → 6) | 2304×1296 | 128 px a cada lado, 72 px arriba y abajo |
-| 3840×2160 | ×10 | 3840×2160 | ninguno |
+## Una solución razonada
 
-**Alternativa recomendada:** **320×180** entra **sin bordes** en las cuatro pantallas (×4, ×6, ×8 y ×12). El personaje de 24 px ocupa 24 / 180 ≈ **13 %** de la altura, un poco más grande en pantalla.
+Quedan 80 filas utilizables. Descontando el salto y la altura de cada silueta, los márgenes son 24, 16 y 8 filas. La de 32 se ve mejor de cerca, pero deja menos espacio para anticipar un techo. Dibujá ese techo para comprobarlo.
 
-## Cómo se llega
+## Comprobación
 
-1. Elegí una resolución base de proporción **16:9** (como las pantallas): 320×180, 384×216, 426×240, 480×270
-2. Para cada pantalla, dividí su ancho por el ancho base y su alto por el alto base, y quedate con el **menor entero** de los dos
-3. Área usada = base × escala. Bordes = (pantalla − área usada) / 2 de cada lado
-4. Compará: ¿cuál cubre más pantallas comunes sin bordes? ¿Qué tamaño relativo tiene el personaje?
+Recalculá los márgenes para un salto de 32 px y elegí la cámara.
 
-**Cálculo de ejemplo (1280×720 con 384×216):** 1280 / 384 = 3,33 y 720 / 216 = 3,33 → escala 3 → 1152×648 → bordes de (1280 − 1152) / 2 = **64** a los costados y (720 − 648) / 2 = **36** arriba y abajo.
+Quedan 32, 24 y 16 filas. Con 24 de alto el personaje dispone de su propia altura de margen.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Usar escalas no enteras (×3,33): los píxeles quedan desparejos (ver [escalado](../../../../assets/motores/escalado.png))
-* Calcular solo el ancho y olvidar el alto
-* Elegir una resolución que no es 16:9 y deja bordes en todas las pantallas
+![A la izquierda, original de 8×8 dentro de 16×16. En el centro se duplicó todo. A la derecha, correa redibujada.](../../../../assets/laminas/07.png)
 
-## Autocorrección (sobre 10)
+A la izquierda, original de 8×8 dentro de 16×16. En el centro se duplicó todo. A la derecha, correa redibujada.
 
-| Criterio | Puntos |
-|---|---|
-| Resolución base 16:9 justificada por el tamaño del personaje | 2 |
-| Escalas enteras correctas en las 4 pantallas | 4 |
-| Bordes calculados correctamente | 2 |
-| Comparación con una alternativa | 2 |
+[Tira PNG](../../../../assets/tiras/07.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

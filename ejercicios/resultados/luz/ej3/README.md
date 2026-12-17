@@ -1,41 +1,29 @@
-# Resolución — Ejercicio 3: Dithering
+# Resolución de T23 · El mismo porcentaje, otra textura
 
-[Ver consigna](../../../consignas/luz/ej3.md)
+[Volver a la consigna](../../../consignas/luz/ej3.md) · [17 · Tramado, suavizado y subpíxel](../../../../lecciones/clase-17.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 115–124 · [Tramado](../../../../contenido/capitulos/05.md)
 
-## Respuesta
+## Problema
 
-**Cielo de 128×64 con 4 colores:** ver [dithering de gradiente](../../../../assets/luz/dithering_gradiente.png) y [patrones](../../../../assets/luz/dithering_patrones.png).
-* Colores de arriba hacia abajo: `#264d6e` → `#3e7fc1` → `#79c3e8` → `#c8ecf7`
-* Cuatro franjas de 16 px; entre cada par, una banda de transición de 4 a 6 px con patrón 25 % → 50 % → 75 % (dithering ordenado)
+En tres parches de 8×8 repartí 32 celdas claras y 32 oscuras. Hacé un damero, franjas horizontales y grupos de cuatro. Aplicá cada parche a la misma pared de 32×16.
 
-**Roca de 32×32:**
+## Una solución razonada
 
-![Roca con y sin dithering](roca_dithering.png)
+Las cantidades coinciden. El damero alterna cada vecino horizontal y vertical. Las franjas sugieren dirección. Los grupos hacen visible una escala mayor. Si la pared parece un tablero, acercá los dos valores antes de subir la densidad.
 
-* **Con dithering por clusters**: grupos irregulares de 2 a 4 píxeles del tono vecino en la zona de transición. Se ve áspera, con textura de piedra
-* **Sin dithering**: franjas limpias de luz, medio y sombra. Se ve más "moderna" y legible a distancia
+## Comprobación
 
-**Comparación:** en el cielo el dithering ordenado funciona porque el gradiente es liso y regular; en la roca, un patrón de ajedrez perfecto se vería mecánico, por eso se usan clusters irregulares. Las dos rocas son válidas: es una **decisión de estilo** que hay que sostener en todo el juego.
+Recortá la zona tramada a una franja de dos filas y medí qué textura sobrevive.
 
-## Cómo se llega
+En dos filas se ve el damero completo, las franjas dejan un corte y los bloques de 2×2 parecen rayas verticales.
 
-1. Cielo: rellená las 4 franjas y aplicá en cada transición los patrones de Bayer 4×4 (en Aseprite, la herramienta *Gradient* con *Dithering: Ordered* hace esto entre dos colores)
-2. Roca: pintala primero sin dithering; duplicá y agregá clusters a mano en las transiciones
-3. Compará las dos a tamaño real y ampliadas ×4
+## Referencia visual de la clase
 
-## Errores frecuentes
+![Cada bloque tiene 16 celdas. Los claros ocupan 0, 4, 8 y 12. Alejá la vista para ver los tonos aparentes.](../../../../assets/laminas/17.png)
 
-* Ajedrez 50 % en superficies orgánicas: parece una trama de impresión
-* Dithering en todos lados: la imagen se vuelve ruidosa
-* Patrones sin orden en el cielo: se ve sucio en lugar de suave
+Cada bloque tiene 16 celdas. Los claros ocupan 0, 4, 8 y 12. Alejá la vista para ver los tonos aparentes.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/17.png) · 4 celdas de 4×4 px
 
-| Criterio | Puntos |
-|---|---|
-| Cielo con 4 colores exactos y transiciones regulares | 3 |
-| Roca con clusters irregulares bien ubicados | 3 |
-| Roca sin dithering bien resuelta | 2 |
-| Comparación como decisión de estilo | 2 |
+[Más resoluciones de la materia](../README.md)

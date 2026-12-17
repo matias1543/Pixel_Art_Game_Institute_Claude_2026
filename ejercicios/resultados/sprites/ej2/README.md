@@ -1,36 +1,29 @@
-# Resolución — Ejercicio 2: Escalas
+# Resolución de T27 · Una expresión en tres escalas
 
-[Ver consigna](../../../consignas/sprites/ej2.md)
+[Volver a la consigna](../../../consignas/sprites/ej2.md) · [19 · Expresiones con pocos píxeles](../../../../lecciones/clase-19.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 88–102, 174–176 · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-| Tamaño | Qué se conserva | Qué se pierde | Qué se exagera |
-|---|---|---|---|
-| **64×64** | Dedos, pliegues de ropa, expresión facial con cejas y boca, accesorios chicos | Casi nada | Nada |
-| **32×32** | Silueta, colores principales, ojos de 1–2 px, manos de 2–3 px | Dedos, pliegues, boca (salvo en expresiones fuertes) | El arma y el accesorio icónico un poco |
-| **16×16** | Silueta, color dominante, elemento icónico | Manos, cara (solo 2 ojos de 1 px), ropa en zonas de color | La **cabeza** (casi un cuarto del sprite) y el elemento icónico (la bufanda ocupa varios píxeles más de lo proporcional) |
+En retratos de 12, 20 y 32 píxeles de ancho representá la misma mirada de costado. Medí la distancia de las pupilas al borde cercano y compará el cambio de dirección.
 
-**Conclusión (redacción esperada):**
-> Lo que hace reconocible al personaje es la silueta, el color de la bufanda y la espada. A medida que se reduce, esos tres rasgos se **exageran** y todo lo demás se elimina. A 16×16 el personaje no es una versión chica del de 64: es una **caricatura** del de 64.
+## Una solución razonada
 
-## Cómo se llega
+En el más chico alcanza una muesca clara a un lado de la pupila. En el mediano agregá párpado y en el grande, ceja. Copiar el ojo grande achicado puede borrar la muesca. Recuperá primero la dirección de la mirada.
 
-1. Empezá por el de 64×64
-2. Para el de 32, redibujalo mirando el de 64 (no lo reduzcas) y preguntá en cada zona: "¿esto se lee a este tamaño?"
-3. Igual para el de 16
-4. Poné los tres juntos al mismo tamaño en pantalla (64 a ×1, 32 a ×2, 16 a ×4) y compará
+## Comprobación
 
-## Errores frecuentes
+Dibujá la mirada contraria sin invertir el peinado.
 
-* El de 16×16 con la misma proporción de cabeza que el de 64: la cara desaparece
-* Intentar conservar la expresión facial a 16 px
+Desplazá las pupilas juntas hacia el otro borde. La raya del pelo conserva su posición.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| Los 3 tamaños redibujados (no reducidos) | 3 |
-| Se reconoce el mismo personaje en los 3 | 3 |
-| Análisis de lo que se pierde y lo que se exagera | 4 |
+![Neutral, enojo, ojos cerrados y sorpresa. Compará las celdas de las cejas y el píxel de la boca.](../../../../assets/laminas/19.png)
+
+Neutral, enojo, ojos cerrados y sorpresa. Compará las celdas de las cejas y el píxel de la boca.
+
+[Tira PNG](../../../../assets/tiras/19.png) · 4 celdas de 12×12 px
+
+[Más resoluciones de la materia](../README.md)

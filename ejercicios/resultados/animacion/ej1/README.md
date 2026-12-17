@@ -1,45 +1,29 @@
-# Resolución — Ejercicio 1: Pelota
+# Resolución de T31 · Dos pelotas, el mismo piso
 
-[Ver consigna](../../../consignas/animacion/ej1.md)
+[Volver a la consigna](../../../consignas/animacion/ej1.md) · [21 · Peso y rebote](../../../../lecciones/clase-21.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 214–221, 232–233 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-![Pelota liviana y pesada](liviana_vs_pesada.gif)
+Animá una bola de papel y una de goma en 24×24. Igualá la caída inicial y el primer contacto. Para cada material cambiá la altura del segundo rebote, la deformación y el reposo.
 
-Referencia de la liviana: [pelota de ejemplo](../../../../assets/animacion/pelota_squash.gif) y [sus frames](../../../../assets/animacion/pelota_frames.png).
+## Una solución razonada
 
-| Momento | Liviana (pelota de goma) | Pesada (bowling) |
-|---|---|---|
-| Arriba | 100 ms | Rebota muy poco: casi no hay "arriba" |
-| Caída | 70 → 60 → 50 ms (acelera) | Cae con pasos grandes y rápidos |
-| Impacto | 90 ms, **squash fuerte** (más ancha y más baja) | 120 ms, squash **mínimo** (es rígida) |
-| Subida | 50 → 60 → 70 ms (desacelera), stretch | 1 o 2 frames, rebote bajo, sin stretch |
+Para goma, el siguiente ápice puede recuperar 8 de 12 px y el contacto ocupar un cuadro. Para papel ensayá 3 px, una deformación asimétrica y una pausa mayor. Las diferencias aparecen después del impacto. Compará las dos sin color.
 
-**Por qué:** la liviana tiene poca masa y es elástica: se deforma mucho y rebota alto. La pesada tiene mucha masa y es rígida: casi no se deforma, el impacto "pesa" (se queda más tiempo en el piso) y casi no rebota.
+## Comprobación
 
-* **Espaciado de la caída**: la distancia entre posiciones **crece** frame a frame (por ejemplo, 2, 5 y 9 px); en la subida, **decrece**
-* **Volumen**: en el squash la pelota se ensancha lo mismo que se achata (el área se mantiene)
+Igualá otra vez las alturas. Averiguá cuánto peso podés sugerir solo con las pausas.
 
-## Cómo se llega
+Conservá la altura y prolongá la compresión de una pelota dos cuadros. La demora modifica el esfuerzo percibido al despegar.
 
-1. Dibujá primero los extremos: arriba y el impacto
-2. Agregá los intermedios con espaciado creciente (caída) y decreciente (subida)
-3. Ajustá las duraciones por frame
-4. Para la pesada, duplicá y reducí la deformación y la altura del rebote
+## Referencia visual de la clase
 
-## Errores frecuentes
+![Vista parcial de nueve cuadros. Observá el espacio entre posiciones y la pelota ancha en contacto con el suelo.](../../../../assets/laminas/21.png)
 
-* Espaciado parejo: la pelota cae a velocidad constante
-* Squash solo de un lado ("se derrite")
-* Pelota más grande en el squash que en reposo
+Vista parcial de nueve cuadros. Observá el espacio entre posiciones y la pelota ancha en contacto con el suelo.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/21.png) · 9 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/21.gif) · 90 / 90 / 90 / 90 / 90 / 90 / 90 / 90 / 90 ms
 
-| Criterio | Puntos |
-|---|---|
-| Espaciado que acelera y desacelera | 3 |
-| Squash y stretch conservando el volumen | 2 |
-| Timing variable por frame | 2 |
-| La pesada se diferencia claramente de la liviana | 3 |
+[Más resoluciones de la materia](../README.md)

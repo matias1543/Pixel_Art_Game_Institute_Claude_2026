@@ -1,48 +1,29 @@
-# Resolución — Ejercicio 5: Legibilidad del nivel
+# Resolución de T45 · Luces que compiten
 
-[Ver consigna](../../../consignas/tiles/ej5.md)
+[Volver a la consigna](../../../consignas/tiles/ej5.md) · [32 · Profundidad por capas](../../../../lecciones/clase-32.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 79, 109–113, 157–159 · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Perspectivas del juego](../../../../contenido/capitulos/06.md)
 
-## Respuesta
+## Problema
 
-**Checklist del mockup de 320×180 (lo que tiene que cumplir):**
+Tomá cinco capturas de un trayecto. Marcá en cada una la zona más brillante y contá cuántas veces una ventana coincide con la cabeza. Prepará B bajando solo el contraste de esas ventanas.
 
-| Elemento | Cómo se diferencia |
-|---|---|
-| Personaje | Lo más contrastado de la pantalla: usa los valores extremos y el color más saturado |
-| Plataformas | Borde superior claro y contorno: se lee dónde se pisa |
-| Enemigos | Colores reservados para enemigos (por ejemplo, rojos y violetas que el resto no usa) |
-| Peligro (pinchos o ácido) | **Color reservado** de peligro + forma puntiaguda o animada |
-| Interactivo (palanca o cofre) | Brillo o contorno claro distinto del resto |
-| Fondo | Sin contorno, menos contraste y saturación |
+## Una solución razonada
 
-**Prueba con otra persona (registro esperado):**
+Una banda de fondo de valor cercano a la pared reduce el ruido durante todo el trayecto. Si el contorno se sigue perdiendo en una sola captura, reubicá el poste que lo toca. La evidencia es la nueva serie de cinco capturas, sin mover al personaje.
 
-| Pregunta | Respuesta del tester | Acción |
-|---|---|---|
-| ¿Qué es sólido? | Señaló bien las plataformas, dudó con una roca del fondo | Bajar el contraste de la roca del fondo |
-| ¿Qué es peligroso? | Señaló los pinchos y los enemigos | — |
-| ¿Qué se puede usar? | No vio la palanca | Agregar un contorno claro y un brillo animado |
+## Comprobación
 
-## Cómo se llega
+Mostrá una toma en gris y pedí que señalen el camino sin explicar la escena.
 
-1. Pintá el mockup completo a 320×180
-2. Pasalo a grises: el personaje tiene que seguir siendo lo primero que se ve
-3. Mostralo a alguien **sin explicarle nada** y anotá sus respuestas
-4. Corregí cada duda y entregá antes y después
+Se debería poder recorrer la línea superior de las plataformas sin confundir ventanas de fondo con apoyos.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* El fondo más detallado que la capa de juego
-* El peligro con el mismo color que la decoración
-* Explicarle al tester qué es cada cosa antes de preguntar
+![Inicio, mitad y fin del paneo. La luna avanza 2 px, la ciudad 6, los postes 12 y el piso 16.](../../../../assets/laminas/32.png)
 
-## Autocorrección (sobre 10)
+Inicio, mitad y fin del paneo. La luna avanza 2 px, la ciudad 6, los postes 12 y el piso 16.
 
-| Criterio | Puntos |
-|---|---|
-| Todos los elementos pedidos | 2 |
-| Jerarquía visual (personaje, peligros, interactivos, fondo) | 3 |
-| Prueba en grises | 2 |
-| Prueba con otra persona y correcciones | 3 |
+[Tira PNG](../../../../assets/tiras/32.png) · 9 celdas de 96×54 px · [Animación GIF](../../../../assets/animaciones/32.gif) · 180 / 110 / 110 / 110 / 110 / 110 / 110 / 110 / 550 ms
+
+[Más resoluciones de la materia](../README.md)

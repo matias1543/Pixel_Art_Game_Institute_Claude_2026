@@ -1,40 +1,29 @@
-# Resolución — Ejercicio 4: Limpieza
+# Resolución de T15 · Una escalera dentro de otra
 
-[Ver consigna](../../../consignas/lineas/ej4.md)
+[Volver a la consigna](../../../consignas/lineas/ej4.md) · [11 · La limpieza de un borde](../../../../lecciones/clase-11.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 51–59, 170–173 · [Antialiasing manual](../../../../contenido/capitulos/02.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-![Limpieza](limpieza.png)
+Dibujá una manga de 20×16 con borde en escalones de dos. Copiá la escalera una fila hacia dentro con otro color. En B rompé tres coincidencias cambiando solo el tono interior. En C ensayá una punta más fina.
 
-**Errores marcados en el ejemplo (en rojo):**
-* **Dobles**: píxeles que forman una "L" en la diagonal (arriba a la derecha, abajo a la izquierda)
-* **Jaggies**: escalones de distinto largo en la curva derecha
-* **Espigas**: píxeles sueltos que sobresalen del contorno (costados izquierdo y derecho)
-* **Píxel huérfano**: un punto aislado en el medio
-* Además, en un sprite real se suelen encontrar **banding** (franjas de color paralelas al contorno) y contornos de 2 px de ancho no intencionales
+## Una solución razonada
 
-**Después:** contorno de 1 px, progresión de segmentos limpia y simétrica, sin huérfanos.
+La doble escalera refuerza cada bloque. En B ensanchá la sombra bajo el codo y dejá que se extinga antes de la muñeca. En C compará una terminación de un píxel con otra de dos. Si la manga encogió, tocaste la silueta al corregir el interior.
 
-## Cómo se llega
+## Comprobación
 
-1. Dibujá rápido a mano alzada, sin Pixel Perfect (para generar errores reales)
-2. Creá una capa roja encima y marcá cada error con un píxel rojo
-3. Limpiá en este orden: **silueta y contorno exterior** → líneas internas → clusters de color
-4. Compará antes y después **al 100 %**
+Verificá en silueta que A y B ocupen las mismas celdas.
 
-## Errores frecuentes
+Superponé las máscaras opacas. En modo diferencia debería quedar negro en toda la imagen.
 
-* Limpiar el interior antes que la silueta
-* Corregir un doble y crear un escalón irregular
-* Dejar huérfanos "porque son detalle": un píxel suelto casi siempre se lee como ruido
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![El borde interior calca al exterior en A. Variar su espesor rompe las bandas en B. En C cambia también la tinta.](../../../../assets/laminas/11.png)
 
-| Criterio | Puntos |
-|---|---|
-| Errores identificados y marcados (al menos 8) | 3 |
-| Versión limpia sin dobles ni huérfanos | 3 |
-| Curvas con progresión regular | 2 |
-| Antes y después presentados juntos | 2 |
+El borde interior calca al exterior en A. Variar su espesor rompe las bandas en B. En C cambia también la tinta.
+
+[Tira PNG](../../../../assets/tiras/11.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

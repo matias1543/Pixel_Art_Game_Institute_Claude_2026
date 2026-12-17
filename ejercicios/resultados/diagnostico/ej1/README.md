@@ -1,23 +1,31 @@
-# Resolución — Ejercicio 1: Evaluación diagnóstica completa
+# Resolución de T01 · La postal del día cero
 
-[Ver consigna](../../../consignas/diagnostico/ej1.md)
+[Volver a la consigna](../../../consignas/diagnostico/ej1.md) · [01 · El primer encargo](../../../../lecciones/clase-01.md)
 
-**Esta resolución es para después de responder.** La diagnóstica no se aprueba: es el "antes" de tu carrera.
+**Pixel Logic** · pp. 6–9, 17–21 · [Herramientas y límites](../../../../contenido/capitulos/00.md)
 
-## Parte B — Respuestas de referencia
-1. El **valor** es qué tan claro u oscuro es un color; el **color** incluye además el tono y la saturación. En un juego la legibilidad (personaje vs. fondo, peligro vs. decoración) depende sobre todo del **valor**: dos colores distintos con el mismo valor se confunden en movimiento y para personas con daltonismo.
-2. Porque el pixel art es una decisión sobre **cada** píxel con una **paleta controlada**. Una foto reducida tiene cientos de colores mezclados por el algoritmo, bordes borrosos y ningún criterio de forma.
-3. Luz directa (brillo), medio tono, terminador, sombra propia, luz rebotada, sombra proyectada y oclusión en el contacto con el piso.
-4. Algunos píxeles se ven de 2 píxeles de pantalla y otros de 3: la imagen se ve **desigual** y las líneas "bailan" al moverse.
-5. Diferencia de **valor**, contorno, saturación (personaje más saturado que el fondo) y movimiento. Normalmente el fondo tiene menos contraste.
-6. Porque el movimiento real **acelera y desacelera**: las poses extremas (contacto, punto más alto) duran más o tienen cuadros más juntos. Con duración igual todo se mueve a velocidad constante.
-7. Respuesta personal: se usa para el plan de práctica.
+## Problema
 
-## Parte C — Criterios (no se califica, se describe)
-* **C1–C2**: ¿la forma general y las proporciones se parecen al objeto? ¿la luz viene de un solo lado?
-* **C3**: ¿se entiende que es un cofre a tamaño real? ¿hay contorno, luz y volumen? ¿se respetaron los 4 colores?
-* **C4**: ¿los 8 colores tienen valores distintos? ¿el tile se repite sin costuras?
-* **C5**: ¿la pelota acelera al caer? ¿hay squash en el impacto?
+Mirando una foto propia de una esquina, dibujá de memoria el edificio, un cartel y una persona en 48×32 con tres tonos. Tapá la foto durante cinco minutos. Escribí qué miraste primero y qué omitiste.
 
-## Parte D — Criterios
-* ¿La respuesta usa conceptos (contraste, valor, saturación, contorno) o solo gusto?
+## Una solución razonada
+
+Una opción ocupa dos tercios con pared media, reserva el oscuro para el peatón y usa el claro en el cartel. Si tapás el claro y desaparece el peatón, ambos compartían borde. Separalos un píxel en una copia que vayas a guardar al lado de la primera.
+
+## Comprobación
+
+Recuperá la postal al final de 17. Medí si todavía necesitás el texto para identificar el cartel.
+
+Una placa clara suspendida de una ménsula y separada de la ventana se reconoce incluso sin letras.
+
+## Referencia visual de la clase
+
+![La misma base de 6×4 admite una solapa cerrada o una abierta. Contá cuántas filas usa cada una.](../../../../assets/laminas/01.png)
+
+La misma base de 6×4 admite una solapa cerrada o una abierta. Contá cuántas filas usa cada una.
+
+[Tira PNG](../../../../assets/tiras/01.png) · 3 celdas de 8×8 px
+
+[Más resoluciones de la materia](../README.md)
+
+Si estás revisando un diagnóstico previo con zapato, cofre y pelota, consultá la [devolución correspondiente a esa edición](https://github.com/matias1543/Pixel_Art_Game_Institute_Claude_2026/blob/91255e0b728ee2239e735fea219931175eee0ed8/ejercicios/resultados/diagnostico/ej1/README.md).

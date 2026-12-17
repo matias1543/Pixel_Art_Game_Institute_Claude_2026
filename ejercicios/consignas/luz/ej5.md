@@ -1,12 +1,17 @@
-# Ejercicio 5: Un cielo tramado
+# T25 · Niebla de tres capas
 
-Hacé un cielo de **48×30** que pase de azul oscuro (arriba) a celeste (abajo) usando **solo 3 colores**:
-1. Tres versiones: con **damas**, con **líneas paralelas** y con un **tramado estilizado** propio (rombos, cruces, nubecitas)
-2. Una cuarta versión que muestre por qué **no** conviene tramar entre dos colores de mucho contraste
-3. Elegí una para un juego de plataformas y justificá
+PA06 · 35 min · [17 · Tramado, suavizado y subpíxel](../../../lecciones/clase-17.md)
 
----
+**Pixel Logic** · pp. 119–133, 235–236 · [Tramado](../../../contenido/capitulos/05.md) · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA06) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/luz/ej5/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En 96×32 construí un cielo de tres bandas. Conservá dos colores por transición. Introducí trama irregular cerca del horizonte y una franja rayada que deje ver el fondo entre celdas. Desplazá el cielo un píxel en una copia.
+
+## Comprobación
+
+Hacé otra prueba con una máscara de transparencia real y anotá qué versión parpadea menos.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/luz/ej5/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,14 +1,17 @@
-# Ejercicio 3: Script de Lua
+# T58 · Un informe antes de exportar
 
-Escribir o adaptar un **script de Lua para Aseprite** que automatice una tarea propia. Ideas:
-* Generar una rampa con hue shift (ver teoría)
-* Exportar cada capa como PNG separado
-* Crear los tags estándar (`idle`, `walk`, `run`…) en un archivo nuevo
+PA14 · 25 min · [41 · De la fuente a la tira](../../../lecciones/clase-41.md)
 
-**Ruta sin código:** instalá y usá scripts de la comunidad (por ejemplo, desde el gestor de extensiones de Aseprite) y documentá qué tarea te ahorran.
+**Pixel Logic** · pp. 19–21, 216–217 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Animación](../../../contenido/capitulos/09.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA14) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/pipeline/ej3/README.md) — modo examen: intentalo antes.
+Ejecutá el inspector de Lua en el archivo de cuatro cuadros y en un sprite de 16×16 con un solo cuadro de 200 ms. Cambiá el tamaño previsto por el script y repetí la prueba.
+
+## Comprobación
+
+Agregá una condición para avisar si la duración total supera un segundo.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/pipeline/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

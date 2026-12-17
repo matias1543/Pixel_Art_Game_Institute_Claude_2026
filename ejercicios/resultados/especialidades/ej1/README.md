@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 1: Retrato con expresiones
+# Resolución de T60 · La mirada en seis variantes
 
-[Ver consigna](../../../consignas/especialidades/ej1.md)
+[Volver a la consigna](../../../consignas/especialidades/ej1.md) · [42 · Un retrato con intención](../../../../lecciones/clase-42.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 97–103, 174–176, 181–184 · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-**Retrato de 64×64 con 6 expresiones (qué cambia en cada una):**
+En un retrato de 48×48 cruzá tres posiciones de cejas con dos formas de boca. No muevas el cráneo ni la luz. Ordená la hoja en tres columnas y dos filas.
 
-| Expresión | Cejas | Ojos | Boca | Cabeza |
-|---|---|---|---|---|
-| Neutral | Rectas, relajadas | Abiertos, pupila centrada | Línea corta | Recta |
-| Feliz | Arqueadas hacia arriba | Algo cerrados por las mejillas | Curva hacia arriba, puede mostrar dientes | Leve inclinación |
-| Enojado | **Juntas** y bajas en el centro | Entrecerrados | Apretada o mostrando dientes | Hacia adelante |
-| Triste | Levantadas en el centro (forma de techo) | **Párpados caídos**, mirada abajo | Comisuras hacia abajo | Baja, inclinada |
-| Sorprendido | Muy altas | Muy abiertos, pupila chica | Abierta en "O" | Hacia atrás |
-| Pensativo | Una más alta que la otra | Mirada hacia un costado y arriba | Torcida hacia un lado | Inclinada, mano en el mentón (opcional) |
+## Una solución razonada
 
-* Las cejas de 1–2 px son el rasgo más expresivo: un píxel de diferencia cambia la emoción
-* La boca cambia más de **forma** que de tamaño
+La hoja mide 144×96. Una boca tensa con cejas internas bajas puede dar enfado y con cejas altas, inquietud. Si todas se parecen, tapá la boca y agrandá el cambio de inclinación de la ceja una celda. Recuperá la boca solo al final.
 
-## Cómo se llega
+## Comprobación
 
-1. Dibujá la expresión neutral completa (pelo, cara, ropa, luz)
-2. Duplicala en 5 frames o capas
-3. Modificá **solo** cejas, ojos y boca (y la inclinación de la cabeza en tristeza y sorpresa)
-4. Mostralas desordenadas a otra persona: ¿adivina cada emoción?
+Redibujá la expresión más clara a 12×12 y nombrá lo que tuviste que omitir.
 
-## Errores frecuentes
+Conservá el ángulo de las cejas y la posición de los ojos. Omití el pliegue del párpado si invade la pupila.
 
-* Cambiar el pelo o la ropa entre expresiones
-* Expresiones tímidas: a 64 px hay que exagerar
-* Enojo y concentración iguales (diferenciarlos con la boca)
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![La posición de las pupilas se mantiene. La inclinación de las cejas y una boca abierta cambian la expresión.](../../../../assets/laminas/42.png)
 
-| Criterio | Puntos |
-|---|---|
-| Retrato neutral bien resuelto | 2 |
-| 6 expresiones reconocibles por otra persona | 5 |
-| Solo cambian los rasgos expresivos | 2 |
-| Coherencia con el sprite del juego | 1 |
+La posición de las pupilas se mantiene. La inclinación de las cejas y una boca abierta cambian la expresión.
+
+[Tira PNG](../../../../assets/tiras/42.png) · 3 celdas de 48×48 px
+
+[Más resoluciones de la materia](../README.md)

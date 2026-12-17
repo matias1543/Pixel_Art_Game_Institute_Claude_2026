@@ -1,11 +1,17 @@
-# Ejercicio 1: Pendientes limpias
+# T12 · Tres rutas con el mismo destino
 
-En un lienzo de 64×64, dibujar líneas con las pendientes **1:1, 1:2, 1:3, 1:4, 2:3** y una pendiente "fea" (irregular) para comparar.
-* Todas pixel perfect
-* Rotular cada una (en una capa de referencia)
+PA04 · 20 min · [10 · Escalones, curvas y grosor](../../../lecciones/clase-10.md)
 
----
+**Pixel Logic** · pp. 23–29 · [Arte lineal](../../../contenido/capitulos/01.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA04) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/lineas/ej1/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Trazá tres cables de 12 columnas y seis filas de grosor unitario. En A usá tramos 2,2,2,2,2,2. En B usá 3,1,3,1,3,1. En C usá 3,3,2,2,1,1. Bajá una fila entre tramos.
+
+## Comprobación
+
+Reflejá C y uní las dos mitades sin engordar el vértice.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/lineas/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,47 +1,29 @@
-# Resolución — Ejercicio 3: Isométrico
+# Resolución de T48 · Un rombo que encastra
 
-[Ver consigna](../../../consignas/perspectivas/ej3.md)
+[Volver a la consigna](../../../consignas/perspectivas/ej3.md) · [34 · Una oficina isométrica](../../../../lecciones/clase-34.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 145–151, 158 · [Perspectivas del juego](../../../../contenido/capitulos/06.md)
 
-## Respuesta
+## Problema
 
-**Cubo isométrico:** ver [cubo isométrico](../../../../assets/perspectiva/cubo_isometrico.png) y [línea 2:1](../../../../assets/perspectiva/linea_2_1.png).
-* Aristas horizontales con pendiente **2:1** (2 píxeles horizontales por 1 vertical)
-* Aristas verticales rectas
-* Luz desde arriba a la izquierda: cara superior la más clara, cara izquierda media, cara derecha la más oscura
+Dibujá un rombo de 32×16 y repetilo en los vectores de pantalla (16,8) y (−16,8). Elevá uno de los cuatro centros ocho filas. Hacé visibles las paredes laterales sin cambiar la base del mapa.
 
-**6 tiles (cara superior de 32×16):**
+## Una solución razonada
 
-| Tile | Canvas | Detalle |
-|---|---|---|
-| Pasto | 32×16 | Rombo verde con briznas claras; borde del rombo con el verde más oscuro |
-| Tierra | 32×16 | Marrón con piedritas de 1–2 px |
-| Agua | 32×16 (2–3 frames) | Azul con brillos que se desplazan entre frames |
-| Piedra | 32×16 | Grises con grietas siguiendo las diagonales 2:1 |
-| Camino | 32×16 | Tierra clara con bordes irregulares hacia el pasto |
-| Bloque alto | 32×32 | Rombo superior + dos caras laterales de 16 px de alto |
+Las primeras ocho filas ocupan 2, 6, 10, 14, 18, 22, 26 y 30 celdas. Sumadas y reflejadas cubren 256. Los tramos de las filas superpuestas completan 32 sin huecos. Si se duplica una arista, construí primero los rellenos y trazá una sola división.
 
-**Isla:** se dibuja de **atrás hacia adelante** (de arriba a abajo en pantalla) para que cada tile tape correctamente al anterior. Pivote en el centro del rombo.
+## Comprobación
 
-## Cómo se llega
+Colocá una maceta con base elíptica sobre la baldosa elevada.
 
-1. Dibujá el rombo con líneas 2:1: empezá en el centro de arriba, 16 píxeles de ancho hacia cada lado y 8 hacia abajo
-2. Rellená y probá que dos rombos encajen sin huecos ni superposiciones (desplazamiento de 16 en x y 8 en y)
-3. Para el bloque alto, agregá debajo del rombo dos paralelogramos de 16 px de alto
-4. Armá la isla en una grilla isométrica (Tiled o Godot con *TileSet Shape: Isometric*)
+Centrala en la cara superior y dejá atrás la mitad posterior del borde. La sombra nace en la elipse de contacto.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Usar ángulos de 30° reales (la línea queda irregular): en pixel art el "isométrico" es la proyección 2:1
-* Rombos de 32×17 o 33×16 que dejan huecos al encajar
-* Ordenar mal el dibujado: los tiles de adelante quedan detrás
+![El rombo ocupa 32×16 dentro de una celda de 32×24. Al elevar el plano se ven dos caras de ocho píxeles.](../../../../assets/laminas/34.png)
 
-## Autocorrección (sobre 10)
+El rombo ocupa 32×16 dentro de una celda de 32×24. Al elevar el plano se ven dos caras de ocho píxeles.
 
-| Criterio | Puntos |
-|---|---|
-| Cubo con líneas 2:1 limpias y luz en 3 caras | 2 |
-| 6 tiles que encajan sin huecos | 4 |
-| Isla con orden de dibujado correcto | 2 |
-| Coherencia de luz y paleta entre tiles | 2 |
+[Tira PNG](../../../../assets/tiras/34.png) · 3 celdas de 32×24 px · [Rombo](../../../../assets/tiras/34_rombo.png)
+
+[Más resoluciones de la materia](../README.md)

@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 4: Parallax
+# Resolución de T44 · Una ciudad en tres planos
 
-[Ver consigna](../../../consignas/tiles/ej4.md)
+[Volver a la consigna](../../../consignas/tiles/ej4.md) · [32 · Profundidad por capas](../../../../lecciones/clase-32.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 235–237 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Fondo de 3 capas de 320×180:**
+Prepará tres capas para una cámara que recorre 48 px horizontales. Probá factores de desplazamiento 1/8, 3/8 y 3/4. Con una ventana de 160 px calculá el ancho necesario sin repetir las capas.
 
-| Capa | Velocidad de parallax | Contenido | Colores | Contraste |
-|---|---|---|---|---|
-| Lejana | 0,2 | Cielo y montañas | 3 colores fríos y desaturados, cerca del color del cielo | Muy bajo, sin contorno |
-| Media | 0,5 | Bosque en silueta con algo de detalle | 4 colores, más saturados | Medio |
-| Cercana | 0,8 | Árboles con troncos y hojas | 5 colores | Alto, pero menor que la capa de juego |
-| Juego | 1,0 | Plataformas y personajes | Paleta completa | El más alto |
+## Una solución razonada
 
-* **Perspectiva atmosférica:** cuanto más lejos, más se parecen los colores al del cielo (menos contraste y menos saturación)
-* **Repetible horizontalmente:** el borde izquierdo de cada capa continúa en su borde derecho (probalo con *Tiled Mode > Tiled in X Axis*)
+Los planos se desplazan 6, 18 y 36 px. Necesitás al menos 166, 178 y 196 px si la cámara solo avanza desde el extremo inicial. Si un poste lejano adelanta a uno cercano, revisá el orden de los factores y el signo de los desplazamientos.
 
-**En Godot 4:** un `Parallax2D` por capa con `scroll_scale` (0,2; 0,5; 0,8) y `repeat_size` = (320, 0).
+## Comprobación
 
-## Cómo se llega
+Hacé un segundo recorrido hacia el otro lado y reservá margen en ambos extremos.
 
-1. Pintá primero la capa lejana completa
-2. Para cada capa más cercana, aumentá el contraste y la saturación
-3. Revisá que cada capa sea repetible en X
-4. Hacé un GIF desplazando cada capa a su velocidad (o probalo directo en el motor)
+Con un desplazamiento de cámara de ±40 y un factor de 0,5 dejá 20 px extra a ambos lados del plano.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Todas las capas con el mismo contraste: el fondo compite con el juego
-* Contornos en la capa lejana
-* Capas que no se repiten: aparece un corte cada 320 px
+![Inicio, mitad y fin del paneo. La luna avanza 2 px, la ciudad 6, los postes 12 y el piso 16.](../../../../assets/laminas/32.png)
 
-## Autocorrección (sobre 10)
+Inicio, mitad y fin del paneo. La luna avanza 2 px, la ciudad 6, los postes 12 y el piso 16.
 
-| Criterio | Puntos |
-|---|---|
-| 3 capas con perspectiva atmosférica | 4 |
-| Repetibles horizontalmente | 3 |
-| Parallax probado | 2 |
-| El fondo no compite con la capa de juego | 1 |
+[Tira PNG](../../../../assets/tiras/32.png) · 9 celdas de 96×54 px · [Animación GIF](../../../../assets/animaciones/32.gif) · 180 / 110 / 110 / 110 / 110 / 110 / 110 / 110 / 550 ms
+
+[Más resoluciones de la materia](../README.md)

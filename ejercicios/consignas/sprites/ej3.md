@@ -1,11 +1,17 @@
-# Ejercicio 3: Enemigos que comunican
+# T28 · Dos enemigos de oficina
 
-Diseñar **3 enemigos** de 24×24 para el mismo juego: uno débil, uno intermedio y uno peligroso.
-* La forma y el color deben comunicar el nivel de peligro
-* Hacer una variante de color (palette swap) del enemigo débil como versión de "élite"
+PA07 · 35 min · [20 · Enemigos, objetos y señales](../../../lecciones/clase-20.md)
 
----
+**Pixel Logic** · pp. 95–96, 101–105, 205 · [Legibilidad](../../../contenido/capitulos/04.md) · [Subpíxel](../../../contenido/capitulos/08.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA07) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/sprites/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Diseñá una grapadora que salta y una pila de expedientes que avanza despacio. Usá celdas de 24×24. Mostrá reposo y aviso de movimiento de cada una con dos valores.
+
+## Comprobación
+
+Probá las dos amenazas juntas delante de una pared jaspeada.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/sprites/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

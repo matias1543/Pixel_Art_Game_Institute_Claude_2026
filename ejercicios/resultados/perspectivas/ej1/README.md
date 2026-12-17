@@ -1,49 +1,29 @@
-# Resolución — Ejercicio 1: Personaje 3/4 en 4 direcciones
+# Resolución de T46 · El bolso gira con el cuerpo
 
-[Ver consigna](../../../consignas/perspectivas/ej1.md)
+[Volver a la consigna](../../../consignas/perspectivas/ej1.md) · [33 · Cámara lateral y tres cuartos](../../../../lecciones/clase-33.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 137–145, 150 · [Perspectivas del juego](../../../../contenido/capitulos/06.md)
 
-## Respuesta
+## Problema
 
-**Hoja de 4 direcciones (16×24, 4 frames por dirección):**
+En una hoja de 96×24 dibujá frente, espalda y dos perfiles de 24×24. La correa descansa en el hombro derecho del cadete y la bolsa sobre su cadera izquierda. Marcá la línea del suelo compartida.
 
-| Dirección | Qué se ve | Detalle clave |
-|---|---|---|
-| Abajo (de frente) | Cara completa, simétrica | Ojos de 1 px separados por 2–3 px; los brazos a los costados |
-| Arriba (de espaldas) | Pelo y espalda, sin cara | El pelo ocupa más superficie; sin ojos |
-| Derecha (perfil) | Un ojo, nariz marcada con 1 px que sobresale | El brazo lejano casi oculto |
-| Izquierda | Espejo de la derecha | Corregir lo asimétrico (espada, cicatriz, flequillo) |
+## Una solución razonada
 
-**Caminata de 4 frames (cada uno ≈ 150 ms):**
+Visto de frente, su izquierda cae a la derecha de la imagen. Desde atrás cae a la izquierda. En un perfil la bolsa tapa parte del cuerpo y en el otro queda parcialmente oculta. Reflejar todo sin revisar la asimetría cambia el lado del accesorio.
 
-| Frame | Frente y espalda | Perfil |
-|---|---|---|
-| 1 | Pose de contacto: pies juntos | Contacto: pierna delantera adelante |
-| 2 | Pierna izquierda sube 1 px, cuerpo baja 1 px | Paso: piernas cruzadas, cuerpo 1 px arriba |
-| 3 | Igual a 1 | Contacto con la otra pierna |
-| 4 | Pierna derecha sube 1 px | Paso |
+## Comprobación
 
-## Cómo se llega
+Agregá una insignia sobre el hombro libre y repetí el control.
 
-1. Dibujá primero la vista de frente completa
-2. Para la de espaldas, duplicá y redibujá la cabeza (pelo en lugar de cara)
-3. Para el perfil, redibujá desde cero manteniendo la altura de ojos, hombros y cintura (marcá esas alturas con guías)
-4. Espejá el perfil para la izquierda y corregí lo asimétrico
-5. Animá con onion skin y probá en loop a tamaño real
+El bolso y la insignia intercambian su posición en pantalla al pasar de frente a espalda sin cambiar de hombro anatómico.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Proporciones distintas entre vistas (la cabeza cambia de tamaño)
-* Espejar sin corregir: la espada cambia de mano
-* Caminata donde el cuerpo no sube ni baja: parece deslizarse
+![La tapa revela cuatro filas. En las últimas dos vistas cambia el orden de dibujo manteniendo los mismos recortes.](../../../../assets/laminas/33.png)
 
-## Autocorrección (sobre 10)
+La tapa revela cuatro filas. En las últimas dos vistas cambia el orden de dibujo manteniendo los mismos recortes.
 
-| Criterio | Puntos |
-|---|---|
-| 4 vistas coherentes en proporciones | 3 |
-| Detalles asimétricos corregidos en el espejo | 1 |
-| Caminata de 4 frames en las 4 direcciones | 3 |
-| Movimiento vertical de 1 px y piernas alternadas | 2 |
-| Timing en loop sin saltos | 1 |
+[Tira PNG](../../../../assets/tiras/33.png) · 4 celdas de 24×24 px
+
+[Más resoluciones de la materia](../README.md)

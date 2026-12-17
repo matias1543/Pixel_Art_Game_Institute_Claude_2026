@@ -1,49 +1,29 @@
-# Resolución — Ejercicio 3: De 3D a píxel
+# Resolución de T62 · Un objeto desde tres cámaras
 
-[Ver consigna](../../../consignas/especialidades/ej3.md)
+[Volver a la consigna](../../../consignas/especialidades/ej3.md) · [43 · Del volumen 3D al píxel elegido](../../../../lecciones/clase-43.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 136–153, 177–179, 227–231 · [Perspectivas del juego](../../../../contenido/capitulos/06.md) · [Limpieza](../../../../contenido/capitulos/07.md) · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Configuración en Blender:**
+Construí un torniquete con prismas o cajas dibujadas. Prepará vistas frontal, tres cuartos e isométrica en 48×48. Limitá cada vista a cinco tonos y marcá apoyos, eje y paso libre.
 
-| Ajuste | Valor |
-|---|---|
-| Cámara | Ortográfica, inclinada 30° (o 45°) hacia abajo, según la perspectiva del juego |
-| Resolución | 32×32 o 48×48, al 100 % |
-| Anti-aliasing | *Render Properties > Film > Filter Size* en **0** |
-| Luz | Una luz direccional (*Sun*) desde arriba a la izquierda + ambiente bajo |
-| Material | *Shader to RGB* + *Color Ramp* en modo *Constant* con 3–4 tonos (o colores de la paleta) |
-| Fondo | Transparente (*Film > Transparent*) |
-| 8 direcciones | Rotar el objeto de a 45° (con un *driver* o por fotogramas clave) y renderizar cada una |
+## Una solución razonada
 
-**Retoque a mano de 2 direcciones:**
-* Agregar contorno de 1 px
-* Limpiar píxeles sueltos y escalones irregulares que deja el render
-* Reemplazar colores por los de la paleta del juego
-* Reforzar brillos y la luz del borde superior
+Conservá la altura relativa del lector de tarjetas. La vista de frente elimina profundidad y la isométrica exige construir la tapa en dos ejes. Una reducción automática puede cerrar el hueco transitable. Reabrilo antes de identificar tornillos o brillos.
 
-**Comparación:** el render sin retoque se ve "de computadora" (bordes irregulares, colores intermedios); el retocado se ve dibujado y coherente con los sprites hechos a mano.
+## Comprobación
 
-## Cómo se llega
+En cada vista, compará qué parte del personaje tapa el torniquete cuando pasa por detrás.
 
-1. Modelo simple (low poly): el detalle fino no se ve a 32 px
-2. Configurá cámara, luz y material, y renderizá una dirección de prueba
-3. Ajustá hasta que el render tenga pocos colores y bordes limpios
-4. Renderizá las 8 y retocá 2
+En perfil la barra puede tapar la cintura. Con la cámara más alta aparece más suelo entre el torso y el brazo del torniquete.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Cámara en perspectiva: los objetos se deforman según la posición
-* Filter Size distinto de 0: el render queda suavizado
-* Entregar el render sin retocar
+![Dos vistas construidas por planos y una reducción a tres tintas. La ranura permanece en las mismas filas.](../../../../assets/laminas/43.png)
 
-## Autocorrección (sobre 10)
+Dos vistas construidas por planos y una reducción a tres tintas. La ranura permanece en las mismas filas.
 
-| Criterio | Puntos |
-|---|---|
-| Configuración de cámara, AA y material correcta | 3 |
-| 8 direcciones coherentes | 3 |
-| Retoque que mejora claramente 2 direcciones | 3 |
-| Comparación antes y después | 1 |
+[Tira PNG](../../../../assets/tiras/43.png) · 3 celdas de 32×32 px
+
+[Más resoluciones de la materia](../README.md)

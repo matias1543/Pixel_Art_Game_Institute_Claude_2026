@@ -1,38 +1,29 @@
-# Resolución — Ejercicio 6: Idle con sub-píxel
+# Resolución de T36 · El píxel que respira
 
-[Ver consigna](../../../consignas/animacion/ej6.md)
+[Volver a la consigna](../../../consignas/animacion/ej6.md) · [22 · Respiración y movimiento secundario](../../../../lecciones/clase-22.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 188–198, 202–212 · [Subpíxel](../../../../contenido/capitulos/08.md)
 
-## Respuesta
+## Problema
 
-![A, A', B' y B](idle_subpixel.png)
+En la parte superior de un hombro oscuro sobre fondo medio, probá cinco estados de un borde claro con pares de intensidades relativas 100/0, 75/25, 50/50, 25/75 y 0/100. Dejá quieto el cuello.
 
-![Idle con sub-píxel](idle_subpixel.gif)
+## Una solución razonada
 
-* **Versión A** (2 cuadros): el personaje "salta" 1 píxel; a ritmo lento parece un tic, no una respiración
-* **Versión B**: entre A y B hay dos intermedios. En **A'** la fila de arriba del contorno se aclara un poco y aparece un tono medio encima; en **B'** el tono medio ya ocupa casi toda la fila nueva. El ojo lee un ascenso de 1/3 y 2/3 de píxel
-* **Tiempos de ejemplo**: claves 260 ms, intermedios 110 ms (las claves duran más: es una entrada y salida lenta)
-* La **cara no se toca**: los ojos se mueven con el cuerpo, en píxeles enteros, y solo en B
+Las sumas se mantienen en 100 aunque la energía visual cambia de celda. En un monitor el brillo percibido puede variar. Si el medio parece apagarse, ajustá los dos tonos por observación a 1×. No desplaces el cuello con el borde.
 
-## Cómo se llega
+## Comprobación
 
-1. Dibujá A y B: B es A con la parte de arriba 1 píxel más alta
-2. Mirá qué píxeles cambian entre A y B (normalmente una fila del contorno)
-3. En A', aclarás esa fila un tono y ponés el tono medio arriba; en B', al revés
-4. Ordená la secuencia A, A', B', B, B', A' y probá tiempos
+Usá el mismo reparto para el brillo de una ventana de tren.
 
-## Errores frecuentes
+Pasá el reflejo entre dos columnas con la misma serie de porcentajes. El marco conserva su grosor.
 
-* Inventar colores nuevos para los intermedios
-* Hacer sub-píxel en los ojos
-* Intermedios con la misma duración que las claves (el movimiento queda mecánico)
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Seguí las orejas para ver el ascenso y las botas para comprobar el ancla. El parpadeo ocurre al final.](../../../../assets/laminas/22.png)
 
-| Criterio | Puntos |
-|---|---|
-| Versión de 2 cuadros | 2 |
-| Intermedios con sub-píxel correctos | 4 |
-| Solo colores del sprite | 2 |
-| Explicación de la diferencia | 2 |
+Seguí las orejas para ver el ascenso y las botas para comprobar el ancla. El parpadeo ocurre al final.
+
+[Tira PNG](../../../../assets/tiras/22.png) · 4 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/22.gif) · 240 / 140 / 240 / 140 ms
+
+[Más resoluciones de la materia](../README.md)

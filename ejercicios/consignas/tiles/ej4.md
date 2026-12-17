@@ -1,11 +1,17 @@
-# Ejercicio 4: Parallax
+# T44 · Una ciudad en tres planos
 
-Pintar un fondo de **3 capas** (lejana, media, cercana) de 320×180 que se repita horizontalmente.
-* Cada capa con menos contraste y saturación cuanto más lejos
-* Probar el parallax en el motor o en un GIF
+PA10 · 35 min · [32 · Profundidad por capas](../../../lecciones/clase-32.md)
 
----
+**Pixel Logic** · pp. 235–237 · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA10) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/tiles/ej4/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Prepará tres capas para una cámara que recorre 48 px horizontales. Probá factores de desplazamiento 1/8, 3/8 y 3/4. Con una ventana de 160 px calculá el ancho necesario sin repetir las capas.
+
+## Comprobación
+
+Hacé un segundo recorrido hacia el otro lado y reservá margen en ambos extremos.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/tiles/ej4/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

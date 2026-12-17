@@ -1,15 +1,17 @@
-# Ejercicio 1: Proyecto pixel perfect en Godot
+# T53 · El píxel de control
 
-Crear un proyecto de Godot 4 con resolución base 320×180:
-* Configuración de stretch y filtro vistos en clase
-* Importar el héroe y sus animaciones con `AnimatedSprite2D`
-* Movimiento con posición redondeada al píxel
-* Verificar en 1280×720 y en pantalla completa
+PA13 · 35 min · [37 · El primer cuarto en Godot](../../../lecciones/clase-37.md)
 
-**Ruta sin código:** la configuración del proyecto y las animaciones con `AnimatedSprite2D` no requieren programar. Para el movimiento, usá un `CharacterBody2D` con la plantilla de script que trae Godot (*Basic Movement*) y activá *Snap 2D Transforms to Pixel*.
+**Pixel Logic** · pp. 19–21, 109–113, 232–234 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Legibilidad](../../../contenido/capitulos/04.md) · [Animación](../../../contenido/capitulos/09.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA13) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/motores/ej1/README.md) — modo examen: intentalo antes.
+Abrí el laboratorio de Godot. Probá 640×360 y 960×540. Hacé una captura de la carta a la derecha antes y después de alternar el filtro con F. Medí la ampliación en el sobre grande y el pequeño.
+
+## Comprobación
+
+Repetí en una ventana de proporción diferente y anotá dónde aparecen las bandas.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/motores/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,13 +1,17 @@
-# Ejercicio 1: Del boceto al sprite
+# T26 · Del gesto al uniforme
 
-Diseñar un **héroe** para un juego de plataformas:
-* Bocetos de silueta (mínimo 8)
-* Versión en alta resolución
-* Sprite de **32×32** redibujado (no reducido)
-* Prueba de silueta y de escala de grises
+PA07 · 30 min · [18 · Un protagonista reconocible](../../../lecciones/clase-18.md)
 
----
+**Pixel Logic** · pp. 95–108, 162–166 · [Legibilidad](../../../contenido/capitulos/04.md) · [Limpieza](../../../contenido/capitulos/07.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA07) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/sprites/ej1/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Trazá seis siluetas de 24×24 para un cadete, un supervisor y un técnico. Conservá una misma proporción de cabeza. Elegí una por rol y reducí el uniforme a dos manchas.
+
+## Comprobación
+
+Intercambiá colores. Anotá cuántos roles se siguen entendiendo.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/sprites/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

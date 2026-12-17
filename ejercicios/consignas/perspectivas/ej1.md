@@ -1,10 +1,17 @@
-# Ejercicio 1: Personaje 3/4 en 4 direcciones
+# T46 · El bolso gira con el cuerpo
 
-Dibujar un personaje de 16×24 para un RPG top-down en **4 direcciones** (abajo, arriba, izquierda, derecha).
-* Animar la caminata de 4 frames en las 4 direcciones (la izquierda puede ser espejo)
+PA11 · 30 min · [33 · Cámara lateral y tres cuartos](../../../lecciones/clase-33.md)
 
----
+**Pixel Logic** · pp. 137–145, 150 · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA11) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/perspectivas/ej1/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En una hoja de 96×24 dibujá frente, espalda y dos perfiles de 24×24. La correa descansa en el hombro derecho del cadete y la bolsa sobre su cadera izquierda. Marcá la línea del suelo compartida.
+
+## Comprobación
+
+Agregá una insignia sobre el hombro libre y repetí el control.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/perspectivas/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

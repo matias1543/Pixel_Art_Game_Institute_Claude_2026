@@ -1,44 +1,29 @@
-# Resolución — Ejercicio 2: Paleta de 16 colores
+# Resolución de T17 · Presupuesto de ocho tintas
 
-[Ver consigna](../../../consignas/color/ej2.md)
+[Volver a la consigna](../../../consignas/color/ej2.md) · [13 · Una paleta para toda la oficina](../../../../lecciones/clase-13.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 65–66, 79–85 · [Color](../../../../contenido/capitulos/03.md)
 
-## Respuesta
+## Problema
 
-**Paleta de 16 colores de referencia:** la [paleta del curso](../../../../assets/color/paleta_curso_16.png) (archivos [`.hex`](../../../../assets/color/paleta_curso_16.hex) y [`.gpl`](../../../../assets/color/paleta_curso_16.gpl)) se construyó con este proceso:
+Armá un tablero de tres objetos con cuatro tonos por objeto y un mismo oscuro. Primero usá otros nueve tonos distintos. Después reducí los diez resultantes a ocho y anotá las dos fusiones.
 
-| Grupo | Colores | Para qué |
-|---|---|---|
-| Oscuridad | `#1a1c2c` | Contornos y la sombra más profunda (azul violáceo, no negro puro) |
-| Rampa cálida larga | `#3b2d4f` `#5d3a5a` `#9c4a4a` `#d9763b` `#f2c25c` `#f6ecd2` | Piel, madera, fuego, oro, luces |
-| Rampa verde corta | `#2f6b5a` `#4f9e5d` `#a7d66b` | Vegetación |
-| Rampa fría | `#264d6e` `#3e7fc1` `#79c3e8` | Agua, cielo, magia, metal |
-| Grises azulados | `#333852` `#565a75` `#8b8fa3` | Piedra, metal, UI |
+## Una solución razonada
 
-* El crema `#f6ecd2` funciona como el claro de **todas** las rampas (comparte extremos)
-* **Prueba de la paleta:** con esos 16 colores tienen que salir un personaje, un tile de pasto, uno de piedra y un cofre sin que "falte" nada. Si para el cofre necesitás un marrón que no está, la rampa cálida tiene un hueco
+Una fusión puede compartir la luz de dos superficies. Otra puede prestar el medio frío del metal a la sombra de un papel. Si el único acento desaparece, recuperalo fusionando dos medios del fondo en su lugar. Contá las muestras opacas finales.
 
-## Cómo se llega
+## Comprobación
 
-1. Elegí la oscuridad (un azul o violeta muy oscuro)
-2. Armá una o dos rampas largas (5–6 colores) que cubran los materiales principales
-3. Agregá rampas cortas (3 colores) para lo específico (vegetación, magia)
-4. Compartí extremos entre rampas para ahorrar colores
-5. Exportá desde Aseprite: menú de la paleta > *Save Palette* como `.hex` y `.gpl`
-6. Pintá los 4 assets y ajustá la paleta según lo que falte
+Reutilizá esas ocho tintas en un teléfono sin crear una novena.
 
-## Errores frecuentes
+El auricular puede compartir el oscuro del marco y dos luces del papel. La separación del tubo depende del hueco.
 
-* 16 colores elegidos uno por uno sin pensar en rampas: no alcanzan para sombrear
-* Negro puro y blanco puro: endurecen todo
-* Dos colores casi iguales: uno sobra
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Usá la fila fría para el mobiliario. La bolsa y el sobre repiten el mismo claro en superficies de distinto tamaño.](../../../../assets/laminas/13.png)
 
-| Criterio | Puntos |
-|---|---|
-| Proceso documentado (oscuridad, rampas largas y cortas) | 3 |
-| Exportación en `.hex` y `.gpl` | 1 |
-| Los 4 assets pintados solo con la paleta | 4 |
-| Sin colores redundantes; valores bien escalonados | 2 |
+Usá la fila fría para el mobiliario. La bolsa y el sobre repiten el mismo claro en superficies de distinto tamaño.
+
+[Tira PNG](../../../../assets/tiras/13.png) · 3 celdas de 24×16 px
+
+[Más resoluciones de la materia](../README.md)

@@ -1,40 +1,29 @@
-# Resolución — Ejercicio 4: Estudio de valor
+# Resolución de T05 · El cuarto en ocho manchas
 
-[Ver consigna](../../../consignas/fundamentos/ej4.md)
+[Volver a la consigna](../../../consignas/fundamentos/ej4.md) · [05 · Qué ve primero el jugador](../../../../lecciones/clase-05.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 79, 109–113, 154–156 · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Perspectivas del juego](../../../../contenido/capitulos/06.md)
 
-## Respuesta
+## Problema
 
-![Estudio de valor](estudio_valor.png)
+En 80×45 componé una recepción con ocho manchas como máximo, cada una de valor uniforme. Hacé dos variantes con el mismo punto de fuga. En A atraé la vista a la ventanilla y en B a una salida lateral.
 
-**Análisis de referencia (con la escena de ejemplo):**
-* En color, el fondo es azul y verde oscuro; el personaje tiene piel amarilla y remera azul
-* En grises, el fondo queda en **dos valores medios-oscuros**, y el personaje tiene la cara **clara** y el contorno **negro**
-* Reducido a 4 valores, el personaje es el único lugar de la pantalla donde conviven el **blanco** y el **negro**: por eso es lo primero que se mira
-* El piso tiene un borde superior claro que marca dónde se puede pisar, pero su interior es medio: no compite con el personaje
+## Una solución razonada
 
-**Conclusión general:** el juego separa al personaje del fondo con un **rango de valor distinto** (el personaje usa los extremos, el fondo los medios) y con un contorno oscuro.
+Una pared de valor medio admite una ventanilla muy oscura con borde claro. Al desplazar ese par de valores a la salida, cambia el foco. Si los listones de piso siguen dominando, acercá su valor al del piso sin mover el punto de fuga.
 
-## Cómo se llega
+## Comprobación
 
-1. Captura sin compresión, en el momento de juego normal (no un menú)
-2. *Sprite > Color Mode > Grayscale* en Aseprite (o cualquier editor)
-3. Cargá una paleta de 4 grises (negro, gris oscuro, gris claro, blanco), pasá a *Indexed* y dejá que cada píxel tome el gris más cercano
-4. Mirá dónde están los extremos (blanco y negro) y dónde los medios
-5. Escribí: qué valores usa el fondo, cuáles el personaje, qué otros elementos usan valores extremos y por qué (peligros, ítems)
+Reducí la miniatura a 40×23 y anotá qué forma perdió identidad.
 
-## Errores frecuentes
+Si la manija de salida se pierde, ensanchá la abertura antes de recuperar la manija.
 
-* Analizar la imagen en color y "suponer" los valores
-* Concluir solo "el personaje se ve bien" sin decir **por qué**
-* Elegir una captura de un menú o una cinemática
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Mismos muebles. Primero compiten las juntas. En el centro destaca el sobre. A la derecha, la puerta.](../../../../assets/laminas/05.png)
 
-| Criterio | Puntos |
-|---|---|
-| Proceso completo (grises y 4 valores) | 3 |
-| Identifica qué rango de valor usa el fondo y cuál el personaje | 3 |
-| Menciona otros recursos (contorno, saturación) | 2 |
-| Conclusión aplicable a sus propios trabajos | 2 |
+Mismos muebles. Primero compiten las juntas. En el centro destaca el sobre. A la derecha, la puerta.
+
+[Tira PNG](../../../../assets/tiras/05.png) · 3 celdas de 48×27 px
+
+[Más resoluciones de la materia](../README.md)

@@ -1,8 +1,3 @@
-asset,tipo,tamano,frames,horas_estimadas,horas_reales,estado,responsable,notas
-heroe_idle,animacion,32x32,4,3,,pendiente,,
-heroe_walk,animacion,32x32,8,6,,pendiente,,
-heroe_jump,animacion,32x32,6,4,,pendiente,,
-slime,enemigo,24x24,16,8,,pendiente,,idle movimiento ataque muerte
-bosque_tileset,tiles,16x16,47,25,,pendiente,,autotile blob
-fondo_bosque,parallax,320x180 x3,,20,,pendiente,,
-hud,ui,320x180,,6,,pendiente,,
+id,tipo,ancho_px,alto_px,cuadros,tiempos_ms,fuente,exportacion,estado,min_estimados,min_reales,control
+cadete_marcha,animacion,24,24,8,100x8,cadete.aseprite,cadete.png,ejemplo,96,,apoyo a 20 px por segundo
+suelo,atlas,64,64,16,,suelo.aseprite,suelo.png,ejemplo,120,,16 mascaras de 4 lados

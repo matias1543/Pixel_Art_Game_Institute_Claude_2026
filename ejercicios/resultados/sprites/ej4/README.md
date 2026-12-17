@@ -1,53 +1,29 @@
-# Resolución — Ejercicio 4: Íconos
+# Resolución de T29 · El inventario sin etiquetas
 
-[Ver consigna](../../../consignas/sprites/ej4.md)
+[Volver a la consigna](../../../consignas/sprites/ej4.md) · [20 · Enemigos, objetos y señales](../../../../lecciones/clase-20.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 91–96, 106–113 · [Legibilidad](../../../../contenido/capitulos/04.md)
 
-## Respuesta
+## Problema
 
-**Set de 12 íconos de 16×16:**
+Dibujá llave, credencial, sello y sobre en 12×12. Reducí cada ícono a un recorte negro y una marca clara. Probá dos órdenes en una barra de 56×16.
 
-| Categoría | Íconos | Orientación |
-|---|---|---|
-| Armas | Espada, hacha, arco | Diagonal de abajo a la izquierda hacia arriba a la derecha |
-| Pociones | Vida (roja), maná (azul), veneno (verde) | Verticales, con el mismo frasco |
-| Llaves | Llave de bronce, llave de jefe | Diagonal |
-| Comida | Manzana, pan | Frontal |
-| Gemas | Rubí, zafiro | Frontal, con brillo duro |
+## Una solución razonada
 
-**Reglas de la familia:**
-* Mismo contorno (`#1a1c2c`) en todos
-* Luz desde arriba a la izquierda en todos
-* 1 px de margen transparente alrededor (para el contorno o el resaltado en el motor)
+El aro, el corte de una esquina, el mango y la solapa permiten distinguir las funciones. Cuatro casillas de doce más tres huecos de dos dejan un píxel libre en cada extremo. Si llave y sello se confunden, abrí el aro.
 
-**Sistema de rareza sin depender solo del color:**
+## Comprobación
 
-| Rareza | Marco | Color | Extra |
-|---|---|---|---|
-| Común | Sin marco | Gris | — |
-| Raro | Marco simple de 1 px | Azul | — |
-| Épico | Marco con esquinas decoradas | Violeta | Brillo animado de 2 frames |
+Creá una versión desactivada que conserve esos rasgos.
 
-* En grises, las rarezas se siguen distinguiendo por el **marco**
+Conservá el contorno del objeto y apagá el reflejo. Una barra diagonal corta comunica bloqueo en gris.
 
-## Cómo se llega
+## Referencia visual de la clase
 
-1. Dibujá primero la espada y la poción: definen el estilo
-2. Hacé el resto copiando contorno, luz y margen
-3. Revisá todos juntos en una grilla y en grises
+![Carta, amenaza de papel y botón. Tapá el color y fijate si los picos y el marco todavía indican funciones distintas.](../../../../assets/laminas/20.png)
 
-## Errores frecuentes
+Carta, amenaza de papel y botón. Tapá el color y fijate si los picos y el marco todavía indican funciones distintas.
 
-* Íconos con distinta dirección de luz
-* Rareza solo por color (no la ven jugadores con daltonismo)
-* Íconos que llenan los 16×16 sin margen
+[Tira PNG](../../../../assets/tiras/20.png) · 3 celdas de 16×16 px
 
-## Autocorrección (sobre 10)
-
-| Criterio | Puntos |
-|---|---|
-| 12 íconos legibles a tamaño real | 3 |
-| Familia coherente (contorno, luz, margen, orientación) | 3 |
-| Rareza por forma además de color | 2 |
-| Prueba en grises | 2 |
+[Más resoluciones de la materia](../README.md)

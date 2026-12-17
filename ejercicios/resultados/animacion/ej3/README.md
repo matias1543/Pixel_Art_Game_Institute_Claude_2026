@@ -1,47 +1,29 @@
-# Resolución — Ejercicio 3: Caminar y correr
+# Resolución de T33 · La baldosa de calibración
 
-[Ver consigna](../../../consignas/animacion/ej3.md)
+[Volver a la consigna](../../../consignas/animacion/ej3.md) · [23 · Caminar sin patinar](../../../../lecciones/clase-23.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 215–221, 227–229 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Caminata de 8 frames (≈ 100 ms cada uno):**
+En un ciclo de ocho cuadros hacé retroceder la suela 2 px por cuadro durante el apoyo. Ensayá 80, 100 y 125 ms por cuadro. Anotá qué velocidad de mundo compensa cada versión.
 
-| Frame | Pose | Cabeza | Brazos |
-|---|---|---|---|
-| 1 | Contacto: pie derecho adelante apoya el talón | Media | Brazo izquierdo adelante |
-| 2 | Bajada: el peso cae sobre la pierna derecha | **Baja 1 px** | Se acercan al cuerpo |
-| 3 | Paso: la pierna izquierda pasa por debajo | Media | Al costado |
-| 4 | Subida: empuje con la derecha | **Sube 1 px** | Brazo derecho empieza a ir adelante |
-| 5–8 | Igual que 1–4 con la otra pierna | | Opuestos |
+## Una solución razonada
 
-**Carrera de 6 frames (≈ 80 ms):** contacto → impulso → **vuelo** (ningún pie toca el piso) → contacto opuesto → impulso → vuelo. Torso inclinado hacia adelante, brazos flexionados a 90°, mayor recorrido vertical (2 px).
+Dividí el retroceso por la duración en segundos. Resultan 25, 20 y 16 px/s. El ciclo completo dura 640, 800 y 1000 ms respectivamente. Un paso desliza si el piso recorre más distancia que la suela durante el apoyo.
 
-**Checklist de revisión:**
-* El pie de apoyo **no patina** (si el juego mueve al personaje por código, el pie acompaña el desplazamiento)
-* Brazos en oposición a las piernas
-* La cabeza sube y baja
-* En loop no hay un "salto" entre el último frame y el primero
+## Comprobación
 
-## Cómo se llega
+Convertí la última versión en carrera intercalando una suspensión. Volvé a medir el apoyo.
 
-1. Dibujá primero los dos contactos (frames 1 y 5)
-2. Después los pasos (3 y 7), y al final bajadas y subidas
-3. Activá el onion skin para ver el frame anterior y el siguiente
-4. Revisá en loop al 100 % y a la velocidad del juego
+Un apoyo de 2 px en 80 ms sigue pidiendo 25 px/s. En suspensión dejá de medir la suela contra el piso.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Brazos que se mueven junto con la pierna del mismo lado
-* Cabeza fija: parece que se desliza
-* Carrera sin frame de vuelo: parece una caminata rápida
+![Primer medio ciclo y contacto opuesto. La misma suela pasa por x = 15, 13, 11, 9 y 7. El piso acompaña el apoyo.](../../../../assets/laminas/23.png)
 
-## Autocorrección (sobre 10)
+Primer medio ciclo y contacto opuesto. La misma suela pasa por x = 15, 13, 11, 9 y 7. El piso acompaña el apoyo.
 
-| Criterio | Puntos |
-|---|---|
-| Caminata con contactos, pasos, bajadas y subidas | 3 |
-| Carrera con frame de vuelo e inclinación | 3 |
-| Brazos en oposición y cabeza que sube y baja | 2 |
-| Loops limpios | 2 |
+[Tira PNG](../../../../assets/tiras/23.png) · 8 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/23.gif) · 100 / 100 / 100 / 100 / 100 / 100 / 100 / 100 ms
+
+[Más resoluciones de la materia](../README.md)

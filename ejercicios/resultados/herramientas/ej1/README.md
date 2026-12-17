@@ -1,50 +1,29 @@
-# Resolución — Ejercicio 1: Configurar Aseprite
+# Resolución de T09 · Una fuga de pintura
 
-[Ver consigna](../../../consignas/herramientas/ej1.md)
+[Volver a la consigna](../../../consignas/herramientas/ej1.md) · [08 · El lápiz y la paleta de Aseprite](../../../../lecciones/clase-08.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 14–18, 25–29 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Arte lineal](../../../../contenido/capitulos/01.md)
 
-## Respuesta
+## Problema
 
-**Configuración resultante (`plantilla_64.aseprite`):**
+Trazá en 16×16 una caja cerrada con lápiz de un píxel. En una copia borrá el centro de un lado y en otra solo una esquina. Rellená con el balde contiguo y compará la conectividad elegida en el editor.
 
-| Paso | Dónde | Valor |
-|---|---|---|
-| Lienzo | *File > New* | 64×64, RGB, fondo transparente |
-| Pixel Grid | *View > Show > Pixel Grid* | Activado (visible con zoom) |
-| Grilla | *View > Grid Settings* | 16×16; *View > Show > Grid* |
-| Preview | *View > Preview* (`F7`) | Ventana al costado, al 100 % |
-| Paleta | Menú de la paleta > *Load Palette* | `paleta_curso_16.hex` |
+## Una solución razonada
 
-**Ejemplo de 5 atajos documentados:**
+Con conectividad por lados, el hueco en medio del borde comunica exterior e interior. Una esquina eliminada deja los vacíos en diagonal. Si ambos se inundan, revisá conectividad, tolerancia y si trabajás sobre la capa que tiene la línea.
 
-| Atajo | Acción | Por qué |
-|---|---|---|
-| `Q` | Tinta *Shading* | Sombrear con la rampa sin cambiar de color a mano |
-| `F` | *Flip Horizontal* | Revisar la simetría y los errores (al espejar se notan) |
-| `R` | Rotar selección 90° | Tiles y props |
-| `T` | *Tiled Mode* | Probar tiles sin costuras |
-| `Shift+Q` | Tinta *Simple* | Volver a pintar normal |
+## Comprobación
 
-* Además, guardá el **workspace** (la disposición de paneles) que te resulte cómodo
+Diseñá una ventanita que se rellene sin tocar el marco ni el exterior.
 
-## Cómo se llega
+Un marco cerrado de un píxel sin huecos deja dos regiones que el balde puede rellenar por separado.
 
-1. Seguí la tabla en orden
-2. En *Edit > Keyboard Shortcuts* buscá la acción por nombre y asignale la tecla; si ya está usada, Aseprite avisa
-3. Guardá el archivo y abrilo de nuevo para verificar que la paleta y la grilla quedaron
+## Referencia visual de la clase
 
-## Errores frecuentes
+![Un contorno cerrado delimita el relleno. Si cambiás la entrada de color compartida, la ranura se conserva.](../../../../assets/laminas/08.png)
 
-* Grilla de 16×16 confundida con el Pixel Grid (son dos cosas distintas)
-* Pisar atajos que ya usás sin darte cuenta
-* Guardar sin la paleta cargada
+Un contorno cerrado delimita el relleno. Si cambiás la entrada de color compartida, la ranura se conserva.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/08.png) · 3 celdas de 16×16 px
 
-| Criterio | Puntos |
-|---|---|
-| Lienzo, grillas y Preview configurados | 3 |
-| Paleta cargada | 2 |
-| 5 atajos documentados con su motivo | 3 |
-| Archivo guardado como plantilla | 2 |
+[Más resoluciones de la materia](../README.md)

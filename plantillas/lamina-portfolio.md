@@ -1,8 +1,15 @@
-# Lámina de portfolio — [Pieza]
+# Caso de portfolio · una decisión visible
 
-* **Imagen principal:** ampliada con escala entera (×4, ×6 u ×8), sin filtros
-* **En contexto:** captura o mockup del juego
-* **Proceso:** boceto → limpieza → color → final (3 o 4 pasos)
-* **Datos:** tamaño original, cantidad de colores, cantidad de frames, herramienta
-* **Tu rol:** qué hiciste vos (sobre todo en proyectos de equipo)
-* **Texto breve (2–3 líneas):** qué problema resolvía la pieza
+**Título y rol** · Indicá qué produjiste y qué aportó el resto del equipo.
+
+**Primera imagen** · En un lienzo de 1280×720 ubicá la escena de 320×180 a escala 3×. Te queda una franja lateral de 320 px y 180 px verticales en total.
+
+**Problema** · Señalá una duda de lectura en una captura inicial.
+
+**Intervención** · Mostrá la misma toma corregida. Anotá la decisión visual, las restricciones y la prueba que la justificó.
+
+**Desglose** · Adjuntá la tira nativa y tiempos, el atlas y sus reglas o el panel de estados, según el rol.
+
+**Cierre** · Incluí herramientas, procedencia, créditos, alcance y contacto profesional. Comprobá los enlaces desde una sesión sin iniciar.
+
+[Ver ejemplos por puesto](../portfolio/README.md)

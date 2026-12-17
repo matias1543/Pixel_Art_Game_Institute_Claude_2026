@@ -1,10 +1,17 @@
-# Ejercicio 1: Guía de estilo
+# T56 · Una guía para otra mano
 
-Escribir la **guía de estilo** del juego del integrador siguiendo la plantilla de la teoría.
-* Incluir ejemplos visuales de lo que sí y lo que no
+PA14 · 30 min · [40 · Una hoja de estilo que se pueda probar](../../../lecciones/clase-40.md)
 
----
+**Pixel Logic** · pp. 30–37, 79–85, 162–169 · [Arte lineal](../../../contenido/capitulos/01.md) · [Color](../../../contenido/capitulos/03.md) · [Limpieza](../../../contenido/capitulos/07.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA14) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/pipeline/ej1/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Definí seis decisiones para el correo con un gráfico de ejemplo y uno que rompa cada regla. Incluí escala, grosor, luz, paleta, forma de interacción y pivote. Probá la guía con un objeto nuevo.
+
+## Comprobación
+
+Hacé que otra persona dibuje un objeto con la guía o volvé a probarla en dos días.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/pipeline/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,54 +1,29 @@
-# Resolución — Ejercicio 3: Script de Lua
+# Resolución de T58 · Un informe antes de exportar
 
-[Ver consigna](../../../consignas/pipeline/ej3.md)
+[Volver a la consigna](../../../consignas/pipeline/ej3.md) · [41 · De la fuente a la tira](../../../../lecciones/clase-41.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 19–21, 216–217 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-* **Exportar capas**: un script que crea la carpeta `<nombre>_capas` y guarda cada capa visible del frame actual como PNG del tamaño del lienzo
-* **Crear tags estándar**: un script que pide ancho y alto, crea el sprite con las capas y todos los frames, y define los tags con sus duraciones dentro de una transacción (se deshace en un solo paso)
-* La guía de abajo explica cada decisión; los scripts completos están al final
+Ejecutá el inspector de Lua en el archivo de cuatro cuadros y en un sprite de 16×16 con un solo cuadro de 200 ms. Cambiá el tamaño previsto por el script y repetí la prueba.
 
-## Guía (intentá implementarlo con esto antes de mirar el código)
+## Una solución razonada
 
-**Exportar capas como PNG separados:**
-```
-si no hay sprite abierto o no está guardado: avisar y salir
-crear la carpeta <nombre>_capas junto al archivo
-para cada capa visible de imagen:
-    tomar el cel del frame actual
-    dibujarlo en una imagen del tamaño del lienzo, en su posición
-    guardarla como <nombre_de_capa>.png (nombre en minúsculas, sin espacios)
-```
+Con constantes 24 y 24, la primera pieza coincide y la segunda da aviso. Con 16 y 16 se invierte el resultado. El segundo archivo predice una tira de 16×16 y 200 ms en ambos casos. Un aviso solo indica que el archivo difiere de la especificación.
 
-**Crear tags estándar:**
-```
-lista de animaciones (nombre, cantidad de frames, duración en ms)
-pedir ancho y alto con un diálogo
-crear el sprite, las capas "personaje" y "efectos" y todos los frames
-dentro de una transacción (para poder deshacer todo junto):
-    para cada animación: crear el tag y asignar la duración a sus frames
-```
+## Comprobación
 
-**Instalación:** *File > Scripts > Open Scripts Folder* → copiar los `.lua` → *Rescan Scripts Folder*. Consultá la [API de scripting](https://www.aseprite.org/api/) para los nombres exactos.
+Agregá una condición para avisar si la duración total supera un segundo.
 
-**Recordatorio del Departamento:** automatizá lo repetitivo, no el dibujo. Un script no reemplaza la práctica.
+Después del bucle agregá «if total > 1000 then app.alert("Supera un segundo") end». Con 1000 exactos no hay aviso.
 
-<details>
-<summary>Respuesta completa: código (abrir después de intentarlo)</summary>
+## Referencia visual de la clase
 
-* [`exportar_capas.lua`](exportar_capas.lua)
-* [`crear_tags.lua`](crear_tags.lua)
-* El script de rampas con hue shift está en la teoría ([PA14](../../../../contenido/pipeline.md#automatización))
+![Cuatro celdas de 24×24. Buscá los cortes en las columnas 24, 48 y 72, contando desde cero. El ancho total es 96 px.](../../../../assets/laminas/41.png)
 
-</details>
+Cuatro celdas de 24×24. Buscá los cortes en las columnas 24, 48 y 72, contando desde cero. El ancho total es 96 px.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/41.png) · 4 celdas de 24×24 px
 
-| Criterio | Puntos |
-|---|---|
-| El script resuelve una tarea real y repetitiva | 3 |
-| Maneja los errores (sin sprite, sin guardar) | 2 |
-| Funciona en un archivo de prueba | 3 |
-| Documentado (qué hace y cómo se usa) | 2 |
+[Más resoluciones de la materia](../README.md)

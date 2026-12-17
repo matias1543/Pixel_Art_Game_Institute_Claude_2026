@@ -1,40 +1,29 @@
-# Resolución — Ejercicio 1: Análisis de estilos
+# Resolución de T06 · Tres familias de sellos
 
-[Ver consigna](../../../consignas/introduccion/ej1.md)
+[Volver a la consigna](../../../consignas/introduccion/ej1.md) · [06 · Cómo se construye un estilo](../../../../lecciones/clase-06.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 7–13, 30–37 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Arte lineal](../../../../contenido/capitulos/01.md)
 
-## Respuesta
+## Problema
 
-| Juego | Estilo | Resolución base (estimada) | Personaje | Colores | Contorno | Qué lo hace reconocible |
-|---|---|---|---|---|---|---|
-| *Shovel Knight* (Yacht Club, 2014) | Retro (inspirado en NES, con licencias) | 400×240 | ≈ 32×32 con armadura | Paleta tipo NES ampliada; pocos colores por sprite | Negro en personajes | Paleta NES, siluetas grandes y claras, animación expresiva |
-| *Celeste* (2018) | Retro minimalista | 320×180 | ≈ 8×11 | Pocos por sprite | Oscuro, de color | Personaje mínimo, mucho trabajo de partículas y efectos |
-| *Eastward* (Pixpil, 2021) | Hi-bit | Alta (escenas muy detalladas) | ≈ 32–48 | Muchos | Selout | Iluminación, fondos densos, mucho detalle ambiental |
-| *Into the Breach* (Subset, 2018) | Isométrico | Baja, isométrica | ≈ 24–32 | Paleta limitada y saturada | Oscuro | Legibilidad táctica: cada unidad se reconoce al instante |
+Dibujá el mismo sello circular de 16×16 en dos tonos sin borde, cuatro con contorno uniforme y cuatro con línea selectiva. Derivá una etiqueta rectangular que pertenezca a cada una de las tres familias.
 
-* Las cifras son **estimaciones** hechas con el método de abajo: si medís otra cosa en tu captura, lo importante es que muestres el cálculo
+## Una solución razonada
 
-## Cómo se llega
+La segunda familia se reconoce por una tinta continua que ocupa parte del interior. En la tercera conservá tinta bajo el mango y compartí el claro con la tapa. Si al añadir la etiqueta falla el conjunto, repetí el grosor y el tratamiento de las esquinas.
 
-1. Tomá una captura a **1920×1080** sin compresión fuerte (en lo posible, del propio juego, no de un video)
-2. Ampliá la captura y buscá un borde recto del personaje: contá cuántos píxeles de pantalla mide **un** píxel del juego. Ejemplo: si cada píxel del juego mide 6×6 en pantalla, la resolución base es 1920 / 6 = **320** × 1080 / 6 = **180**
-3. Contá el tamaño del personaje en píxeles del juego (ancho y alto del sprite en reposo)
-4. Para los colores: recortá el personaje y contá los colores distintos (en Aseprite: *Sprite > Color Mode > Indexed* con la opción de paleta automática, o un contador de colores online)
-5. Describí el contorno (negro, de color, selout, sin contorno) mirando el borde del personaje sobre fondos distintos
+## Comprobación
 
-## Errores frecuentes
+Mezclá las seis piezas y volvé a emparejarlas sin ver las paletas.
 
-* Medir sobre un video de YouTube: la compresión borra los bordes y el escalado puede no ser entero
-* Confundir "estilo retro" con baja resolución: *Shovel Knight* usa una resolución más alta que la NES real
-* Describir el estilo con adjetivos ("lindo", "detallado") en lugar de rasgos concretos
+Las parejas comparten tinta exterior y tamaño de las esquinas aunque se oculten los colores.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| 4 juegos de estilos realmente distintos | 2 |
-| Resolución estimada con el método explicado | 3 |
-| Tamaño y colores del personaje medidos | 2 |
-| Contorno bien identificado | 1 |
-| Rasgos de estilo concretos (no adjetivos) | 2 |
+![Compará borde abierto, tinta oscura y línea teñida. Mirá en especial el hueco a cada lado del badajo.](../../../../assets/laminas/06.png)
+
+Compará borde abierto, tinta oscura y línea teñida. Mirá en especial el hueco a cada lado del badajo.
+
+[Tira PNG](../../../../assets/tiras/06.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

@@ -1,29 +1,18 @@
-# Cómo entregar los ejercicios
+# Cómo entregar y cómo corregir
 
-* Hacé un **fork** de este repositorio
-* Creá una carpeta con tu nombre dentro de `entregas/` (en la raíz del repo)
-* Respetá la estructura de módulos y ejercicios:
+Guardá tus dibujos localmente. Si trabajás con Git, usá tu propia carpeta dentro de entregas, por ejemplo `entregas/mi-alias/PA08/23/ej5/`. Para un práctico de profundización, reemplazá el número del ejercicio por su código T. Conservá el historial de cada corrección. Antes de publicar revisá la autoría y los permisos de las piezas.
 
-```
-entregas/
-  tu-nombre/
-    lineas/
-      ej1/
-        pendientes.aseprite   ← archivo fuente
-        pendientes_x8.png     ← exportado ampliado con escala entera
-        README.md             ← explicación breve
-    animacion/
-      ej3/
-        heroe.aseprite
-        heroe_walk_x6.gif
-        README.md
-```
+## Qué guardar
 
-* **Siempre** entregá el archivo fuente (`.aseprite` o el de tu editor) y una versión **ampliada con escala entera** (×4, ×6 u ×8) para que se pueda revisar
-* Las animaciones van como **GIF** ampliado (y la sprite sheet si el ejercicio lo pide)
-* Los videos de pruebas en el motor: subilos a YouTube (no listado) o Drive y pegá el link en el `README.md`
-* No subas proyectos completos de Unity/Godot acá: dejá el link a tu repositorio del proyecto
-* Los archivos pesados van con Git LFS (ya configurado en `.gitattributes`)
-* Cada entrega lleva una [autocrítica](plantillas/autocritica.md)
-* Actualizá tu [registro de progreso](plantillas/registro-progreso.md) al terminar cada materia
-* **Modo examen:** las resoluciones están en `ejercicios/resultados/`. Intentá cada ejercicio antes de mirarlas
+- **Fuente.** El editable con sus capas y etiquetas, por ejemplo `marcha_A.aseprite` y `marcha_B.aseprite`.
+- **Exportación.** El PNG a 1× sin suavizar, una ampliación entera para inspección y el GIF o video cuando corresponda.
+- **Proceso.** La página leída, el problema, el cambio y la comprobación en la [autocrítica](plantillas/autocritica.md). Si trabajaste en equipo, identificá tu aporte.
+- **Prueba.** Para motor, incluí instrucciones de apertura, versión, captura a escala entera y listado de recursos necesarios. Probá una copia limpia.
+
+## Ejemplo de devolución
+
+En el cuadro 3 de la marcha la suela ya se desplazó 4 px respecto del contacto. A 40 px/s el personaje avanzó 8 px en esos 200 ms. Probá a 20 px/s, grabá el mismo tramo y compará la posición de la suela contra una marca del suelo. Si corregiste ese deslizamiento pero la pelvis salta, revisá la altura de los cuadros 2 a 4.
+
+## Registro
+
+Anotá una fila por entrega en el [registro de progreso](plantillas/registro-progreso.md). PA00 se guarda para la comparación de la clase 49. Los cierres de 17, 36, 44 y 49 se revisan con sus [criterios específicos](contenido/evaluacion.md). Los archivos entregados bajo versiones previas conservan su numeración original.

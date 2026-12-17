@@ -1,14 +1,17 @@
-# Ejercicio 1: Silueta y lenguaje de formas
+# T02 · Una taza y tres huecos
 
-Diseñar **3 personajes** usando solo siluetas negras (sin detalle):
-* Uno basado en círculos (amable)
-* Uno basado en cuadrados (fuerte)
-* Uno basado en triángulos (peligroso)
+PA01 · 20 min · [02 · La forma y el hueco](../../../lecciones/clase-02.md)
 
-Hacer al menos 10 bocetos de silueta por personaje y elegir el mejor. Entregar todos los bocetos.
+**Pixel Logic** · pp. 95–96, 103, 106–108 · [Legibilidad](../../../contenido/capitulos/04.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA01) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/fundamentos/ej1/README.md) — modo examen: intentalo antes.
+Hacé tres perfiles negros de una jarra de 16×16. Reservá el mismo rectángulo de 5×7 para el asa. Vaciá 1×1, 2×3 y 3×5 en ese orden. Probá cada versión con la jarra apuntando en ambas direcciones.
+
+## Comprobación
+
+Repetí la comparación en el asa de una valija.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/fundamentos/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

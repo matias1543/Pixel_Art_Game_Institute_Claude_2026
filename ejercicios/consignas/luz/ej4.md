@@ -1,11 +1,17 @@
-# Ejercicio 4: Anti-aliasing
+# T24 · La curva y el halo
 
-* Dibujar un logo o una letra grande (48×48) sin AA y luego con AA manual
-* Dibujar un sprite de 24×24 y aplicar AA **solo en las líneas internas**
-* Explicar dónde decidiste no usar AA y por qué
+PA06 · 30 min · [17 · Tramado, suavizado y subpíxel](../../../lecciones/clase-17.md)
 
----
+**Pixel Logic** · pp. 39–54, 55–59 · [Antialiasing manual](../../../contenido/capitulos/02.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA06) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/luz/ej4/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Dibujá una manija curva de 24×16 con dos tonos. En B añadí tres celdas de valor intermedio solo dentro de los giros. En C extendelas al exterior. Mostrá cada opción sobre crema y tinta.
+
+## Comprobación
+
+Probá la misma transición en un arco casi plano y en una diagonal regular de 45 grados.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/luz/ej4/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

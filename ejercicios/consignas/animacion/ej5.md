@@ -1,10 +1,17 @@
-# Ejercicio 5: Ataque
+# T35 · El sello pesado
 
-Animar un **ataque cuerpo a cuerpo** (6–8 frames) con anticipación, smear frame, impacto y recuperación.
-* Animar también **recibir daño** (2–3 frames) y **muerte** (6–10 frames)
+PA08 · 35 min · [26 · Acción, reacción y salida](../../../lecciones/clase-26.md)
 
----
+**Pixel Logic** · pp. 218–226, 232 · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA08) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/animacion/ej5/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Construí cinco poses para levantar un sello, prepararlo, bajarlo, tocar el papel y recuperarlo. Marcá el cuadro de emisión de tinta. Creá dos secuencias de medio segundo con idéntico dibujo.
+
+## Comprobación
+
+Sustituí la trayectoria recta por un arco manteniendo fija la marca final.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/animacion/ej5/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

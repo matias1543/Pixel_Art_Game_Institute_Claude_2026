@@ -1,42 +1,29 @@
-# Resolución — Ejercicio 4: Magia
+# Resolución de T40 · Una recompensa silenciosa
 
-[Ver consigna](../../../consignas/vfx/ej4.md)
+[Volver a la consigna](../../../consignas/vfx/ej4.md) · [28 · Magia y partículas](../../../../lecciones/clase-28.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 190–198, 222–226 · [Subpíxel](../../../../contenido/capitulos/08.md) · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Ejemplo: hechizo de hielo**
+Mostrá un objeto recogido en dos fondos de distinto valor. Sumá una órbita de cuatro motas. Probá un solo destello de dos cuadros y otro de uno. Cronometrá el regreso de la atención al cadete.
 
-* **Paleta del elemento**: `#264d6e` `#3e7fc1` `#79c3e8` `#c8ecf7` y blanco. Usa colores de la paleta del juego para no desentonar
-* **Forma del elemento**: **angular** (cristales, esquirlas). Cada elemento tiene su forma: el fuego es orgánico y sube, el rayo es zigzag, el agua es redondeada y cae
+## Una solución razonada
 
-| Parte | Frames | Duración | Qué se ve |
-|---|---|---|---|
-| **Carga** (loop) | 4 | 100 ms | 3 cristales chicos orbitan la mano y alternan brillo |
-| **Proyectil** (loop) | 3 | 80 ms | Esquirla de 8×4 con estela de 3–4 partículas que quedan atrás |
-| **Impacto** | 6 | 50 → 100 ms | Estallido de cristales hacia afuera, anillo de escarcha en el piso, partículas que caen y se apagan |
+En el fondo claro funciona una mota de borde oscuro y núcleo claro. En el oscuro puede bastar el núcleo. Si el efecto invade al cadete, desplazá el origen a la parte superior del objeto y acortá la persistencia del aro.
 
-* El impacto deja un **rastro** de 1 o 2 segundos (escarcha en el piso) que se desvanece con un fundido en el motor
+## Comprobación
 
-## Cómo se llega
+Repetí la escena sin destello. Conservá el aviso mediante cambio de forma.
 
-1. Definí la paleta y la forma del elemento
-2. Hacé el proyectil primero: es lo que más se ve
-3. La carga tiene que anticipar el proyectil (mismos colores y formas)
-4. El impacto reutiliza formas del proyectil
+La carta se pliega, se abre de golpe y queda elevada un instante. La silueta anuncia el premio sin depender del blanco.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Hechizo con colores que no existen en el resto del juego
-* Carga, proyectil e impacto que parecen de elementos distintos
-* Proyectil sin estela: no se lee la dirección
+![Concentración, destello y expansión. Fijate que el centro no se corre aunque se rompa el aro.](../../../../assets/laminas/28.png)
 
-## Autocorrección (sobre 10)
+Concentración, destello y expansión. Fijate que el centro no se corre aunque se rompa el aro.
 
-| Criterio | Puntos |
-|---|---|
-| Las 3 partes coherentes entre sí | 3 |
-| Forma característica del elemento | 2 |
-| Paleta propia y coherente con el juego | 2 |
-| Timing de loops e impacto | 3 |
+[Tira PNG](../../../../assets/tiras/28.png) · 6 celdas de 32×32 px · [Animación GIF](../../../../assets/animaciones/28.gif) · 140 / 100 / 60 / 90 / 100 / 180 ms
+
+[Más resoluciones de la materia](../README.md)

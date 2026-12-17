@@ -1,39 +1,29 @@
-# Resolución — Ejercicio 4: Anti-aliasing
+# Resolución de T24 · La curva y el halo
 
-[Ver consigna](../../../consignas/luz/ej4.md)
+[Volver a la consigna](../../../consignas/luz/ej4.md) · [17 · Tramado, suavizado y subpíxel](../../../../lecciones/clase-17.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 39–54, 55–59 · [Antialiasing manual](../../../../contenido/capitulos/02.md)
 
-## Respuesta
+## Problema
 
-**Logo o letra de 48×48:** ver [anti-aliasing](../../../../assets/luz/antialiasing.png).
-* **Sin AA**: la curva muestra los escalones
-* **Con AA manual**: en cada escalón se agregan 1 o 2 píxeles de un color **intermedio** entre el de la letra y el del fondo. En los segmentos largos, el AA es más largo (2–3 px); en los cortos, de 1 px
+Dibujá una manija curva de 24×16 con dos tonos. En B añadí tres celdas de valor intermedio solo dentro de los giros. En C extendelas al exterior. Mostrá cada opción sobre crema y tinta.
 
-**Sprite de 24×24 con AA solo interno:**
-* **Sí lleva AA**: el brazo sobre el torso, el cinturón sobre la ropa, el borde del pelo sobre la cara. Ahí los dos colores que se tocan son **siempre los mismos**
-* **No lleva AA**: el contorno exterior, porque el fondo cambia (en un nivel claro, el AA oscuro se ve como un halo sucio; en uno oscuro, el AA claro brilla)
+## Una solución razonada
 
-**Explicación de dónde no usar AA (redacción esperada):**
-> No usé AA en el contorno exterior porque no sé sobre qué fondo va a aparecer el personaje. Tampoco en los ojos ni en los detalles de 1 px, porque el AA los vuelve borrosos y pierden lectura.
+El interior puede aprovechar el color del objeto. El exterior mezcla con un fondo que puede cambiar. Si aparece una aureola sobre tinta, quitá las celdas que suponían un fondo crema. Para decidir si suavizaste demasiado, mirá el ancho aparente en la punta.
 
-## Cómo se llega
+## Comprobación
 
-1. Dibujá la forma sin AA
-2. Para cada escalón, mirá **qué dos colores se tocan** y elegí un intermedio entre esos dos (no un gris genérico)
-3. Revisá a tamaño real: el AA tiene que suavizar sin que se note como "borde"
+Probá la misma transición en un arco casi plano y en una diagonal regular de 45 grados.
 
-## Errores frecuentes
+Un pequeño puente al final de un escalón largo suaviza el arco. A 45° una fila paralela suele engordar la línea.
 
-* Usar el mismo color de AA en todos lados
-* AA en el contorno exterior de sprites que se mueven sobre fondos distintos
-* AA tan largo que la forma pierde definición
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Cada bloque tiene 16 celdas. Los claros ocupan 0, 4, 8 y 12. Alejá la vista para ver los tonos aparentes.](../../../../assets/laminas/17.png)
 
-| Criterio | Puntos |
-|---|---|
-| Logo con AA proporcional a cada segmento | 3 |
-| Colores intermedios correctos según los dos colores que se tocan | 3 |
-| Sprite con AA solo interno | 2 |
-| Explicación de las decisiones | 2 |
+Cada bloque tiene 16 celdas. Los claros ocupan 0, 4, 8 y 12. Alejá la vista para ver los tonos aparentes.
+
+[Tira PNG](../../../../assets/tiras/17.png) · 4 celdas de 4×4 px
+
+[Más resoluciones de la materia](../README.md)

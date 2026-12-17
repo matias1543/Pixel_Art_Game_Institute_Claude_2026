@@ -1,54 +1,29 @@
-# Resolución — Ejercicio 3: Shaders
+# Resolución de T55 · La cámara y el cambio de tinta
 
-[Ver consigna](../../../consignas/motores/ej3.md)
+[Volver a la consigna](../../../consignas/motores/ej3.md) · [39 · Una cámara que acompaña](../../../../lecciones/clase-39.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 190–198, 205–207 · [Subpíxel](../../../../contenido/capitulos/08.md)
 
-## Respuesta
+## Problema
 
-* **Hit flash**: el shader mezcla el color de la textura con blanco según una intensidad (0 a 1) y conserva la transparencia; el script la pone en 1 y la vuelve a 0 a los 0,1 s
-* **Contorno de 1 px**: un píxel transparente se pinta si alguno de sus 4 vecinos es opaco; el sprite necesita 1 px de margen transparente
-* **Palette swap**: reemplazo de colores (simple) o por índice con una textura de paleta (escala mejor)
-* La guía de abajo explica cada decisión; los shaders completos están al final
+Registrá seis posiciones del personaje a 0,4 píxeles por cuadro, con cámara fija y con cámara a 0,2 por cuadro. Después probá un material que cambie el color visible del sprite manteniendo su transparencia.
 
-## Guía (intentá implementarlo con esto antes de mirar el código)
+## Una solución razonada
 
-**Flash de daño:** mezclar el color de la textura con un color de flash según una intensidad (0 a 1), conservando la transparencia.
-```
-color_final.rgb = mezclar(textura.rgb, color_flash.rgb, intensidad)
-color_final.a   = textura.a
-```
-* Desde el script: poner la intensidad en 1 y volverla a 0 después de 0,1 s. En pixel art se ve mejor **duro** (sin fundido)
+Con cámara fija obtenés 0, 0, 1, 1, 2, 2. La posición relativa avanza 0,2, por lo que da 0, 0, 0, 1, 1, 1 al redondear una sola vez. Un rectángulo opaco durante el destello delata que se sustituyó el alfa de la textura.
 
-**Contorno de 1 píxel:** un píxel transparente se pinta del color del contorno si **alguno de sus 4 vecinos** es opaco.
-```
-si textura.a < 0.5:
-    vecinos = alfa(arriba) + alfa(abajo) + alfa(izquierda) + alfa(derecha)   # usando el tamaño de un píxel
-    si vecinos > 0: pintar color_contorno
-```
-* El sprite necesita **1 px transparente** alrededor (si no, el contorno se corta)
+## Comprobación
 
-**Cambio de paleta:** dos enfoques, elegí y justificá:
-1. **Comparar colores**: si el color del píxel se parece a un "original", reemplazarlo por su "reemplazo" (simple, pocos colores)
-2. **Por índice**: el sprite guarda el número de color en el canal rojo y una textura de paleta define los colores reales (escala mejor; está en la teoría de PA13)
+Probá el cambio de color contra una puerta clara y hacé que siga siendo reconocible por la pose.
 
-**En Unity** se arma lo mismo con Shader Graph (*Sprite Unlit*): `Lerp` para el flash; muestrear la textura desplazada con el *Texel Size* para el contorno.
+Una postura baja con el brazo delante del rostro sigue indicando daño al perderse el cambio de tinta.
 
-<details>
-<summary>Implementación completa en Godot (abrir después de intentarlo)</summary>
+## Referencia visual de la clase
 
-* [`hit_flash.gdshader`](hit_flash.gdshader)
-* [`contorno.gdshader`](contorno.gdshader)
-* [`palette_swap.gdshader`](palette_swap.gdshader) (versión por comparación)
-* [`enemigo.gd`](enemigo.gd) (uso desde un script)
+![La línea tiene una muesca fija. A 0,4 px por cuadro, compará los pares 1 y 2, 3 y 4, 5 y 6. ¿Dónde se mueve el bloque?](../../../../assets/laminas/39.png)
 
-</details>
+La línea tiene una muesca fija. A 0,4 px por cuadro, compará los pares 1 y 2, 3 y 4, 5 y 6. ¿Dónde se mueve el bloque?
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/39.png) · 6 celdas de 14×12 px
 
-| Criterio | Puntos |
-|---|---|
-| Hit flash duro de 0,1 s | 3 |
-| Contorno de 1 px que no se corta | 3 |
-| Palette swap funcionando y enfoque justificado | 3 |
-| Explicación de cada shader | 1 |
+[Más resoluciones de la materia](../README.md)

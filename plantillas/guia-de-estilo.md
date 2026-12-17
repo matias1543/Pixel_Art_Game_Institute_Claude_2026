@@ -1,46 +1,14 @@
-# Guía de estilo — [Nombre del juego]
+# Guía de estilo de una página
 
-**Versión:** · **Responsable de arte:**
+| Decisión | Ejemplo de Correo nocturno | Mi juego |
+| --- | --- | --- |
+| Cámara y escala | Lateral a 320×180, aumento entero |  |
+| Unidad y pivote | Suelo de 16×16, personaje de 24×24 con base fija |  |
+| Luz | Alta desde la izquierda, sombra al pie |  |
+| Contorno | Selectivo, probar con puerta clara y muro oscuro |  |
+| Paleta | Ocho tintas, acento reservado para interacción |  |
+| Movimiento | Marcha de 8 cuadros de 100 ms a 20 px/s |  |
+| Exportación | Tira horizontal PNG y JSON con tiempos |  |
+| Errores que rechazar | Costuras, halos, contacto que patina |  |
 
-## 1. Visión
-* Palabras clave (3 a 5):
-* Referencias (qué sí y qué no):
-
-## 2. Especificaciones técnicas
-| Parámetro | Valor |
-|---|---|
-| Resolución base | |
-| Escala | |
-| Tamaño de tile | |
-| Tamaño del personaje principal | |
-| Pixels per unit | |
-| Pivote | |
-
-## 3. Paleta
-* Archivo: `paleta.hex`
-* Colores reservados: peligro · interactivo · coleccionable
-* Paletas por zona
-
-## 4. Línea y contorno
-* Personajes: · Fondos: · AA: sí / no / solo interno
-
-## 5. Luz
-* Dirección: · Tonos por material:
-
-## 6. Personajes
-* Proporciones, vistas, hoja de ejemplo
-
-## 7. Entornos
-* Tiles, capas de profundidad, contraste por capa
-
-## 8. Animación
-* Timing de referencia, frames por acción
-
-## 9. VFX
-* Duración y colores
-
-## 10. UI
-* Escala, fuente, íconos
-
-## 11. Lo que NO hay que hacer
-(Ejemplos visuales)
+Adjuntá una muestra aprobada y otra rechazada. Señalá la diferencia que importa en juego.

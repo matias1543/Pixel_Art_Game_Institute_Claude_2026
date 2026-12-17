@@ -1,42 +1,29 @@
-# Resolución — Ejercicio 5: Reducir una paleta
+# Resolución de T20 · La paleta prestada
 
-[Ver consigna](../../../consignas/color/ej5.md)
+[Volver a la consigna](../../../consignas/color/ej5.md) · [13 · Una paleta para toda la oficina](../../../../lecciones/clase-13.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 72–75, 81–84 · [Color](../../../../contenido/capitulos/03.md)
 
-## Respuesta
+## Problema
 
-![De 32 a 12, 10 y 8 colores](reduccion_paleta.png)
+Reuní dos íconos propios de ocho tintas cada uno. Elegí uno como donante y repintá el otro usando solo su paleta. Registrá las correspondencias entre sombra, medio y luz, aunque el color cambie.
 
-| Paso | Colores | Qué se hizo |
-|---|---|---|
-| Original | 32 | Cada zona tiene 2 o 3 variantes casi iguales del mismo tono (ruido) |
-| 1. Unir tonos casi iguales | **12** | Cada zona queda con su rampa real: corcho (3), vidrio (2 + brillo), líquido (4), etiqueta (2), contorno |
-| 2. Compartir colores | **10** | El brillo crema del vidrio pasa a ser el rosa claro del líquido; la sombra del líquido pasa a ser el color del corcho |
-| 3. Eliminar lo que casi no se ve | **8** | La sombra más oscura del líquido se une al contorno; el naranja del corcho se une al rojo |
+## Una solución razonada
 
-* A **10** colores la poción está intacta. A **8** todavía se lee, pero el corcho pierde su brillo: esa es la frontera
-* El orden importa: primero se elimina el **ruido** (lo que nadie ve), y recién después se toman decisiones que cambian el dibujo
+Comenzá por el tono más oscuro y el más claro del receptor. Conservá la jerarquía de los medios. Si dos lados de la caja terminan iguales, tomá una tinta vecina por valor aunque sea de otro matiz. Verificá que no queden muestras huérfanas.
 
-## Cómo se llega
+## Comprobación
 
-1. Mirá la imagen ampliada por zonas: corcho, vidrio, líquido, etiqueta
-2. Para cada zona, contá cuántos tonos **distintos de verdad** hay (los que se ven a tamaño real)
-3. Uní los casi iguales con el balde en modo *contiguo desactivado* o reemplazando el color en la paleta
-4. Buscá pares de zonas que puedan compartir un color sin tocarse
-5. Compará cada paso a tamaño real antes de seguir
+Convertí el par en una familia con solo cuatro tonos compartidos.
 
-## Errores frecuentes
+Una tinta de contorno, una sombra, un medio y una luz bastan si la silueta separa las piezas.
 
-* Reducir con *Color Mode > Indexed* automático y no revisar: el programa elige mal qué conservar
-* Compartir el mismo color entre dos zonas que se tocan (se funden)
-* Sacar primero los colores de luz o de contorno, que son los que definen la forma
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Usá la fila fría para el mobiliario. La bolsa y el sobre repiten el mismo claro en superficies de distinto tamaño.](../../../../assets/laminas/13.png)
 
-| Criterio | Puntos |
-|---|---|
-| Conteo inicial correcto | 1 |
-| 10 colores o menos | 3 |
-| Tres pasos guardados y explicados | 3 |
-| La poción se sigue leyendo a tamaño real | 3 |
+Usá la fila fría para el mobiliario. La bolsa y el sobre repiten el mismo claro en superficies de distinto tamaño.
+
+[Tira PNG](../../../../assets/tiras/13.png) · 3 celdas de 24×16 px
+
+[Más resoluciones de la materia](../README.md)

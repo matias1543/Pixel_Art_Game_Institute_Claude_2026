@@ -1,11 +1,17 @@
-# Ejercicio 3: Una escena, tres climas
+# T18 · La ventanilla cambia de turno
 
-Pintar una escena de 128×72 (paisaje simple) y hacer **3 versiones** cambiando solo la paleta: día, atardecer y noche.
-* Mantener la legibilidad en las tres
-* Pasar las tres a grises y comparar
+PA05 · 30 min · [14 · Color en contexto](../../../lecciones/clase-14.md)
 
----
+**Pixel Logic** · pp. 69–78, 83–85 · [Color](../../../contenido/capitulos/03.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA05) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/color/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Sobre una miniatura de 64×36 hacé mañana, tarde y noche sin mover ninguna celda. Conservá una referencia gris común en las tres versiones. Elegí un color focal para indicar que la ventanilla sigue abierta.
+
+## Comprobación
+
+Revisá en escala de grises qué variante dirige mejor la mirada.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/color/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

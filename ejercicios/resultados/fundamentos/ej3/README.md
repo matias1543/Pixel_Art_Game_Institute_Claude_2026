@@ -1,47 +1,29 @@
-# Resolución — Ejercicio 3: Luz sobre formas básicas
+# Resolución de T04 · La sombra prestada
 
-[Ver consigna](../../../consignas/fundamentos/ej3.md)
+[Volver a la consigna](../../../consignas/fundamentos/ej3.md) · [04 · Tres planos bajo una lámpara](../../../../lecciones/clase-04.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 65–69, 105, 170–173 · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-![Formas iluminadas](formas_iluminadas.png)
+Pintá un cubo de 20×20 sobre un suelo de 48×32. Tapá la mitad del plano superior con una hoja de papel que sobresale hacia la derecha. Hacé una versión con luz alta izquierda y otra con luz alta derecha.
 
-**Luz desde arriba a la izquierda:**
+## Una solución razonada
 
-| Zona | Esfera | Cubo | Cilindro |
-|---|---|---|---|
-| Luz (brillo) | Arriba a la izquierda, la zona más clara | Cara superior (la más clara) | Tapa superior y franja izquierda |
-| Medio tono | Alrededor del brillo | Cara izquierda | Franja central izquierda |
-| Terminador | Curva que separa luz de sombra, cruzando en diagonal | Arista entre cara izquierda y derecha | Línea vertical a la derecha del centro |
-| Sombra propia | Abajo a la derecha | Cara derecha (la más oscura) | Franja derecha |
-| Luz rebotada | Borde inferior derecho, un poco más clara que la sombra pero **más oscura que cualquier zona iluminada** | Mínima en la cara derecha | Borde derecho |
-| Sombra proyectada | En el piso, hacia abajo a la derecha | Igual | Igual |
-| Oclusión | El punto más oscuro, justo donde toca el piso | En la base | En la base |
+La cara que mira a la fuente gana valor al cambiar el lado. La sombra de la hoja empieza en la zona de contacto y se proyecta hacia el lado contrario. Si parece pegada al aire, conectá primero la base del cubo con la sombra del suelo.
 
-**Contraluz:** casi toda la forma queda en sombra; aparece un borde de luz fino (*rim light*) del lado de la fuente; la sombra proyectada va **hacia el espectador**.
+## Comprobación
 
-## Cómo se llega
+Repetí el ensayo con un vaso cilíndrico. Conservá la dirección del papel.
 
-1. Dibujá una flechita en la esquina con la dirección de la luz **antes** de sombrear
-2. Ubicá el terminador: en la esfera es una curva perpendicular a la dirección de la luz
-3. Pintá primero en **3 valores** (luz, medio, sombra) y recién después agregá rebote, brillo y oclusión
-4. Comprobá: ¿la zona más clara de la sombra es más oscura que la zona más oscura de la luz? Si no, el volumen se rompe
+Sobre el vaso aparece una banda curva de luz. La sombra de la hoja sigue cayendo hacia el lado opuesto.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Luz rebotada tan clara como la luz directa: la forma parece iluminada de los dos lados
-* Base del cilindro dibujada como línea recta
-* Olvidar la sombra proyectada: los objetos flotan
-* Cubo con las tres caras del mismo valor
+![Leé el rombo como una tapa. Las caras comparten una vertical y la sombra se extiende hacia la derecha.](../../../../assets/laminas/04.png)
 
-## Autocorrección (sobre 10)
+Leé el rombo como una tapa. Las caras comparten una vertical y la sombra se extiende hacia la derecha.
 
-| Criterio | Puntos |
-|---|---|
-| Dirección de luz correcta y la misma en las 3 formas | 2 |
-| Las 7 zonas marcadas correctamente | 3 |
-| Separación clara entre luz y sombra (el rebote no compite) | 2 |
-| Versión a contraluz correcta | 2 |
-| Elipses y sombras proyectadas bien construidas | 1 |
+[Tira PNG](../../../../assets/tiras/04.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

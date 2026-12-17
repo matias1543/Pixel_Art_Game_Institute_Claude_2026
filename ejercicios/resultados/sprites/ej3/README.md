@@ -1,40 +1,29 @@
-# Resolución — Ejercicio 3: Enemigos que comunican
+# Resolución de T28 · Dos enemigos de oficina
 
-[Ver consigna](../../../consignas/sprites/ej3.md)
+[Volver a la consigna](../../../consignas/sprites/ej3.md) · [20 · Enemigos, objetos y señales](../../../../lecciones/clase-20.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 95–96, 101–105, 205 · [Legibilidad](../../../../contenido/capitulos/04.md) · [Subpíxel](../../../../contenido/capitulos/08.md)
 
-## Respuesta
+## Problema
 
-| Enemigo | Forma | Colores | Postura | Qué comunica |
-|---|---|---|---|---|
-| **Débil**: slime | Círculo, sin puntas | Verdes y fríos, poco saturados | Rebota en el lugar | Inofensivo; se puede atacar sin miedo |
-| **Intermedio**: goblin con lanza | Cuerpo cuadrado bajo + **un** triángulo (la lanza) | Marrones y verdes neutros, un acento naranja | Agachado, listo para saltar | Cuidado con la lanza |
-| **Peligroso**: caballero oscuro | Muchos triángulos (cuernos, hombreras, espada) | Negros y grises con **rojo saturado** como acento | Erguido, más alto que el héroe | Peligro: mejor no acercarse |
-| **Élite** (palette swap del slime) | Igual al slime | Violeta y rojo, con ojos brillantes | Igual | Es el mismo enemigo, pero más fuerte |
+Diseñá una grapadora que salta y una pila de expedientes que avanza despacio. Usá celdas de 24×24. Mostrá reposo y aviso de movimiento de cada una con dos valores.
 
-**Prueba:** si alguien que no conoce el juego los ordena por peligrosidad solo mirándolos, el diseño funciona.
+## Una solución razonada
 
-* Ejemplo de referencia del slime: [slime idle](../../../../assets/animacion/slime_idle.gif)
+La grapadora puede abrir una ranura vertical y comprimirse antes del salto. La pila adelanta la hoja superior antes de inclinar el bloque. Si ambas anticipaciones parecen idénticas, cambiá la dirección del gesto y el espacio bajo la base.
 
-## Cómo se llega
+## Comprobación
 
-1. Definí el **lenguaje de formas** de cada nivel de peligro antes de dibujar (círculo → cuadrado y triángulo → muchos triángulos)
-2. Reservá un **color de peligro** (por ejemplo, el rojo saturado) solo para lo más amenazante
-3. Para el élite, duplicá el slime en Indexed y cambiá solo la paleta
+Probá las dos amenazas juntas delante de una pared jaspeada.
 
-## Errores frecuentes
+Si la pared encubre un ataque, reducí sus saltos de valor detrás de la zona donde se preparan los enemigos.
 
-* Los tres enemigos del mismo tamaño y con la misma paleta
-* El débil con puntas o rojo: manda señales contradictorias
-* El élite redibujado en lugar de recoloreado (pierde la relación con el original)
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Carta, amenaza de papel y botón. Tapá el color y fijate si los picos y el marco todavía indican funciones distintas.](../../../../assets/laminas/20.png)
 
-| Criterio | Puntos |
-|---|---|
-| El nivel de peligro se entiende por forma | 3 |
-| El nivel de peligro se entiende por color | 2 |
-| Coherencia con el héroe y el juego | 2 |
-| Palette swap del élite correcto | 1 |
-| Prueba con otra persona documentada | 2 |
+Carta, amenaza de papel y botón. Tapá el color y fijate si los picos y el marco todavía indican funciones distintas.
+
+[Tira PNG](../../../../assets/tiras/20.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

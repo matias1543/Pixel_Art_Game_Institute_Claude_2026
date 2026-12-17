@@ -1,15 +1,17 @@
-# Ejercicio 3: Contornos
+# T14 · Tres tintas para una capucha
 
-Dibujar el mismo objeto (una manzana de 24×24) con 4 tipos de contorno:
-* Negro
-* Selout
-* De color
-* Sin contorno
+PA04 · 30 min · [11 · La limpieza de un borde](../../../lecciones/clase-11.md)
 
-Ponerlos sobre un fondo claro y uno oscuro. ¿Cuál funciona mejor en cada caso?
+**Pixel Logic** · pp. 30–37, 197–198 · [Arte lineal](../../../contenido/capitulos/01.md) · [Subpíxel](../../../contenido/capitulos/08.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA04) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/lineas/ej3/README.md) — modo examen: intentalo antes.
+Conservá el interior de una capucha de 24×24. Generá tres bordes, negro continuo, violeta continuo y violeta interrumpido en la luz. Mostrá los tres sobre pared clara y sobre una sombra azul.
+
+## Comprobación
+
+Aplicá el mismo criterio a las botas, donde el piso cambia de valor.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/lineas/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

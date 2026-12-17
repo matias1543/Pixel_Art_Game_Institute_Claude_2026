@@ -1,39 +1,29 @@
-# Resolución — Ejercicio 1: Tile seamless
+# Resolución de T41 · La costura en el centro
 
-[Ver consigna](../../../consignas/tiles/ej1.md)
+[Volver a la consigna](../../../consignas/tiles/ej1.md) · [29 · Baldosas sin costuras](../../../../lecciones/clase-29.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 116–129, 170–173 · [Tramado](../../../../contenido/capitulos/05.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-![Pasto repetible](pasto_repetible.png)
+En una baldosa 16×16 hacé una veta que salga por derecha en la fila 6. Repetí la pieza 4×4. Corré el diseño ocho píxeles con envoltura en ambos ejes, arreglá el centro y devolvé el desplazamiento.
 
-| Tile | Base | Variaciones | Claves |
-|---|---|---|---|
-| **Pasto** | Verde medio con briznas de 2 px (claro arriba, oscuro abajo) repartidas sin patrón | 1: flor amarilla · 2: piedrita | Ningún elemento llama la atención en el base |
-| **Piedra** | Losas irregulares con juntas oscuras que cruzan los bordes | 1: grieta · 2: musgo | Las juntas continúan en el tile vecino |
-| **Agua** | Azul con líneas de brillo cortas | 2 frames de animación (brillos desplazados 1–2 px) | Los dos frames también son repetibles |
+## Una solución razonada
 
-**Área de 8×6:** base en la mayoría de las celdas y cada variación en **1 de cada 8 a 10** celdas, sin alinearlas en filas ni columnas.
+La veta debe continuar en el borde izquierdo y mantener su grosor. El desplazamiento lleva las antiguas juntas al interior. Si aparece otra cruz al repetir, revisá también la unión de las cuatro esquinas con un desplazamiento diagonal.
 
-## Cómo se llega
+## Comprobación
 
-1. Lienzo de 16×16 → *View > Tiled Mode > Tiled in Both Axes*: Aseprite muestra el tile repetido alrededor
-2. Dibujá mirando las repeticiones: cualquier detalle que toca un borde aparece del otro lado
-3. Buscá los "patrones" que se ven al repetir (una brizna que forma una diagonal con sus copias) y rompelos
-4. Las variaciones se hacen duplicando el base y agregando **un** detalle
+Hacé dos variantes que cambien solo el cuadrado interior de 10×10.
 
-## Errores frecuentes
+En 16×16 conservá tres filas y tres columnas por lado. Alterná una grieta y una mancha dentro de las 100 celdas centrales.
 
-* Un detalle llamativo en el tile base: al repetirse forma una grilla visible
-* Bordes oscuros en el tile: aparece una cuadrícula
-* Variaciones usadas tanto como el base
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Buscá la junta horizontal de la grieta. Al variar el interior podés conservar las uniones de las cuatro copias.](../../../../assets/laminas/29.png)
 
-| Criterio | Puntos |
-|---|---|
-| 3 tiles sin costuras | 4 |
-| Sin patrones visibles al repetir | 2 |
-| 2 variaciones por tile | 2 |
-| Área de 8×6 bien distribuida | 2 |
+Buscá la junta horizontal de la grieta. Al variar el interior podés conservar las uniones de las cuatro copias.
+
+[Tira PNG](../../../../assets/tiras/29.png) · 3 celdas de 32×32 px
+
+[Más resoluciones de la materia](../README.md)

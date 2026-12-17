@@ -1,15 +1,17 @@
-# Ejercicio 5: Reducir una paleta
+# T20 · La paleta prestada
 
-Descargá [`pocion_colores_de_mas.png`](../../../assets/color/pocion_colores_de_mas.png) (24×24, 32 colores: está pintada "sin paleta", con muchos tonos casi iguales).
-1. Contá los colores (en Aseprite: *Sprite > Color Mode > Indexed* y mirá la paleta, o *Palette > New Palette from Sprite*)
-2. Reducila a **10 colores o menos** en tres pasos, guardando una copia en cada paso:
-   * unir los tonos casi iguales
-   * compartir colores entre zonas (la sombra de un material puede ser la de otro)
-   * eliminar lo que casi no se ve
-3. Escribí qué decidiste en cada paso y qué se perdió
+PA05 · 25 min · [13 · Una paleta para toda la oficina](../../../lecciones/clase-13.md)
 
----
+**Pixel Logic** · pp. 72–75, 81–84 · [Color](../../../contenido/capitulos/03.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA05) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/color/ej5/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Reuní dos íconos propios de ocho tintas cada uno. Elegí uno como donante y repintá el otro usando solo su paleta. Registrá las correspondencias entre sombra, medio y luz, aunque el color cambie.
+
+## Comprobación
+
+Convertí el par en una familia con solo cuatro tonos compartidos.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/color/ej5/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

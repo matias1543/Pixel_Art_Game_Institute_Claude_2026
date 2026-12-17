@@ -1,11 +1,17 @@
-# Ejercicio 3: Isométrico
+# T48 · Un rombo que encastra
 
-* Dibujar un **cubo isométrico** con líneas 2:1 y luz en 3 caras
-* Hacer 6 tiles isométricos (32×16 de cara superior): pasto, tierra, agua, piedra, camino y un bloque alto
-* Construir una pequeña isla con ellos
+PA11 · 35 min · [34 · Una oficina isométrica](../../../lecciones/clase-34.md)
 
----
+**Pixel Logic** · pp. 145–151, 158 · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA11) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/perspectivas/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Dibujá un rombo de 32×16 y repetilo en los vectores de pantalla (16,8) y (−16,8). Elevá uno de los cuatro centros ocho filas. Hacé visibles las paredes laterales sin cambiar la base del mapa.
+
+## Comprobación
+
+Colocá una maceta con base elíptica sobre la baldosa elevada.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/perspectivas/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,12 +1,17 @@
-# Ejercicio 2: Idle
+# T32 · Una correa con retraso
 
-Animar el **idle** del héroe del módulo anterior (4–6 frames):
-* Respiración de 1 píxel
-* Parpadeo ocasional
-* Movimiento secundario (pelo, capa o bufanda)
+PA08 · 25 min · [22 · Respiración y movimiento secundario](../../../lecciones/clase-22.md)
 
----
+**Pixel Logic** · pp. 199–212, 224–226 · [Subpíxel](../../../contenido/capitulos/08.md) · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA08) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/animacion/ej2/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Animá cuatro cuadros de reposo con la cadera fija. Separá la correa. En una versión hacela seguir al hombro y en otra retrasá un cuadro únicamente el extremo suelto.
+
+## Comprobación
+
+Aislá la correa y comprobá que cada extremo regrese sin salto.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/animacion/ej2/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

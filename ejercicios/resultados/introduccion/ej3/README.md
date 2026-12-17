@@ -1,44 +1,29 @@
-# Resolución — Ejercicio 3: Restricción histórica
+# Resolución de T08 · Una credencial de cuatro tonos
 
-[Ver consigna](../../../consignas/introduccion/ej3.md)
+[Volver a la consigna](../../../consignas/introduccion/ej3.md) · [07 · Elegir la resolución](../../../../lecciones/clase-07.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 11–13, 80–85 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Color](../../../../contenido/capitulos/03.md)
 
-## Respuesta
+## Problema
 
-![Héroe con restricciones](heroe_restricciones.png)
+Inventá una restricción de cuatro colores totales para toda una credencial de 24×16, incluido el fondo opaco. Hacé una versión con foto y otra con símbolo. Reutilizá los tonos en el marco y en el retrato.
 
-* **Versión NES (3 colores + transparente):**
-  * Negro: contorno, pelo, ojos y pantalón
-  * Piel: cara y manos, y **también** el brillo de la remera (reutilizar un color para dos funciones es la clave)
-  * Azul: remera
-  * Cada uno de los 4 bloques de 8×8 usa los mismos 3 colores
-* **Versión Game Boy (4 tonos, el fondo es uno de ellos):**
-  * Tono 1 (el más claro): fondo
-  * Tono 2: piel
-  * Tono 3: remera y pelo
-  * Tono 4 (el más oscuro): contorno, ojos y pantalón
-  * Como el fondo ocupa un tono, el personaje **necesita** el contorno más oscuro para separarse
+## Una solución razonada
 
-## Cómo se llega
+Reservá el más oscuro para rasgos, uno medio para ropa y el claro para la cara. El cuarto separa el soporte de la silueta. Si el borde consume una quinta tinta, tomá el oscuro de las pupilas y acortá la línea de texto.
 
-1. Lienzo de 16×16 con una grilla de 8×8 (*View > Grid Settings*)
-2. Primero la **silueta** en un solo color: tiene que leerse sin detalle
-3. Elegí los 3 colores pensando en **funciones**: uno para el contorno y las zonas oscuras, uno para la piel, uno para la ropa
-4. Revisá cada bloque de 8×8: no puede usar un cuarto color
-5. Para Game Boy: duplicá el archivo, cargá una paleta de 4 verdes (por ejemplo `#0f380f`, `#306230`, `#8bac0f`, `#9bbc0f`) y reasigná los colores; el fondo pasa a ser uno de los 4
+## Comprobación
 
-## Errores frecuentes
+Quitá una tinta y anotá qué información decidiste conservar.
 
-* Usar un cuarto color "solo para un detalle": rompe la restricción
-* En Game Boy, dejar el fondo transparente como si fuera un color extra
-* Perder la silueta al quitar colores: con tan pocos, la forma hace casi todo el trabajo
+Se puede fundir ropa y marco si el rostro conserva un perfil claro.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| Restricción NES respetada (3 colores, bloques de 8×8) | 3 |
-| Restricción Game Boy respetada (4 tonos con el fondo) | 3 |
-| Se lee como personaje en ambas versiones | 2 |
-| Reutilización inteligente de colores | 2 |
+![A la izquierda, original de 8×8 dentro de 16×16. En el centro se duplicó todo. A la derecha, correa redibujada.](../../../../assets/laminas/07.png)
+
+A la izquierda, original de 8×8 dentro de 16×16. En el centro se duplicó todo. A la derecha, correa redibujada.
+
+[Tira PNG](../../../../assets/tiras/07.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

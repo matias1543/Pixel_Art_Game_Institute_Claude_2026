@@ -1,37 +1,29 @@
-# Resolución — Ejercicio 5: Un cielo tramado
+# Resolución de T25 · Niebla de tres capas
 
-[Ver consigna](../../../consignas/luz/ej5.md)
+[Volver a la consigna](../../../consignas/luz/ej5.md) · [17 · Tramado, suavizado y subpíxel](../../../../lecciones/clase-17.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 119–133, 235–236 · [Tramado](../../../../contenido/capitulos/05.md) · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-![Damas, líneas, estilizado y un caso de alto contraste](cielo_tramado.png)
+En 96×32 construí un cielo de tres bandas. Conservá dos colores por transición. Introducí trama irregular cerca del horizonte y una franja rayada que deje ver el fondo entre celdas. Desplazá el cielo un píxel en una copia.
 
-* **Damas**: el degradado más suave y neutral. Es la opción segura para un cielo de fondo
-* **Líneas paralelas**: hoy se ve a rayas; tiene sentido si el juego imita una consola vista en un televisor de tubo
-* **Estilizado** (rombos que crecen): funciona como degradado **y** como textura; le da personalidad al cielo, pero llama más la atención
-* **Alto contraste** (amarillo sobre negro): las damas no se mezclan, se ven como una red. Entre colores tan distintos conviene un tono intermedio en lugar de tramar
-* **Elección de ejemplo**: damas, porque el cielo está detrás del personaje y no tiene que competir con él; el estilizado queda para un nivel de sueño o un menú
+## Una solución razonada
 
-## Cómo se llega
+Si la franja y el fondo tienen patrones de la misma frecuencia, pueden interferir al moverse. Compará las dos posiciones a tamaño real. Reducí el contraste de la trama lejana y dejá una zona sin patrón detrás de la figura.
 
-1. Dividí el alto en dos tramos: oscuro → medio y medio → claro
-2. En cada tramo, empezá con una franja lisa, después damas al 50 % y al final el color siguiente liso
-3. Para las otras versiones, reemplazá solo el patrón del tramo intermedio
-4. Mirá las cuatro a tamaño real y desde lejos
+## Comprobación
 
-## Errores frecuentes
+Hacé otra prueba con una máscara de transparencia real y anotá qué versión parpadea menos.
 
-* Dejar dos píxeles del mismo color tocándose en las damas (aparece un grumo)
-* Tramar toda la altura: el cielo queda como ruido
-* Elegir el patrón por gusto sin pensar qué va delante
+Una capa con opacidad uniforme evita el choque periódico entre dos patrones. Compará los dos fondos en movimiento.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| Tres colores y degradado completo | 2 |
-| Tres patrones bien hechos | 4 |
-| Caso de alto contraste explicado | 2 |
-| Elección justificada | 2 |
+![Cada bloque tiene 16 celdas. Los claros ocupan 0, 4, 8 y 12. Alejá la vista para ver los tonos aparentes.](../../../../assets/laminas/17.png)
+
+Cada bloque tiene 16 celdas. Los claros ocupan 0, 4, 8 y 12. Alejá la vista para ver los tonos aparentes.
+
+[Tira PNG](../../../../assets/tiras/17.png) · 4 celdas de 4×4 px
+
+[Más resoluciones de la materia](../README.md)

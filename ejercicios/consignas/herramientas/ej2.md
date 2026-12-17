@@ -1,11 +1,17 @@
-# Ejercicio 2: Tintas y modos de color
+# T10 · El cambio equivocado
 
-* Dibujar una esfera de 32×32 en modo **RGB** usando la tinta **Shading** con una rampa de 5 colores
-* Pasar el sprite a modo **Indexed** y crear 3 variantes de color cambiando solo la paleta
-* Exportar las 3 variantes en un solo PNG ampliado ×6
+PA03 · 20 min · [08 · El lápiz y la paleta de Aseprite](../../../lecciones/clase-08.md)
 
----
+**Pixel Logic** · pp. 17–18, 63–66, 104 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Color](../../../contenido/capitulos/03.md) · [Legibilidad](../../../contenido/capitulos/04.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA03) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/herramientas/ej2/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Dibujá un casillero de 16×24 con puerta y llave del mismo rojo. Convertí una copia a indexado con una paleta pequeña. Intentá cambiar solo la puerta editando la entrada compartida. Después separá la llave.
+
+## Comprobación
+
+Creá una variante nocturna y comprobá que la llave siga visible en gris.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/herramientas/ej2/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

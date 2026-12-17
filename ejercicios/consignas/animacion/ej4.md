@@ -1,11 +1,17 @@
-# Ejercicio 4: Salto completo
+# T34 · Una altura, dos saltos
 
-Animar el salto separado en: anticipación, despegue, subida, ápice, caída y aterrizaje.
-* Con tags separados para cada parte
-* Agregar polvo al aterrizar
+PA08 · 30 min · [25 · El arco de un salto](../../../lecciones/clase-25.md)
 
----
+**Pixel Logic** · pp. 218–226, 233 · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA08) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/animacion/ej4/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Marcá alturas de 0, 5, 8, 9, 8, 5 y 0 px a intervalos iguales. Dibujá un salto con las rodillas extendidas y otro con flexión en el punto más alto. Conservá el ancla de la cadera.
+
+## Comprobación
+
+Reemplazá el recorrido externo por una guía curva en una capa aparte.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/animacion/ej4/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

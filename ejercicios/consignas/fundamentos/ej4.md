@@ -1,12 +1,17 @@
-# Ejercicio 4: Estudio de valor
+# T05 · El cuarto en ocho manchas
 
-Elegir una captura de un juego en pixel art que te guste.
-* Pasarla a escala de grises
-* Reducirla a **4 valores** (negro, gris oscuro, gris claro, blanco)
-* Analizar en `ej4.md`: ¿cómo separa el juego al personaje del fondo usando el valor?
+PA01 · 30 min · [05 · Qué ve primero el jugador](../../../lecciones/clase-05.md)
 
----
+**Pixel Logic** · pp. 79, 109–113, 154–156 · [Color](../../../contenido/capitulos/03.md) · [Legibilidad](../../../contenido/capitulos/04.md) · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA01) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/fundamentos/ej4/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En 80×45 componé una recepción con ocho manchas como máximo, cada una de valor uniforme. Hacé dos variantes con el mismo punto de fuga. En A atraé la vista a la ventanilla y en B a una salida lateral.
+
+## Comprobación
+
+Reducí la miniatura a 40×23 y anotá qué forma perdió identidad.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/fundamentos/ej4/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,44 +1,29 @@
-# Resolución — Ejercicio 3: Explosión
+# Resolución de T39 · La carta estalla en papel
 
-[Ver consigna](../../../consignas/vfx/ej3.md)
+[Volver a la consigna](../../../consignas/vfx/ej3.md) · [28 · Magia y partículas](../../../../lecciones/clase-28.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 215–226, 232–234 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-![Explosión](explosion.gif)
+En 32×32 diseñá una apertura mágica de ocho cuadros. Reservá dos de carga, uno de luz, tres de expansión y dos de caída de restos. El centro debe despejarse antes del final.
 
-![Frames 1 a 6](explosion_frames_1_6.png)
-![Frames 7 a 12](explosion_frames_7_12.png)
+## Una solución razonada
 
-| Frames | Paso | Duración | Qué se ve |
-|---|---|---|---|
-| 1–2 | **Destello** | 40 ms | Punto blanco y después un círculo blanco que casi llena el lienzo |
-| 3–4 | **Bola de fuego** | 50 ms | Anillos naranja y amarillo con núcleo blanco, creciendo |
-| 5–6 | **Humo** | 60 ms | El fuego se vuelve rojo y aparece humo gris en los bordes |
-| 5–10 | **Escombros** | — | Partículas oscuras que salen en arco y caen |
-| 7–12 | **Disipación** | 70–100 ms | El humo sube, se divide en volúmenes chicos y desaparece |
+Usá radios aproximados de 4, 2, 3, 7, 11 y 14 px para los seis primeros estados. Convertí el disco en aro en el cuarto. En el séptimo y octavo dejá dos o tres papeles caer con arcos diferentes. Si tapa la recompensa, despejá el centro antes.
 
-* **Regla:** los primeros frames son los más rápidos y brillantes; la disipación es la más larga. Así el golpe se siente instantáneo y el humo deja "peso" después
+## Comprobación
 
-## Cómo se llega
+Reducí a cuatro poses y decidí cuál de las fases puede contarse con duración.
 
-1. Dibujá el frame de bola de fuego máxima (frame 4)
-2. Hacé el destello antes y el humo después
-3. Agregá los escombros en una capa aparte con trayectoria parabólica
-4. Ajustá duraciones: rápido al principio, lento al final
+Reservá preparación, ruptura, apertura y caída. Prolongá la primera para sugerir carga sin agregar una quinta pose.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Todos los frames con la misma duración
-* Humo que no sube
-* Destello demasiado chico: no se siente el impacto
+![Concentración, destello y expansión. Fijate que el centro no se corre aunque se rompa el aro.](../../../../assets/laminas/28.png)
 
-## Autocorrección (sobre 10)
+Concentración, destello y expansión. Fijate que el centro no se corre aunque se rompa el aro.
 
-| Criterio | Puntos |
-|---|---|
-| Los 5 pasos presentes en orden | 4 |
-| Timing de rápido a lento | 3 |
-| Escombros con trayectoria creíble | 1 |
-| Paleta coherente con el juego | 2 |
+[Tira PNG](../../../../assets/tiras/28.png) · 6 celdas de 32×32 px · [Animación GIF](../../../../assets/animaciones/28.gif) · 140 / 100 / 60 / 90 / 100 / 180 ms
+
+[Más resoluciones de la materia](../README.md)

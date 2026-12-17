@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 1: HUD
+# Resolución de T50 · Tres avisos en una sola barra
 
-[Ver consigna](../../../consignas/ui/ej1.md)
+[Volver a la consigna](../../../consignas/ui/ej1.md) · [35 · Interfaz y paneles de nueve zonas](../../../../lecciones/clase-35.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 79, 95–96, 109–113 · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md)
 
-## Respuesta
+## Problema
 
-**HUD de referencia (resolución 320×180):**
+En una franja de 96×16 incluí energía, cartas y una alarma. Reservá 4 px de margen a ambos lados y dos huecos de 4 px. Dividí el interior restante en 40, 24 y 16 px.
 
-| Elemento | Forma | Ubicación | Tamaño |
-|---|---|---|---|
-| Vida | 5 corazones de 8×8 (lleno, medio, vacío) | Arriba a la izquierda | 44×8 |
-| Energía o maná | Barra de 40×4 con borde | Debajo de la vida | 42×6 |
-| Monedas | Ícono de 8×8 + número con fuente pixel | Debajo de la energía | ≈ 30×8 |
-| Ítem equipado | Marco de 16×16 con el ícono | Arriba a la derecha | 18×18 |
+## Una solución razonada
 
-* **Fondo**: todos los elementos tienen contorno oscuro de 1 px (o una placa semitransparente) para leerse sobre el cielo claro y sobre la cueva oscura
-* El HUD ocupa menos del **10 %** de la pantalla y deja libre el centro y la parte de abajo, donde ocurre la acción
-* Misma paleta y misma escala de píxel que el juego (nada de UI en alta resolución sobre un juego de 320×180)
+Los anchos suman 80 y, con huecos y márgenes, 96. Representá la energía con segmentos, el correo con un sobre y dígitos y la alarma con un signo que cambie de silueta. Si los números saltan, reservá el ancho de la cifra mayor.
 
-**Por qué corazones y barra:** la vida en corazones se lee en un vistazo y comunica el daño en unidades; la energía en barra comunica un recurso continuo.
+## Comprobación
 
-## Cómo se llega
+Pasá de 9 a 10 cartas y verificá que los otros dos avisos queden quietos.
 
-1. Hacé capturas del fondo más claro y del más oscuro del juego
-2. Diseñá el HUD encima de ambas
-3. Mirá la pantalla 1 segundo y apartá la vista: ¿recordás cuánta vida tenías?
+Reservá desde el principio dos espacios de cifra y alineá a la derecha dentro del contador.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Solo números: se leen más lento que íconos y barras
-* HUD que funciona sobre un fondo y desaparece sobre otro
-* Elementos dispersos por las cuatro esquinas
+![Guías sobre el panel original, ampliación horizontal y contador de correo. Las esquinas conservan su tamaño.](../../../../assets/laminas/35.png)
 
-## Autocorrección (sobre 10)
+Guías sobre el panel original, ampliación horizontal y contador de correo. Las esquinas conservan su tamaño.
 
-| Criterio | Puntos |
-|---|---|
-| Los 4 elementos legibles en 1 segundo | 3 |
-| Funciona sobre fondo claro y oscuro | 3 |
-| Agrupado y sin tapar la acción | 2 |
-| Coherente con el estilo del juego | 2 |
+[Tira PNG](../../../../assets/tiras/35.png) · 3 celdas de 64×24 px
+
+[Más resoluciones de la materia](../README.md)

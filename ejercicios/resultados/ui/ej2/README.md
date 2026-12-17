@@ -1,40 +1,29 @@
-# Resolución — Ejercicio 2: Panel 9-slice
+# Resolución de T51 · Las esquinas del diálogo
 
-[Ver consigna](../../../consignas/ui/ej2.md)
+[Volver a la consigna](../../../consignas/ui/ej2.md) · [35 · Interfaz y paneles de nueve zonas](../../../../lecciones/clase-35.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 53–54, 106–108 · [Antialiasing manual](../../../../contenido/capitulos/02.md) · [Legibilidad](../../../../contenido/capitulos/04.md)
 
-## Respuesta
+## Problema
 
-![Panel 9-slice](panel_nine_slice.png)
+Con un panel de 24×24 y cortes de 4 px desde cada extremo armá uno de 64×32. Dibujá dos adornos de tres píxeles en esquinas opuestas y comprobá si cambian.
 
-* El panel de 24×24 se divide con dos cortes horizontales y dos verticales a **8 px** de cada borde (en rojo)
-* Las 4 **esquinas** (8×8) nunca se deforman
-* Los 4 **bordes** se repiten en una dirección
-* El **centro** se repite en las dos
-* Resultado: el mismo panel sirve para 48×24, 40×40 y 80×32 sin estirar los píxeles
+## Una solución razonada
 
-**Configuración:**
-* **Aseprite:** herramienta *Slice* (`Shift+C`) → arrastrá un slice del tamaño del panel → doble clic → activá *9-Slices* y ajustá el rectángulo central a 8 px de cada borde
-* **Godot 4:** `NinePatchRect` → *Patch Margin* de 8 en los 4 lados → *Axis Stretch* horizontal y vertical en **Tile** (repetir)
-* **Unity:** *Sprite Editor* → *Border* de 8 en los 4 lados → en el componente `Image`, *Image Type: Tiled*
+En el original el centro mide 16×16. En el destino mide 56×24. Mantené las esquinas de 4×4 y repetí o ampliá solo bordes y centro. Si el último motivo queda incompleto, reservá una terminación plana antes de llegar al remate.
 
-## Cómo se llega
+## Comprobación
 
-1. Diseñá el panel con esquinas decoradas y bordes que se puedan repetir (sin detalles únicos en el medio de un borde)
-2. Configurá el slice o los márgenes
-3. Probalo en 3 tamaños, incluido uno que **no** sea múltiplo de 8 (para ver cómo se corta la repetición)
+Probá 65×31 y justificá cómo resolviste los restos.
 
-## Errores frecuentes
+El centro pasa a 57×23. Con tramos de 16 entran tres y uno completos, con restos de 9 y 7 que se pueden rematar con color plano.
 
-* Usar *Stretch* en lugar de *Tile*: los bordes se estiran y los píxeles se deforman
-* Un adorno en el medio del borde: se repite muchas veces
-* Margen distinto del tamaño real de la esquina
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Guías sobre el panel original, ampliación horizontal y contador de correo. Las esquinas conservan su tamaño.](../../../../assets/laminas/35.png)
 
-| Criterio | Puntos |
-|---|---|
-| Panel diseñado para repetir | 3 |
-| Slice o márgenes bien configurados | 3 |
-| Probado en 3 tamaños sin deformación | 4 |
+Guías sobre el panel original, ampliación horizontal y contador de correo. Las esquinas conservan su tamaño.
+
+[Tira PNG](../../../../assets/tiras/35.png) · 3 celdas de 64×24 px
+
+[Más resoluciones de la materia](../README.md)

@@ -1,13 +1,17 @@
-# Ejercicio 4: Del costado al isométrico
+# T49 · El archivador cambia de cámara
 
-Elegí un objeto simple dibujado de costado (un cofre, un barril, una caja) y pasalo a **isométrico 2:1**:
-1. Identificá la **primitiva** que lo forma (cubo, cilindro…)
-2. Construila sobre la grilla 2:1
-3. Agregá los detalles del objeto (tapa, cerradura, aros) respetando las caras
-4. Mostrá el antes y el después
+PA11 · 35 min · [34 · Una oficina isométrica](../../../lecciones/clase-34.md)
 
----
+**Pixel Logic** · pp. 137–139, 146–153 · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA11) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/perspectivas/ej4/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Partí del frente de un archivador de 16×24 y dibujá otra vista en un lienzo de 48×48 con tapa de 32×16. Conservá sus tres cajones y la altura de cada uno en la vertical.
+
+## Comprobación
+
+Ensayá una proyección oblicua y decí qué cara recupera su forma rectangular.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/perspectivas/ej4/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

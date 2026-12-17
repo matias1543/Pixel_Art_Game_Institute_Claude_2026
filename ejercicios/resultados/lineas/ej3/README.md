@@ -1,41 +1,29 @@
-# Resolución — Ejercicio 3: Contornos
+# Resolución de T14 · Tres tintas para una capucha
 
-[Ver consigna](../../../consignas/lineas/ej3.md)
+[Volver a la consigna](../../../consignas/lineas/ej3.md) · [11 · La limpieza de un borde](../../../../lecciones/clase-11.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 30–37, 197–198 · [Arte lineal](../../../../contenido/capitulos/01.md) · [Subpíxel](../../../../contenido/capitulos/08.md)
 
-## Respuesta
+## Problema
 
-![Manzanas sobre fondo claro](manzanas_fondo_claro.png)
-![Manzanas sobre fondo oscuro](manzanas_fondo_oscuro.png)
+Conservá el interior de una capucha de 24×24. Generá tres bordes, negro continuo, violeta continuo y violeta interrumpido en la luz. Mostrá los tres sobre pared clara y sobre una sombra azul.
 
-| Contorno | Fondo claro | Fondo oscuro | Cuándo usarlo |
-|---|---|---|---|
-| **Negro** | Se lee perfecto | Se lee bien, pero se funde un poco con el fondo oscuro | Personajes que tienen que leerse siempre; estilo retro |
-| **Selout** (contorno con el color oscuro de cada zona) | Del lado de la luz se pierde un poco | Muy integrado y elegante | Estilos más pictóricos; fondos oscuros |
-| **De color** (un rojo oscuro) | Buena lectura y más cálido que el negro | Correcto | Un término medio: legible y menos duro |
-| **Sin contorno** | Se lee por contraste de valor | Funciona si el objeto es mucho más claro que el fondo | Fondos, decorados, estilos "suaves" |
+## Una solución razonada
 
-**Conclusión:** para personajes e ítems que tienen que leerse sobre cualquier fondo, contorno **negro** o **de color**; para el fondo, **sin contorno** o selout. Lo importante es **elegir un criterio** y sostenerlo en todo el juego.
+El negro separa bien sobre pared clara. El borde selectivo puede recortar el lado oscuro si se pierde contra el azul. Recuperá dos segmentos críticos junto al cuello antes de oscurecer todo el perímetro. Buscá una solución que siga funcionando al cambiar de fondo.
 
-## Cómo se llega
+## Comprobación
 
-1. Dibujá la manzana una vez (silueta, color base, luz y sombra)
-2. Duplicá en 4 capas y cambiá solo el contorno en cada una
-3. Poné detrás dos rectángulos de fondo (uno claro, uno oscuro) y compará a tamaño real (100 %)
-4. Escribí la conclusión pensando en un juego concreto
+Aplicá el mismo criterio a las botas, donde el piso cambia de valor.
 
-## Errores frecuentes
+Conservá una sombra corta en la suela y un ribete claro sobre el tramo que pisa suelo oscuro.
 
-* Cambiar también el sombreado entre versiones: ya no se compara solo el contorno
-* Comparar ampliado: el contorno se juzga al 100 %
-* Concluir que "el mejor es X" sin decir en qué situación
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![El borde interior calca al exterior en A. Variar su espesor rompe las bandas en B. En C cambia también la tinta.](../../../../assets/laminas/11.png)
 
-| Criterio | Puntos |
-|---|---|
-| 4 versiones que solo cambian el contorno | 3 |
-| Comparación sobre los dos fondos | 2 |
-| Conclusión por situación (personaje, fondo, estilo) | 3 |
-| Criterio de uso para un juego | 2 |
+El borde interior calca al exterior en A. Variar su espesor rompe las bandas en B. En C cambia también la tinta.
+
+[Tira PNG](../../../../assets/tiras/11.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

@@ -1,36 +1,29 @@
-# Resolución — Ejercicio 2: Tintas y modos de color
+# Resolución de T10 · El cambio equivocado
 
-[Ver consigna](../../../consignas/herramientas/ej2.md)
+[Volver a la consigna](../../../consignas/herramientas/ej2.md) · [08 · El lápiz y la paleta de Aseprite](../../../../lecciones/clase-08.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 17–18, 63–66, 104 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md)
 
-## Respuesta
+## Problema
 
-**Pasos y resultado esperado:**
-1. Cargá una rampa de 5 colores **contiguos** en la paleta (por ejemplo, de `#1a1c2c` a `#f6ecd2` de la rampa cálida)
-2. Seleccioná el rango en la paleta (clic en el primero, Shift+clic en el último): la tinta *Shading* solo se mueve dentro del rango
-3. Pintá la esfera con el color del medio; con la tinta *Shading*, si la rampa va de oscuro a claro, clic izquierdo **aclara** un paso y clic derecho **oscurece** un paso
-4. *Sprite > Color Mode > Indexed*
-5. Guardá 3 copias y en cada una editá **solo los colores de la paleta** (doble clic en cada color): el sprite cambia solo, porque los píxeles guardan el **índice**, no el color
-6. Juntá las 3 variantes en un lienzo de 96×32 y exportá con *File > Export As* > *Resize* 600 % → PNG de 576×192
+Dibujá un casillero de 16×24 con puerta y llave del mismo rojo. Convertí una copia a indexado con una paleta pequeña. Intentá cambiar solo la puerta editando la entrada compartida. Después separá la llave.
 
-**Variantes de ejemplo:** rampa cálida (naranja), rampa fría (azul), rampa verde: la misma esfera parece de otro material sin redibujar nada.
+## Una solución razonada
 
-## Cómo se llega
+Al editar la misma entrada cambian ambas regiones aunque estén desconectadas. Asigná a la llave un índice propio con un tono distinguible y después cambiá el anterior. Mirá el índice seleccionado con el cuentagotas en cada zona.
 
-* La clave es entender la diferencia entre **RGB** (cada píxel guarda un color) e **Indexed** (cada píxel guarda un número de la paleta). El palette swap de los juegos funciona igual
+## Comprobación
 
-## Errores frecuentes
+Creá una variante nocturna y comprobá que la llave siga visible en gris.
 
-* Paleta con colores repetidos: en Indexed dos índices con el mismo color confunden a la tinta Shading
-* Exportar con escala no entera
-* Cambiar los colores en modo RGB: no se propaga
+El diente de la llave sigue claro al bajar el valor de la pared. Si se borra, separá llave y muro en la paleta.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| Esfera sombreada con la tinta Shading | 3 |
-| Conversión a Indexed | 2 |
-| 3 variantes solo cambiando la paleta | 3 |
-| Exportación ×6 correcta | 2 |
+![Un contorno cerrado delimita el relleno. Si cambiás la entrada de color compartida, la ranura se conserva.](../../../../assets/laminas/08.png)
+
+Un contorno cerrado delimita el relleno. Si cambiás la entrada de color compartida, la ranura se conserva.
+
+[Tira PNG](../../../../assets/tiras/08.png) · 3 celdas de 16×16 px
+
+[Más resoluciones de la materia](../README.md)

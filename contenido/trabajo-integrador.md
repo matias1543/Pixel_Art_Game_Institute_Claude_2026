@@ -1,100 +1,107 @@
-# PA17 — Proyecto integrador
+# PA17 · Proyecto integrador
 
-> **Departamento:** Arte y Dirección Visual · **Responsable:** Comité de profesores (Dirección de Arte, Pixel Art, Animación 2D, Technical Art y Producción) · **Clases:** 5 · **Correlativas:** Nivel 2 completo, PA14
->
-> **Objetivos**
-> * Producir el arte completo de un vertical slice con coherencia de estilo
-> * Demostrar criterio artístico **y** funcional: el arte tiene que verse bien y comunicar el juego
-> * Terminar un proyecto con alcance realista
+[Plan de estudios](plan-de-estudios.md) · Avanzado  /  Proyecto final · 15 h de clase · Requisitos · PA01–PA16
 
-> 🎬 **Video de la clase:** [Proyecto integrador, con Pixi (1:03)](../videos/PA17_proyecto_integrador.mp4) · verlo antes o después de leer
+## De la maqueta a la entrega
 
-## Proyectos de nivel previos
+La figura puede leerse en una lámina y desaparecer al pasar delante de una ventana. Planeá el peor cruce entre fondo, aviso, enemigo e interfaz. Esa toma vale más para la defensa que una imagen donde tus decisiones nunca se ponen a prueba.
 
-| Nivel | Proyecto | Entregables | Aprobación |
-|---|---|---|---|
-| 1 | **Lámina de fundamentos** | Un objeto en 4 materiales (32×32) con la misma luz; un sprite estático de 32×32 con paleta propia (.hex); chequeo en escala de grises; autocrítica | ≥ 6 en la rúbrica de piezas estáticas |
-| 2 | **Personaje y mundo** | Personaje con idle, caminar, saltar, atacar y daño; tileset con autotiling (2-corner, 2-edge o blob); mockup de 320×180 con HUD; autocrítica | ≥ 6 en las rúbricas de piezas estáticas y de animación |
-| 3 | **Arte integrado y portfolio** | Assets del nivel 2 en el motor (pixel perfect), exportación automatizada, portfolio publicado | ≥ 6 en la rúbrica de integración técnica |
+**Pixel Logic** · pp. 86–94, 106–113, 157–159 · [Legibilidad](capitulos/04.md) · [Perspectivas del juego](capitulos/06.md)
 
+![Estudio de masas, miniatura a color y prueba en gris. La captura que entregás se dibuja a 320×180.](../assets/laminas/46.png)
 
-* Integramos todo lo visto produciendo el **arte completo de un vertical slice**: un nivel jugable con calidad final
-* Se puede hacer **individual** (arte de un juego propio o de un proyecto de ejemplo) o en **equipo interdisciplinario** con Programación, Game Design, Sonido y Testing
+Estudio de masas, miniatura a color y prueba en gris. La captura que entregás se dibuja a 320×180.
 
-## Parte 1: el juego en una imagen (mockup)
+[Tira PNG](../assets/tiras/46.png) · 3 celdas de 96×54 px
 
-* Antes de producir, se hace un **mockup**: una captura falsa de cómo se verá el juego, a la resolución real
-* Debe incluir: personaje, enemigos, tiles, fondo, HUD
-* Sirve para validar escala, paleta, contraste y legibilidad **antes** de producir cientos de assets
+### Video de la materia
 
-## Parte 2: producción del vertical slice
+[Ver demostración de 24 segundos](../videos/PA17.mp4) · Sin audio · [46 · Una captura antes de producir](../lecciones/clase-46.md)
 
-### Entregables
+1. Situá jugador, riesgo y destino en tres masas.
+2. Probá al enemigo y el HUD a escala de uso.
+3. En gris se ve si la meta depende del color.
+4. Validá la lectura antes de producir toda la sala.
 
-1. **Guía de estilo** del juego (ver [Producción y pipeline](pipeline.md#la-guía-de-estilo-art-bible))
-2. **Paleta** (`.hex` o `.gpl`)
-3. **Personaje principal** con al menos: idle, caminar/correr, salto (subida/caída/aterrizaje), ataque o acción principal, daño y muerte
-4. **2 enemigos** con idle, movimiento, ataque y muerte
-5. **Tileset** de una zona con autotiling (2-corner, 2-edge o blob) y variaciones
-6. **Fondo** con 3 capas de parallax
-7. **Props** y elementos interactivos (puertas, cofres, coleccionables)
-8. **VFX**: impacto, polvo, muerte de enemigo, recolección
-9. **UI**: HUD, menú de pausa, una fuente bitmap o una fuente con licencia adecuada, íconos
-10. **Integración** en el motor (Unity, Godot o GameMaker) con escala entera y filtro nearest
-11. **Video de gameplay** (1–2 minutos) y **lámina de portfolio**
+## Clases y lecturas
 
-### Etapas
+| Clase | Materia | Pixel Logic · pp. | Modalidad | Prácticos extra |
+| --- | --- | --- | --- | --- |
+| [45 · Un juego que entra en una sala](../lecciones/clase-45.md) | PA17 | 79–85, 101–113, 134–145 | Práctica | — |
+| [46 · Una captura antes de producir](../lecciones/clase-46.md) | PA17 | 86–94, 106–113, 157–159 | TP | — |
+| [47 · Del dibujo al recorrido](../lecciones/clase-47.md) | PA17 | 139–145, 218–226, 232–234 | Práctica | — |
+| [48 · Un encuentro que se pueda leer](../lecciones/clase-48.md) | PA17 | 109–113, 208–211, 222–226, 235–236 | Práctica | — |
+| [49 · Volver al primer dibujo](../lecciones/clase-49.md) | PA17 | 6–8, 162–169, 184–185, 238–239 | Cierre | — |
 
-| Semana | Hito |
-|---|---|
-| 1 | Concepto, referencias, guía de estilo, paleta |
-| 2 | Mockup aprobado |
-| 3 | Personaje principal: diseño y animaciones base |
-| 4 | Tileset y autotiling en el motor |
-| 5 | Enemigos, props y VFX |
-| 6 | Fondo, parallax, UI |
-| 7 | Integración, pulido, corrección de errores |
-| 8 | Presentación, video y postmortem |
+## Producción en ocho semanas
 
-### Checklist antes de entregar
+1. Idea, guía y paleta
+2. Captura simulada aprobada
+3. Diseño y clips del cadete
+4. Piso y reglas en el motor
+5. Enemigos, objetos y efectos
+6. Fondo, parallax e interfaz
+7. Integración, pruebas y corrección
+8. Video, defensa y balance
 
-* [ ] Todo el arte respeta la misma escala de píxel (sin mixels)
-* [ ] Toda la imagen usa la paleta del juego
-* [ ] El personaje se distingue del fondo en todas las zonas (prueba en escala de grises)
-* [ ] Lo sólido, lo peligroso y lo interactivo se distinguen a simple vista
-* [ ] No hay píxeles huérfanos, dobles ni jaggies no intencionales en los sprites principales
-* [ ] Las animaciones tienen timing por frame revisado
-* [ ] El motor muestra el arte sin filtrado y con escala entera
-* [ ] Los tiles no muestran líneas ni costuras al mover la cámara
-* [ ] Archivos fuente y exportados ordenados, con nomenclatura consistente y en Git LFS
+## Once controles de entrega
 
-## Defensa ante el comité
+1. Guía de estilo con escala, cámara, bordes, dirección de luz y muestras.
+2. Paleta .hex o .gpl y mockup de 320×180 aprobado.
+3. Cadete con reposo, marcha o carrera, salto completo, acción, daño y muerte.
+4. Dos enemigos con reposo, movimiento, ataque y muerte cada uno.
+5. Tileset de una zona con variantes y reglas de unión automáticas.
+6. Fondo de tres planos con desplazamiento diferencial.
+7. Objetos de ambiente, puerta, contenedor y coleccionable interactivo.
+8. Efectos de impacto, polvo, muerte de enemigo y recolección.
+9. HUD, pausa, íconos y fuente propia o con permiso para ese uso.
+10. Nivel en motor con filtro de vecino más cercano, escala entera y sin costuras.
+11. Video de 1 a 2 min, lámina de portfolio, defensa y balance final.
 
-* Presentación de 15 minutos: guía de estilo, decisiones de arte y su relación con el gameplay, antes y después de las piezas principales, qué cambiarías
-* **Modo Comité de Profesores**: cada profesor presenta su evaluación, los problemas detectados, los riesgos, las alternativas y sus recomendaciones. La Dirección de Arte y Producción sintetizan las conclusiones considerando la visión estética y la viabilidad
+### Cómo se califica
 
-## Postmortem
+Guía, paleta y mockup 15 % · Personaje 20 % · Enemigos y objetos 10 % · Tileset y fondos 20 % · Efectos e interfaz 10 % · Integración 15 % · Defensa, lámina y balance 10 %. Multiplicá cada nota por su porcentaje y sumá los resultados.
 
-```
-1. Qué salió bien (3 a 5 puntos)
-2. Qué salió mal (3 a 5 puntos)
-3. Qué aprendimos
-4. Qué haríamos distinto
-5. Números: cantidad de sprites, frames, tiles, horas
-```
+### Defensa
 
-* Los criterios de evaluación están en [evaluación y rúbricas](evaluacion.md)
+Repartí los 15 minutos en 2 para la idea, 3 para la dirección visual, 4 para el video y el análisis del juego, 3 para comparaciones y 3 para el balance. Revisá como artista, animador, responsable técnico y productor. Explicá un recorte de alcance y su efecto.
 
-## Seminarios
+### Resolución de referencia
 
-1. **Pixel art en la industria**: charla con artistas que trabajan en juegos publicados; revisión de portfolios
-2. **Animación avanzada y efectos**: sesión práctica de animación de combate y VFX con revisión en vivo
+La clase 45 fija la meta y la paleta. En 46 se aprueba la captura simulada. En 47 se monta el recorrido y en 48 se prueba el encuentro. Por último, la 49 documenta el cierre. Abrí cada ficha para revisar las cinco decisiones de producción que se ensayan.
 
-## Salida laboral y portfolio
+### 45 · Un juego que entra en una sala
 
-* Ver [Industria, portfolio y trabajo profesional](industria.md)
-* Pieza mínima de portfolio al terminar la carrera:
-  * Lámina del personaje con todas sus animaciones (GIF)
-  * Mockup / captura del nivel
-  * Tileset presentado (con el autotile en uso)
-  * Video corto del juego en movimiento
+Ejemplo de propuesta. Un cadete cruza la oficina para entregar la última carta. Documentá referencias distintas para silueta, iluminación y cámara. Adjuntá la guía, ocho tintas y los ocho hitos del proyecto con tiempo reservado para correcciones.
+
+### 46 · Una captura antes de producir
+
+Entregá la imagen inicial, la versión gris y la revisada con dos anotaciones localizadas, por ejemplo marco junto al hombro y HUD sobre el buzón. Conservá el mismo encuadre para que puedan compararse.
+
+### 47 · Del dibujo al recorrido
+
+Grabá ida, giro, caída y recuperación en una misma toma. Adjuntá estados de acción, daño y derrota por separado si no aparecen. Demostrá que un cambio de vecino actualiza el borde sin retocar la pieza.
+
+### 48 · Un encuentro que se pueda leer
+
+Mostrá una toma con ambos avisos, una interacción, una recogida, polvo, impacto y desaparición. Hacé un paneo que revele tres velocidades y abrí la pausa. Si falta evidencia, grabá un segundo plano del mismo tramo.
+
+### 49 · Volver al primer dibujo
+
+Prepará una carpeta reproducible, un enlace o ejecutable, un video de 60 a 120 segundos y una lámina. En la defensa mostrá un antes y después de lectura, movimiento e integración. Revisá los once controles de PA17.
+
+## Evidencia de aprendizaje
+
+Nivel jugable, video de 60 a 120 segundos y defensa.
+
+- **45** · ¿Se entiende dónde empezar y qué buscar si tapás el texto de la propuesta?
+
+- **46** · ¿La ruta dibujada por quien miró coincide con la que esperabas?
+
+- **47** · ¿Podés cambiar un tramo de piso y volver a recorrerlo sin corregir bordes a mano?
+
+- **48** · ¿Puede alguien reconocer las dos conductas por la preparación sin que le digas cuál es cuál?
+
+- **49** · ¿Qué ejercicio de veinte minutos repetirías mañana y cómo sabrías si funcionó?
+
+[Cómo evaluar](evaluacion.md) · [Plantillas](../plantillas/README.md) · [Todas las clases](../lecciones/README.md)

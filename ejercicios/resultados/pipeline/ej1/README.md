@@ -1,48 +1,29 @@
-# Resolución — Ejercicio 1: Guía de estilo
+# Resolución de T56 · Una guía para otra mano
 
-[Ver consigna](../../../consignas/pipeline/ej1.md)
+[Volver a la consigna](../../../consignas/pipeline/ej1.md) · [40 · Una hoja de estilo que se pueda probar](../../../../lecciones/clase-40.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 30–37, 79–85, 162–169 · [Arte lineal](../../../../contenido/capitulos/01.md) · [Color](../../../../contenido/capitulos/03.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-**Ejemplo de guía de estilo (resumen de las secciones obligatorias):**
+Definí seis decisiones para el correo con un gráfico de ejemplo y uno que rompa cada regla. Incluí escala, grosor, luz, paleta, forma de interacción y pivote. Probá la guía con un objeto nuevo.
 
-| Sección | Contenido de ejemplo |
-|---|---|
-| Resolución y escala | Base 320×180, escala entera; tiles de 16×16; personajes de 16×24 |
-| Paleta | 16 colores ([paleta del curso](../../../../assets/color/paleta_curso_16.png)); `#d9763b` y `#9c4a4a` reservados para **peligro**; `#f2c25c` para **interactivos** |
-| Contorno | Personajes e ítems: contorno `#1a1c2c` de 1 px; fondo: sin contorno |
-| Luz | Desde arriba a la izquierda en todo el juego; sin pillow shading |
-| Sombreado | 3 tonos por material + brillo; dithering solo en el cielo |
-| Animación | 8–12 fps; idle de 4 frames, caminata de 8, ataque de 6–8 con smear |
-| UI | Fuente de 7 px de mayúscula; paneles 9-slice con bordes de 8 px |
+## Una solución razonada
 
-**Ejemplos de "no hacer" (con imagen):**
-1. Pillow shading ([ejemplo](../../../../assets/luz/pillow_shading.png))
-2. Escalado no entero o con filtro ([ejemplo](../../../../assets/motores/escalado.png))
-3. Banding ([ejemplo](../../../../assets/luz/dithering_gradiente.png))
+Una guía concreta puede fijar baldosa de 16 px, contorno externo de 1, luz alta izquierda, ocho tonos, marca clara en objetos activos y pivote centrado en la base. Si una excepción mejora un cartel pequeño, documentá su tamaño y uso.
 
-**Prueba de la guía:** alguien que no participó del proyecto lee la guía y dibuja un ítem; si queda coherente con el juego, la guía funciona.
+## Comprobación
 
-## Cómo se llega
+Hacé que otra persona dibuje un objeto con la guía o volvé a probarla en dos días.
 
-1. Copiá la [plantilla de guía de estilo](../../../../plantillas/guia-de-estilo.md)
-2. Completá cada sección con **números** y **colores concretos**
-3. Agregá los ejemplos visuales de sí y no
-4. Hacé la prueba con otra persona
+Si el segundo dibujo invierte la luz, agregá a la guía una flecha y una muestra de sombra bajo el objeto.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* "Personajes medianos", "colores vivos": sin números la guía no sirve
-* No reservar colores para peligro e interactivos
-* Sin ejemplos visuales
+![Archivador y dos buzones. Si el rojo queda reservado para objetos activos, ¿cuál usarías como decoración?](../../../../assets/laminas/40.png)
 
-## Autocorrección (sobre 10)
+Archivador y dos buzones. Si el rojo queda reservado para objetos activos, ¿cuál usarías como decoración?
 
-| Criterio | Puntos |
-|---|---|
-| Todas las secciones con especificaciones concretas | 4 |
-| Paleta y reglas de uso de color | 2 |
-| 3 ejemplos de "no hacer" con imagen | 2 |
-| Prueba con otra persona | 2 |
+[Tira PNG](../../../../assets/tiras/40.png) · 3 celdas de 24×24 px
+
+[Más resoluciones de la materia](../README.md)

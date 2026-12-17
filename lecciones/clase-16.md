@@ -1,101 +1,100 @@
-# Clase 16 · Materiales y texturas
+# 16 · Cuatro materiales, un objeto
 
-**Materia:** [PA06 Luz, volumen y texturas](../contenido/luz-volumen.md) · **Tiempo total:** 3 sesiones de 45 minutos
+[PA06 · Luz, volumen y texturas](../contenido/luz-volumen.md) · Principiante · TP · 3 h
 
-> **Al terminar vas a poder:** hacer que el mismo objeto parezca de madera, piedra, metal, oro o cristal cambiando la rampa, el contraste y los brillos, y sugerir una textura sin llenar el dibujo de ruido.
->
-> **Necesitás:** tu esfera de la clase 15.
+## ¿Qué hace que una pieza se lea como metal aun en gris?
 
-| Sesión | Qué hacés |
-|---|---|
-| A | Partes 1 y 2, práctica 1 |
-| B | Parte 3 y práctica 2. Ejercicio: madera, piedra y metal |
-| C | Ejercicio: oro y cristal, y la documentación. "¿Lo hice bien?" |
+**Pixel Logic** · pp. 53–54, 116–122, 125–129, 170–173 · [Antialiasing manual](../contenido/capitulos/02.md) · [Tramado](../contenido/capitulos/05.md) · [Limpieza](../contenido/capitulos/07.md)
+
+Pág. 128   /   Buscá una transición irregular entre zonas claras y oscuras. ¿Qué material te sugiere?
+
+La anchura de un reflejo, el salto de valor y la dirección de las marcas sugieren una superficie. Para aislar el material vamos a fijar cámara, silueta y lámpara. La madera tendrá trazos orientados, la piedra manchas quebradas, el metal pulido reflejos marcados y el cristal un borde visible con interior parcialmente legible.
+
+![Madera, piedra, metal y vidrio. El perfil se repite. En el metal, buscá las dos franjas que más contrastan.](../assets/laminas/16.png)
+
+Madera, piedra, metal y vidrio. El perfil se repite. En el metal, buscá las dos franjas que más contrastan.
+
+[Tira PNG](../assets/tiras/16.png) · 4 celdas de 24×24 px
+
+## Demostración y lectura · 45 min
+
+1. Duplicá cuatro veces la máscara de la clase 15. Conservá la misma división general de luz en cada versión.
+2. Para el metal ubicá una franja muy clara junto a una oscura. Para madera interrumpí dos vetas y evitá que crucen una esquina sin cambiar de plano.
+3. Para piedra agrupá facetas de dos tamaños. Para cristal insinuá una línea del fondo detrás del interior y reservá el brillo para un borde.
+
+## Práctica · 105 min
+
+Guardá tu versión A antes de abrir cada respuesta. Las soluciones de dibujo muestran una manera de resolver la consigna. Conservá tu decisión si supera la misma prueba.
+
+### 16.1 · Primer intento
+
+En cuatro cuadrados de 8×8 probá vetas, facetas, franjas y reflejos. Usá tres valores comunes.
+
+<details>
+<summary>Ver resolución 16.1</summary>
+
+Una veta puede ocupar dos trazos quebrados. La piedra admite una faceta clara junto a una oscura. El metal contrasta franjas contiguas y el vidrio deja pasar una marca del fondo. Usá los mismos tres tonos.
+
+</details>
+
+### 16.2 · Variación
+
+Convertí una placa de madera en otra cortada en sentido perpendicular. Girá las vetas sin mover la luz.
+
+<details>
+<summary>Ver resolución 16.2</summary>
+
+Pasá de vetas verticales a horizontales dentro de la máscara. Mantené el brillo en el lado de la fuente. Si la sombra cambia de lugar, rotaste la pieza completa en lugar de su textura.
+
+</details>
+
+### 16.3 · Comparación
+
+Hacé metal mate y pulido con idéntica paleta. Variá el ancho y la separación del brillo.
+
+<details>
+<summary>Ver resolución 16.3</summary>
+
+En metal mate intercalá un medio entre la franja clara ancha y la sombra. Para el pulido, acercá una línea clara de un píxel al valor más oscuro. Conservá los mismos tonos.
+
+</details>
+
+### 16.4 · Aplicación
+
+Colocá el vidrio sobre dos fondos. Ajustá el borde que desaparece en uno de ellos.
+
+<details>
+<summary>Ver resolución 16.4</summary>
+
+Una arista clara se pierde sobre papel. Recuperá un segmento oscuro junto a esa arista y mantené el blanco en el borde opuesto. Mostrá ambos fondos a través de la zona central.
+
+</details>
+
+### 16.5 · Entrega
+
+Entregá el objeto en madera, piedra, metal y cristal, cuatro celdas de 32×32. Pedí que te indiquen los materiales sin ver los nombres.
+
+<details>
+<summary>Ver resolución 16.5</summary>
+
+La fila mide 128×32. Ocultá etiquetas y pedí que indiquen los materiales. Si confunden metal y vidrio, probá una línea del fondo que se vea únicamente a través del cristal.
+
+</details>
+
+## Revisión · 30 min
+
+Si la madera parece una cebra, quitá parte de cada trazo. Si el metal se lee como plástico, acercá un oscuro al borde del reflejo más claro.
+
+**Control** · ¿Al desaturar la lámina sobreviven por lo menos tres diferencias de superficie?
+
+**Para tu carpeta de la materia** · Primer caso de portfolio con cuatro materiales.
+
+## Prácticos de profundización
+
+- [T22 · La misma placa, otra materia](../ejercicios/consignas/luz/ej2.md) · 35 min · [Resolución](../ejercicios/resultados/luz/ej2/README.md)
+
+[Video de la materia](../videos/PA06.mp4) · [Bitácora](../plantillas/registro-progreso.md)
 
 ---
 
-## Parte 1 · Qué hace que algo parezca de un material
-
-Con la misma forma y la misma luz, el material lo deciden tres cosas:
-
-* **El contraste** entre la sombra y la luz
-* **El brillo:** si hay, qué tan duro y chico es
-* **Los colores** de la rampa
-
-![La misma esfera en mate, metal y cristal](img/c16_materiales.png)
-
-* **Mate** (madera, tela, piedra): pasos suaves de color, poco contraste, sin brillo
-* **Metal:** contraste muy alto (sombras casi negras, brillo casi blanco), brillo duro y chico, y **reflejos** del entorno (la franja clara que cruza la esfera es el horizonte reflejado)
-* **Cristal:** se ve **a través**. La luz entra y sale del lado **opuesto**, así que la parte más clara del cuerpo queda abajo, lejos de la luz. Brillo duro arriba
-
-## Parte 2 · Tabla de materiales
-
-| Material | Claves |
-|---|---|
-| Madera | Rampa marrón poco saturada, vetas que siguen la forma, casi sin brillo |
-| Piedra | Formas angulares, grietas, manchas irregulares, poco saturada |
-| Metal | Contraste altísimo, brillo duro, reflejos |
-| Oro | Un metal con rampa de marrón oscuro a amarillo y casi blanco |
-| Cristal | Transparente, borde claro, brillo duro, luz del lado opuesto |
-| Piel | Rampa cálida, sombras hacia el rojo, poco contraste |
-| Tela | Pliegues que siguen la gravedad, brillos suaves |
-
-### ✏️ Práctica 1 · Mate contra metal (15 min)
-
-1. Duplicá tu esfera de la clase 15 dos veces
-2. A la primera, bajale el contraste: los colores de la rampa más parecidos entre sí, sin brillo. **Mate**
-3. A la segunda, subile el contraste: el oscuro casi negro, el brillo casi blanco y **chico**. Agregá una franja clara horizontal un poco debajo del centro. **Metal**
-
-**Comparalo con la figura:** si el metal parece plástico, el brillo es muy grande o muy suave
-
-## Parte 3 · Textura sin ruido
-
-La textura **se sugiere**, no se dibuja grano por grano. Tres reglas:
-
-1. La textura también recibe luz: las vetas de la madera son más claras en la luz y más oscuras en la sombra
-2. **Más textura en la luz, menos en la sombra:** en la sombra el detalle se pierde
-3. Los píxeles sueltos al azar **no** son textura, son ruido. Usá manchas (clusters, clase 11) con forma: vetas largas, grietas, piedritas
-
-### ✏️ Práctica 2 · Una tabla de madera (15 min)
-
-1. Un rectángulo de 32 × 12, con color base, una sombra abajo y una luz arriba
-2. Agregá **3 o 4 vetas** largas, siguiendo el largo de la tabla, de distinto largo
-3. Un nudo: un óvalo chico con dos vetas que lo rodean
-
-**Comparalo:** de lejos tiene que leerse "madera". Si se lee "piedra", las vetas son muy cortas o están en todas direcciones
-
----
-
-## Ejercicio de la clase · Cinco materiales ★
-
-Es el [Ejercicio 2 de PA06](../ejercicios/consignas/luz/ej2.md): el **mismo objeto** de 32 × 32 (una espada o un barril) en madera, piedra, metal, oro y cristal. En pasos:
-
-1. **Dibujá el objeto una sola vez** con contorno y sombreado en grises. Decidí la luz y no la cambies
-2. **Duplicalo cinco veces**
-3. **Una rampa por material** (usá la tabla de la parte 2). Recoloreá cada copia: en modo Indexed es solo cambiar la paleta, pero también podés pintar encima
-4. **Ajustá el contraste y el brillo** de cada uno: el metal y el oro, más duros; la madera y la piedra, más suaves
-5. **Textura:** vetas en la madera, grietas en la piedra, reflejos en el metal
-6. **Documentá:** para cada material, la rampa (los colores) y los recursos que usaste
-
-**Punto de control después del paso 4:** poné el metal al lado de la piedra y miralos al 100 %. Si se confunden, el metal necesita más contraste y un brillo más chico.
-
-## ¿Lo hice bien?
-
-- [ ] ¿Las cinco versiones son el **mismo** objeto con la **misma** luz?
-- [ ] ¿Se distingue cada material al 100 %, sin leer los nombres?
-- [ ] ¿El metal tiene más contraste que la madera?
-- [ ] ¿El cristal deja ver el fondo o tiene la luz del lado opuesto?
-- [ ] ¿La textura es más visible en la luz que en la sombra?
-
-Después mirá la [resolución de referencia](../ejercicios/resultados/luz/ej2/README.md).
-
-## Si te trabaste
-
-* **"El oro parece amarillo plástico":** el oro es un metal: necesita una sombra muy oscura (marrón casi negro) y un brillo casi blanco
-* **"El cristal me sale gris":** pintá primero el fondo detrás del objeto y dejalo ver a través, con un borde claro alrededor
-
-## Para tu lámina
-
-Este ejercicio es la mitad de la **Lámina de fundamentos** del Nivel 1 (un objeto en 4 materiales). Guardalo bien: en la clase 17 lo vas a usar.
-
-**Anterior:** [Clase 15](clase-15.md) · **Siguiente:** [Clase 17 · Tramado, anti-aliasing y cierre del Nivel 1](clase-17.md)
+[← 15](clase-15.md) · [Índice](README.md) · [Evaluación](../contenido/evaluacion.md) · [Entregas](../ENTREGAS.md) · [17 →](clase-17.md)

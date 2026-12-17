@@ -1,116 +1,101 @@
-# Clase 11 · Contornos, clusters y limpieza
+# 11 · La limpieza de un borde
 
-**Materia:** [PA04 Líneas y formas](../contenido/lineas-formas.md) · **Tiempo total:** 3 sesiones de 45 minutos
+[PA04 · Líneas y formas](../contenido/lineas-formas.md) · Principiante · TP · 3 h
 
-> **Al terminar vas a poder:** elegir el tipo de contorno según el fondo, pensar el dibujo en manchas de color (clusters) y revisar un sprite buscando errores como lo haría un corrector.
->
-> **Necesitás:** tu editor y la vista previa al 100 %.
+## ¿Por qué se ven dos escaleras donde debería haber una sombra?
 
-| Sesión | Qué hacés |
-|---|---|
-| A | Partes 1 y 2, prácticas 1 y 2 |
-| B | Ejercicio 3 de PA04 (las cuatro manzanas) |
-| C | Parte 3, práctica 3 y ejercicio 4 de PA04 (limpieza). "¿Lo hice bien?" |
+**Pixel Logic** · pp. 30–37, 55–59, 162–166, 170–175 · [Arte lineal](../contenido/capitulos/01.md) · [Antialiasing manual](../contenido/capitulos/02.md) · [Limpieza](../contenido/capitulos/07.md)
 
----
+Pág. 55   /   Buscá dos hileras que se acompañen demasiado. ¿En qué extremo romperías esa coincidencia?
 
-## Parte 1 · Para qué sirve un contorno
+Un grupo contiguo de píxeles del mismo color forma una mancha o cluster. Cuando una mancha copia cada escalón del borde vecino puede aparecer banding, un efecto de franjas que acentúa la cuadrícula. Modificar el límite interior suele conservar mejor la silueta que retocar todo el contorno.
 
-El contorno **separa** el sprite del fondo. No hay uno correcto: depende de dónde va a estar el sprite. Mirá el mismo hongo con cinco contornos, sobre fondo oscuro y sobre fondo claro:
+![El borde interior calca al exterior en A. Variar su espesor rompe las bandas en B. En C cambia también la tinta.](../assets/laminas/11.png)
 
-![Cinco contornos sobre fondo oscuro](../assets/lineas/contornos_fondo_oscuro.png)
-![Los mismos sobre fondo claro](../assets/lineas/contornos_fondo_claro.png)
+El borde interior calca al exterior en A. Variar su espesor rompe las bandas en B. En C cambia también la tinta.
 
-| Contorno | Cómo es | Funciona bien… |
-|---|---|---|
-| Sin contorno | La forma la da el contraste de color | En fondos y escenarios |
-| Negro por dentro y por fuera | Negro en el borde y en las divisiones | Con muy pocos colores; en sprites chicos "embarra" |
-| Negro solo afuera | Negro en el borde, divisiones internas de color | Casi siempre: se despega de cualquier fondo |
-| De color | Cada zona con el oscuro de su propio color | En estilos cálidos y suaves |
-| Selectivo (*selout*) | Se aclara del lado de la luz | Sobre fondos oscuros; se pierde en fondos claros |
+[Tira PNG](../assets/tiras/11.png) · 3 celdas de 16×16 px
 
-Una combinación clásica: **personajes con contorno y fondos sin contorno**. Así el jugador distingue al toque qué es jugable.
+## Demostración y lectura · 45 min
 
-### ✏️ Práctica 1 · Mirar contornos (10 min)
+1. Dibujá media capucha oscura en 24×24. Por dentro copiá sus escalones con una segunda línea más clara.
+2. Convertí la línea interior en una sombra ancha bajo el pliegue y angosta cerca de la luz. Interrumpí dos coincidencias de escalones.
+3. Probá borde negro y borde teñido del color de la tela. Evaluá ambas versiones sobre dos fondos.
 
-Abrí dos capturas de juegos y respondé para cada uno: ¿el personaje tiene contorno? ¿De qué tipo? ¿Y el fondo? Anotalo en dos renglones.
+## Práctica · 105 min
 
-## Parte 2 · Pensar en manchas
+Guardá tu versión A antes de abrir cada respuesta. Las soluciones de dibujo muestran una manera de resolver la consigna. Conservá tu decisión si supera la misma prueba.
 
-El pixel art no se lee píxel por píxel sino por **clusters**: grupos de píxeles del mismo color que forman una mancha. Tres reglas:
+### 11.1 · Primer intento
 
-* Cada cluster tiene que **contar algo**: una sombra, un pliegue, una veta
-* Si todos los clusters tienen el **mismo tamaño y forma**, se ve como ruido o como un patrón de máquina
-* Un **píxel huérfano** (solo, sin vecinos de su color) casi siempre sobra. Salvo que sea a propósito: un brillo en el ojo, una chispa
-
-Michael Azzi propone pensarlo como un **rompecabezas**: cada mancha es una pieza que encaja con sus vecinas. Antes de poner una línea, preguntate qué cuenta; si no cuenta nada, es una **línea perezosa** y sobra.
-
-### ✏️ Práctica 2 · Tres piezas (10 min)
-
-1. Dibujá una piedra de 16 × 16 con contorno y un color de relleno
-2. Agregá la sombra como **una sola mancha** (no píxeles sueltos), del lado contrario a la luz
-3. Agregá **dos** grietas: una larga y una corta, distintas entre sí
-
-**Comparalo:** si con los ojos entrecerrados ves 3 o 4 manchas claras, está bien. Si ves "arena", hay demasiados píxeles sueltos
-
-## Parte 3 · Revisar como un corrector
-
-Antes de dar por terminado un sprite, se revisa buscando cuatro errores:
-
-1. **Dobles:** píxeles en L en las esquinas del contorno
-2. **Jaggies:** escalones irregulares en una línea o curva
-3. **Huérfanos:** píxeles solos sin sentido
-4. **Banding:** bandas de sombra que copian exactamente el contorno
-
-### ✏️ Práctica 3 · ¿Cuántos errores encontrás? (10 min)
-
-![Un círculo con errores](img/c11_buscar_errores.png)
-
-Antes de mirar la respuesta, contá cuántos errores ves y de qué tipo.
+Identificá tres manchas principales de tu paraguas. Ocultá los brillos para ver si cada mancha tiene una función.
 
 <details>
-<summary>Respuesta</summary>
+<summary>Ver resolución 11.1</summary>
 
-![Errores marcados y versión limpia](img/c11_errores_marcados.png)
+La cubierta define la forma, la sombra inferior indica la concavidad y el mango identifica el uso. Si quitás el brillo y desaparece la separación, cambiá el valor de la cara inferior.
 
-Hay **5 píxeles huérfanos** (rojo), adentro y afuera del círculo, y **3 dobles** en el contorno (naranja). Además el contorno tiene **jaggies**: los segmentos no crecen ni decrecen de forma pareja. La versión limpia tiene la progresión simétrica de la clase 10.
 </details>
+
+### 11.2 · Variación
+
+Armá el mismo botón con contorno negro, de color y selectivo. Conservá sus dimensiones.
+
+<details>
+<summary>Ver resolución 11.2</summary>
+
+Trabajá dentro de la misma caja. Negro define un perímetro completo, color lo integra a la superficie y borde selectivo permite abrir el lado iluminado. Conservá la zona que toca el fondo más parecido.
+
+</details>
+
+### 11.3 · Comparación
+
+Creá una sombra paralela al contorno de un casco y corregila moviendo dos extremos de la mancha interior.
+
+<details>
+<summary>Ver resolución 11.3</summary>
+
+Adelantá dos columnas el inicio de la sombra bajo la visera y terminá antes de la nuca. Superponé A y B. Solo tiene que variar el interior, con más peso debajo del saliente.
+
+</details>
+
+### 11.4 · Aplicación
+
+En una copia del cadete, distribuí seis píxeles claros al azar. Reemplazalos por una hebilla y un reflejo agrupados.
+
+<details>
+<summary>Ver resolución 11.4</summary>
+
+Agrupá cuatro celdas en una hebilla de 2×2 y las otras dos en el hombro iluminado. Al ocultarlas, la figura conserva su lectura. Al mostrarlas, identificás material y ubicación del bolso.
+
+</details>
+
+### 11.5 · Entrega
+
+Entregá un casco de 24×24 antes y después de la limpieza, sobre gris claro y violeta oscuro. Señalá un píxel aislado que decidiste conservar.
+
+<details>
+<summary>Ver resolución 11.5</summary>
+
+Una lámina de 48×48 admite las cuatro combinaciones. Conservá un punto de brillo en la visera si sigue siendo legible en ambos fondos. Si parece polvo flotando, conectalo con la mancha de luz.
+
+</details>
+
+## Revisión · 30 min
+
+Si el contorno desaparece, recuperá primero el lado que toca el fondo de valor parecido. Un destello aislado puede mantenerse si indica material.
+
+**Control** · ¿La sombra explica un pliegue o reproduce mecánicamente la orilla?
+
+**Para tu carpeta de la materia** · Estudio de bordes con variantes y correcciones.
+
+## Prácticos de profundización
+
+- [T14 · Tres tintas para una capucha](../ejercicios/consignas/lineas/ej3.md) · 30 min · [Resolución](../ejercicios/resultados/lineas/ej3/README.md)
+- [T15 · Una escalera dentro de otra](../ejercicios/consignas/lineas/ej4.md) · 25 min · [Resolución](../ejercicios/resultados/lineas/ej4/README.md)
+
+[Video de la materia](../videos/PA04.mp4) · [Bitácora](../plantillas/registro-progreso.md)
 
 ---
 
-## Ejercicios de la clase
-
-**[Ejercicio 3 de PA04](../ejercicios/consignas/lineas/ej3.md)** (una manzana de 24 × 24 con 4 contornos), en pasos:
-1. Dibujá la manzana **una sola vez**, con relleno, sombra y brillo, pero **sin contorno**
-2. Duplicala tres veces (copiar y pegar)
-3. Agregale a cada copia un contorno: negro, selectivo, de color, y dejá la cuarta sin contorno
-4. Poné las cuatro sobre un fondo claro y después sobre uno oscuro
-5. Escribí cuál funciona mejor en cada fondo y por qué
-
-**[Ejercicio 4 de PA04](../ejercicios/consignas/lineas/ej4.md) ★** (limpieza), en pasos:
-1. Desactivá *Pixel-perfect* y dibujá rápido, a mano alzada, un sprite de 32 × 32 (una taza, un pájaro, una llave)
-2. Creá una capa nueva y marcá con **rojo** cada error, como en la práctica 3
-3. Duplicá el sprite y corregí los errores en la copia
-4. Exportá antes y después lado a lado
-
-**Punto de control después del paso 2:** un dibujo rápido de 32 × 32 suele tener más de 10 errores. Si marcaste 2 o 3, revisá de nuevo con zoom, una zona por vez.
-
-## ¿Lo hice bien?
-
-- [ ] ¿Las cuatro manzanas son el **mismo** dibujo con distinto contorno?
-- [ ] ¿Tu conclusión dice qué contorno conviene en cada fondo?
-- [ ] ¿Marcaste errores de los cuatro tipos (o explicaste por qué no había de alguno)?
-- [ ] ¿La versión limpia sigue pareciéndose al dibujo original?
-
-Después mirá las resoluciones: [ejercicio 3](../ejercicios/resultados/lineas/ej3/README.md) y [ejercicio 4](../ejercicios/resultados/lineas/ej4/README.md).
-
-## Si te trabaste
-
-* **"El selectivo no me sale":** empezá con el contorno negro y después reemplazá por un tono más claro **solo** los píxeles del lado de la luz
-* **"No sé si algo es un error o un detalle":** preguntate si lo pusiste a propósito. Si no lo podés explicar, sacalo y compará
-
-## Cierre de PA04
-
-Completá tu fila de PA04 en el registro de progreso. Desde la próxima clase empieza el color.
-
-**Anterior:** [Clase 10](clase-10.md) · **Siguiente:** [Clase 12 · Rampas de color](clase-12.md)
+[← 10](clase-10.md) · [Índice](README.md) · [Evaluación](../contenido/evaluacion.md) · [Entregas](../ENTREGAS.md) · [12 →](clase-12.md)

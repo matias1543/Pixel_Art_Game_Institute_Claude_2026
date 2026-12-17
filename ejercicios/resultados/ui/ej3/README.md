@@ -1,53 +1,29 @@
-# Resolución — Ejercicio 3: Fuente bitmap
+# Resolución de T52 · El letrero que pide una tilde
 
-[Ver consigna](../../../consignas/ui/ej3.md)
+[Volver a la consigna](../../../consignas/ui/ej3.md) · [36 · Letras, diálogos y mundo](../../../../lecciones/clase-36.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 25–29, 53–57, 91–96 · [Arte lineal](../../../../contenido/capitulos/01.md) · [Antialiasing manual](../../../../contenido/capitulos/02.md) · [Legibilidad](../../../../contenido/capitulos/04.md)
 
-## Respuesta
+## Problema
 
-**Medidas de referencia:**
+En letras de 5×7 componé ENVÍO, AÑO y ¡SÍ! con un píxel de separación horizontal y tres filas adicionales para diacríticos. Compará después I y 1, O y 0.
 
-| Medida | Valor |
-|---|---|
-| Altura de mayúsculas | 7 px |
-| Altura de minúsculas (x-height) | 5 px |
-| Ascendentes (b, d, h, l) | 7 px |
-| Descendentes (g, j, p, q, y) | 2 px por debajo de la línea base |
-| Espacio entre letras | 1 px |
-| Ancho de la `i` y la `l` | 1–2 px (fuente proporcional) |
-| Ancho de la `m` y la `w` | 5 px |
-| Acentos de minúsculas | Dentro del espacio de las ascendentes |
-| Acentos de mayúsculas | 2 px **extra** arriba |
-| Virgulilla de la ñ | 3 px de ancho |
-| Interlineado | 11–12 px (7 + 2 de acentos + 2 de descendentes) |
+## Una solución razonada
 
-**Párrafo de prueba (con todos los casos difíciles):**
-> ¿Pagás vos? ¡Qué lío! —dijo Ñoño, y guardó el pingüino en la mochila.
+ENVÍO usa 5 × 5 + 4 = 29 columnas si cada glifo ocupa cinco. Una altura de diez deja dos filas para el acento y una de aire. Cruzá el cero si se confunde con O y mantené una base común para la I y el uno.
 
-* Contiene ¿ ¡ á é í ó ñ Ñ ü, mayúscula acentuada a principio de línea si se reordena, y letras con descendentes
+## Comprobación
 
-**Exportación:**
-* **BitFontMaker2**: dibujar cada glifo en la grilla, ajustar el ancho de cada letra y descargar el TTF
-* **En el motor**: usar la fuente a un tamaño **múltiplo exacto** de su grilla y sin suavizado. Godot: *Antialiasing: None* en la importación. Unity TextMeshPro: *Render Mode: RASTER*
+Ajustá la I a tres columnas en una segunda versión y comprobá qué ancho recuperás.
 
-## Cómo se llega
+Si la Í adopta también el ancho de tres, ENVÍO pasa de 29 a 27 px. Reservá las filas del acento.
 
-1. Empezá por las letras que definen el estilo: `n`, `o`, `H`, `O`
-2. Derivá las demás (la `h` de la `n`, la `d` de la `o`...)
-3. Probá con el párrafo real dentro de un panel de diálogo, no con el alfabeto suelto
+## Referencia visual de la clase
 
-## Errores frecuentes
+![La tilde ocupa dos filas y el cuerpo siete. Una fila vacía los separa. Revisá el cero cruzado y el pie del uno.](../../../../assets/laminas/36.png)
 
-* No reservar altura para las mayúsculas acentuadas: los acentos se cortan
-* Todas las letras del mismo ancho en una fuente que se pidió proporcional
-* Usar la fuente a un tamaño no entero: se ve borrosa
+La tilde ocupa dos filas y el cuerpo siete. Una fila vacía los separa. Revisá el cero cruzado y el pie del uno.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/36.png) · 3 celdas de 29×10 px
 
-| Criterio | Puntos |
-|---|---|
-| Todos los caracteres pedidos | 3 |
-| Medidas consistentes y legibles | 3 |
-| Párrafo de prueba en contexto | 2 |
-| Exportación y uso en el motor sin suavizado | 2 |
+[Más resoluciones de la materia](../README.md)

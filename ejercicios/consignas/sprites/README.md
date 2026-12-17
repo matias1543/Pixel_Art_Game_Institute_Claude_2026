@@ -1,7 +1,9 @@
-# Ejercicios — PA07 Sprites y personajes
+# Consignas · Sprites y personajes
 
-* [Ejercicio 1: Del boceto al sprite](ej1.md)
-* [Ejercicio 2: Escalas](ej2.md)
-* [Ejercicio 3: Enemigos que comunican](ej3.md)
-* [Ejercicio 4: Íconos](ej4.md)
-* [Ejercicio 5: Prueba de legibilidad](ej5.md)
+[Materia](../../../contenido/sprites-personajes.md) · [Índice](../README.md)
+
+- [T26 · Del gesto al uniforme](../../consignas/sprites/ej1.md) · 30 min · [Resolución](../../resultados/sprites/ej1/README.md)
+- [T27 · Una expresión en tres escalas](../../consignas/sprites/ej2.md) · 25 min · [Resolución](../../resultados/sprites/ej2/README.md)
+- [T28 · Dos enemigos de oficina](../../consignas/sprites/ej3.md) · 35 min · [Resolución](../../resultados/sprites/ej3/README.md)
+- [T29 · El inventario sin etiquetas](../../consignas/sprites/ej4.md) · 25 min · [Resolución](../../resultados/sprites/ej4/README.md)
+- [T30 · Lectura contra tres fondos](../../consignas/sprites/ej5.md) · 25 min · [Resolución](../../resultados/sprites/ej5/README.md)

@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 2: Idle
+# Resolución de T32 · Una correa con retraso
 
-[Ver consigna](../../../consignas/animacion/ej2.md)
+[Volver a la consigna](../../../consignas/animacion/ej2.md) · [22 · Respiración y movimiento secundario](../../../../lecciones/clase-22.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 199–212, 224–226 · [Subpíxel](../../../../contenido/capitulos/08.md) · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Idle de 4 frames (150–200 ms cada uno) con parpadeo ocasional:**
+Animá cuatro cuadros de reposo con la cadera fija. Separá la correa. En una versión hacela seguir al hombro y en otra retrasá un cuadro únicamente el extremo suelto.
 
-| Frame | Cuerpo | Pelo o bufanda | Ojos | Duración |
-|---|---|---|---|---|
-| 1 | Pose base | Arriba | Abiertos | 200 ms |
-| 2 | Torso y cabeza bajan **1 px** (los pies no se mueven) | Todavía arriba (llega tarde) | Abiertos | 150 ms |
-| 3 | Igual que 2 | Baja 1 px | Abiertos | 200 ms |
-| 4 | Vuelve a la pose base | Todavía abajo | Abiertos | 150 ms |
+## Una solución razonada
 
-* **Parpadeo**: un frame extra con los ojos cerrados (o una línea de 1 px) que **no** está en el loop normal. El código lo reproduce cada 3 a 5 segundos al azar; si se pone dentro del loop, el personaje parpadea en ritmo, como un robot
-* **Movimiento secundario**: el pelo o la bufanda repiten el movimiento del cuerpo **un frame después** (*follow-through*)
+Si el hombro sigue bajo, medio, alto, medio, el extremo retrasado puede seguir medio, bajo, medio, alto. El último cuadro prepara el primero. Si la bolsa se desprende, fijá el origen al hombro y mové solo el tramo libre.
 
-Referencia: [slime idle](../../../../assets/animacion/slime_idle.gif).
+## Comprobación
 
-## Cómo se llega
+Aislá la correa y comprobá que cada extremo regrese sin salto.
 
-1. Duplicá la pose base
-2. Seleccioná torso y cabeza (sin los pies) y bajalos 1 px
-3. Animá el elemento secundario con un frame de retraso
-4. Probalo en loop durante 30 segundos: si cansa o "late", alargá las duraciones
+La unión superior vuelve al hombro en el contacto inicial. El centro de la tira todavía puede oscilar.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Mover también los pies: el personaje parece flotar
-* Respiración de 2 px o más: parece que jadea
-* Parpadeo dentro del loop
+![Seguí las orejas para ver el ascenso y las botas para comprobar el ancla. El parpadeo ocurre al final.](../../../../assets/laminas/22.png)
 
-## Autocorrección (sobre 10)
+Seguí las orejas para ver el ascenso y las botas para comprobar el ancla. El parpadeo ocurre al final.
 
-| Criterio | Puntos |
-|---|---|
-| Respiración de 1 px sin mover los pies | 3 |
-| Movimiento secundario con retraso | 3 |
-| Parpadeo ocasional bien resuelto | 2 |
-| Loop sin saltos | 2 |
+[Tira PNG](../../../../assets/tiras/22.png) · 4 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/22.gif) · 240 / 140 / 240 / 140 ms
+
+[Más resoluciones de la materia](../README.md)

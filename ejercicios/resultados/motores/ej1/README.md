@@ -1,58 +1,29 @@
-# Resolución — Ejercicio 1: Proyecto pixel perfect en Godot
+# Resolución de T53 · El píxel de control
 
-[Ver consigna](../../../consignas/motores/ej1.md)
+[Volver a la consigna](../../../consignas/motores/ej1.md) · [37 · El primer cuarto en Godot](../../../../lecciones/clase-37.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 19–21, 109–113, 232–234 · [Herramientas y límites](../../../../contenido/capitulos/00.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-* **Configuración**: viewport 320×180, *Stretch Mode* `viewport`, *Scale Mode* `integer`, filtro de texturas `Nearest`
-* **Escena**: `CharacterBody2D` con `AnimatedSprite2D` y una `CollisionShape2D` un poco más chica que el dibujo (perdona roces del jugador)
-* **Sub-píxel**: el cuerpo se mueve con decimales y **solo el dibujo** se redondea a la grilla
-* **Verificación**: 1280×720 → ×4 sin bordes; 1920×1080 → ×6; ventana de 1000×700 → ×3 con bordes negros, sin deformación
-* La guía de abajo explica cada decisión; el código completo está al final
+Abrí el laboratorio de Godot. Probá 640×360 y 960×540. Hacé una captura de la carta a la derecha antes y después de alternar el filtro con F. Medí la ampliación en el sobre grande y el pequeño.
 
-## Guía (intentá implementarlo con esto antes de mirar el código)
+## Una solución razonada
 
-**1. Configuración del proyecto** — qué ajustar y **por qué**:
-| Ajuste | Valor | Por qué |
-|---|---|---|
-| Viewport | 320×180 | Es la resolución base: el juego "vive" en esa grilla |
-| Stretch Mode | `viewport` | Renderiza en baja resolución y escala la imagen final → fidelidad total |
-| Scale Mode | `integer` | Evita píxeles desparejos; agrega bordes si la ventana no es múltiplo |
-| Default Texture Filter | `Nearest` | Sin desenfoque |
+La ventana base mide 320×180. El sprite pequeño escala por dos o por tres. En la muestra grande cada celda ya ocupa 6×6 unidades del lienzo. En las capturas debe medir 12 o 18 por lado. El filtro lineal mezcla los límites de la muestra ampliada.
 
-Detalle de los valores exactos: [`project_settings.md`](project_settings.md)
+## Comprobación
 
-**2. Escena del héroe:** `CharacterBody2D` → `AnimatedSprite2D` + `CollisionShape2D` (más chica que el dibujo: ¿por qué? pensalo en términos de justicia para el jugador)
+Repetí en una ventana de proporción diferente y anotá dónde aparecen las bandas.
 
-**3. El problema del sub-píxel:** la física necesita posiciones con decimales para moverse suave; el dibujo necesita posiciones enteras. Solución: **separar** la posición lógica de la visual.
+En 800×600 el mayor múltiplo entero es dos. Al centrar 640×360 quedan 80 px por lado y 120 arriba y abajo.
 
-```
-cada frame de dibujo:
-    desplazamiento = redondear(posicion_global) - posicion_global
-    sprite.posicion_local = desplazamiento      # el cuerpo sigue con decimales
-```
+## Referencia visual de la clase
 
-**4. Animaciones:** elegir la animación según el estado (en el aire subiendo/bajando, caminando, quieto) y espejar según la dirección.
+![Compará el mismo damero a 1×, 2× y 4× dentro de tres marcos iguales. Cada casilla sigue siendo cuadrada.](../../../../assets/laminas/37.png)
 
-**Decisiones que tenés que justificar:** ¿por qué no redondear directamente la posición del cuerpo? (pista: ¿qué le pasa a la física?)
+Compará el mismo damero a 1×, 2× y 4× dentro de tres marcos iguales. Cada casilla sigue siendo cuadrada.
 
-**Verificación:** 1280×720 → ×4 sin bordes · 1920×1080 → ×6 · ventana de 1000×700 → bordes negros, sin deformación.
+[Tira PNG](../../../../assets/tiras/37.png) · 3 celdas de 32×32 px
 
-<details>
-<summary>Respuesta completa: código (abrir después de intentarlo)</summary>
-
-* [`heroe.gd`](heroe.gd)
-* [`project_settings.md`](project_settings.md)
-
-</details>
-
-## Autocorrección (sobre 10)
-
-| Criterio | Puntos |
-|---|---|
-| Configuración de stretch y filtro correcta | 3 |
-| Animaciones según el estado y espejo según la dirección | 2 |
-| Dibujo redondeado sin romper la física | 3 |
-| Verificado en 2 resoluciones | 2 |
+[Más resoluciones de la materia](../README.md)

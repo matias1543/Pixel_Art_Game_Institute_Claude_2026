@@ -1,12 +1,17 @@
-# Ejercicio 6: Idle con sub-píxel
+# T36 · El píxel que respira
 
-Animá un personaje simple (un blob, un slime, una planta) **respirando**: la parte de arriba sube **1 píxel** y vuelve.
-1. Versión A: solo 2 cuadros (abajo y arriba)
-2. Versión B: agregá **intermedios con sub-píxel** entre las dos poses, usando solo colores que ya estén en el sprite
-3. Exportá las dos como GIF y explicá la diferencia
+PA08 · 25 min · [22 · Respiración y movimiento secundario](../../../lecciones/clase-22.md)
 
----
+**Pixel Logic** · pp. 188–198, 202–212 · [Subpíxel](../../../contenido/capitulos/08.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA08) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/animacion/ej6/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En la parte superior de un hombro oscuro sobre fondo medio, probá cinco estados de un borde claro con pares de intensidades relativas 100/0, 75/25, 50/50, 25/75 y 0/100. Dejá quieto el cuello.
+
+## Comprobación
+
+Usá el mismo reparto para el brillo de una ventana de tren.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/animacion/ej6/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,48 +1,29 @@
-# Resolución — Ejercicio 3: Autotile 2-corner
+# Resolución de T43 · Dieciséis máscaras por lados
 
-[Ver consigna](../../../consignas/tiles/ej3.md)
+[Volver a la consigna](../../../consignas/tiles/ej3.md) · [31 · Autotiling con cuatro vecinos](../../../../lecciones/clase-31.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 137–142, 157–159 · [Perspectivas del juego](../../../../contenido/capitulos/06.md)
 
-## Respuesta
+## Problema
 
-**Plantilla de referencia:** [2-corner de 16 tiles](../../../../assets/tiles/autotile_2corner_16.png).
+Con norte 1, este 2, sur 4 y oeste 8 calculá una T con el brazo vertical hacia abajo. Dibujá el atlas de 4×4 piezas de 16 px. Borrá el brazo central inferior y anotá las máscaras afectadas.
 
-* Cada tile representa una combinación de **4 esquinas** (noroeste, noreste, suroeste, sureste), cada una de pasto o de tierra: 2⁴ = **16 combinaciones**
-* Si numerás las esquinas como bits (NO = 1, NE = 2, SO = 4, SE = 8), el tile con pasto solo en NE y SE es el número 2 + 8 = **10**
+## Una solución razonada
 
-| Número | Esquinas con pasto | Qué es |
-|---|---|---|
-| 0 | Ninguna | Tierra entera |
-| 15 | Todas | Pasto entero |
-| 3 (1 + 2) | NO y NE | Borde: pasto arriba |
-| 5 (1 + 4) | NO y SO | Borde: pasto a la izquierda |
-| 1 | Solo NO | Esquina exterior de pasto |
-| 14 (2 + 4 + 8) | Todas menos NO | Esquina interior |
-| 6 (2 + 4) | NE y SO | Diagonal (el caso que más se olvida) |
+Los índices de la fila superior son 2, 14 y 8. El brazo inferior vale 1. Al quitarlo, el centro vale 10. Su celda del atlas, contando desde cero, es columna 2, fila 2. Las puntas laterales no cambian porque la celda eliminada era diagonal.
 
-**Godot 4:** en el `TileSet`, *Terrain Sets* > modo **Match Corners** > terrenos *Tierra* y *Pasto* > en la pestaña *Paint*, pintar las esquinas de cada tile con su terreno. Después se pinta el mapa con la herramienta de terrenos y Godot elige el tile.
+## Comprobación
 
-**Unity:** un **Rule Tile** (paquete *2D Tilemap Extras*) con una regla por combinación de vecinos. Para transiciones entre dos terrenos, Godot y herramientas como LDtk lo resuelven de forma más directa.
+Hacé una isla con un hueco interno. Mostrá una esquina que exigiría información diagonal.
 
-## Cómo se llega
+En una grilla de 5×5 vaciá el centro. La pieza al noroeste del hueco sigue teniendo cuatro vecinos cardinales y desconoce la falta al sudeste.
 
-1. Dibujá primero los tiles 0 y 15 (tierra y pasto enteros)
-2. Dibujá un borde (3) y obtené los otros 3 bordes rotándolo
-3. Igual con las esquinas exteriores e interiores
-4. Dibujá las 2 diagonales (6 y 9)
-5. Configurá el terreno y pintá un mapa con islas, lagos y pasillos de 1 tile para probar todas las combinaciones
+## Referencia visual de la clase
 
-## Errores frecuentes
+![La máscara central cambia de 15 a 13 cuando se quita el este. En el pasillo horizontal vale 10.](../../../../assets/laminas/31.png)
 
-* Faltan las diagonales: aparecen huecos al pintar
-* Rotar tiles con luz direccional (la sombra queda del lado equivocado)
-* Asignar mal una esquina en el motor: un tile aparece en el lugar incorrecto
+La máscara central cambia de 15 a 13 cuando se quita el este. En el pasillo horizontal vale 10.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/31.png) · 3 celdas de 24×24 px · [Atlas 4×4](../../../../assets/tiras/31_atlas.png)
 
-| Criterio | Puntos |
-|---|---|
-| Los 16 tiles | 4 |
-| Configuración de terrenos correcta | 3 |
-| Mapa de prueba con todas las transiciones | 3 |
+[Más resoluciones de la materia](../README.md)

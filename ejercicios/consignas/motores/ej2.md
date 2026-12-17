@@ -1,15 +1,17 @@
-# Ejercicio 2: Proyecto pixel perfect en Unity
+# T54 · Importar un clip sin saltos
 
-Crear un proyecto 2D (URP) en Unity:
-* Preset de importación para pixel art aplicado por defecto
-* Pixel Perfect Camera con 320×180
-* Tilemap con el tileset del módulo anterior y un Rule Tile
-* El héroe animado con el Animator
+PA13 · 35 min · [38 · La misma escena en Unity](../../../lecciones/clase-38.md)
 
-**Ruta sin código:** usá un **Preset** de importación en lugar del script, y la *Pixel Perfect Camera* con *Grid Snapping* para el ajuste a la grilla. Para mover al héroe podés usar Unity **Visual Scripting**.
+**Pixel Logic** · pp. 19–21, 177–179, 228–234 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Limpieza](../../../contenido/capitulos/07.md) · [Animación](../../../contenido/capitulos/09.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA13) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/motores/ej2/README.md) — modo examen: intentalo antes.
+Importá en Unity la caminata de 192×24 con 16 PPU. Cortá por grilla de 24×24. Usá pivote común en el centro de la base de apoyo. Animá a 10 cuadros por segundo y compará con el GIF.
+
+## Comprobación
+
+Convertí la escena a 32 PPU en una copia y ajustá cámara, piso y velocidad en conjunto.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/motores/ej2/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,85 +1,60 @@
-# Cronograma clase por clase
+# Cronograma y entregas
 
-* **49 clases de 3 horas + 2 seminarios**, dos clases por semana → **≈ 6 meses**
-* Cada clase: 45 min de teoría y demostración, 1 h 45 min de práctica guiada, 30 min de revisión con autocrítica
-* Las clases marcadas con ★ tienen entrega obligatoria
-* Se avanza de nivel al aprobar el **proyecto de nivel** (ver [proyectos de nivel](trabajo-integrador.md#proyectos-de-nivel-previos))
-* Práctica diaria fuera de clase: [sketchbook](../plantillas/sketchbook.md), 20–30 minutos
+Cursá dos clases de tres horas por semana. Son 25 semanas lectivas para el tronco de 49 clases. Podés dedicar la segunda mitad de la última semana a S1 y reservar otra sesión para S2. Empezá el concepto final en la clase 37 y reservá ocho semanas en paralelo para producirlo. Si lo iniciás en la semana 19, la defensa será en la 26. Las entregas grandes requieren trabajo adicional.
 
-## Nivel 1 — Fundamentos
+### Antes de ver ejemplos
 
-> 📘 Cada clase de este nivel tiene su **lección guiada** en el [libro de clases](../lecciones/README.md): explicación paso a paso, prácticas cortas y el ejercicio partido en pasos.
+Dibujá de memoria una taza de 16×16 en cinco minutos y un cadete con bolso de 24×24 sin referencia. Guardalos en una carpeta A. Ya completaste los ejercicios 1 y 4 de la primera clase. Recién ahora mirá las láminas.
 
-| Clase | Materia | Tema | Práctica |
-|---|---|---|---|
-| 1 | [PA00](evaluacion-diagnostica.md) | Evaluación diagnóstica | [Diagnóstica](../ejercicios/consignas/diagnostico/ej1.md) |
-| 2 | [PA01](fundamentos-dibujo.md) | Observación, silueta y lenguaje de formas | [ej1](../ejercicios/consignas/fundamentos/ej1.md) ★ |
-| 3 | [PA01](fundamentos-dibujo.md) | Gesto, proporción y anatomía básica | [ej2](../ejercicios/consignas/fundamentos/ej2.md) |
-| 4 | [PA01](fundamentos-dibujo.md) | Luz, sombra y volumen en formas básicas | [ej3](../ejercicios/consignas/fundamentos/ej3.md) ★ |
-| 5 | [PA01](fundamentos-dibujo.md) | Valor, perspectiva y composición | [ej4](../ejercicios/consignas/fundamentos/ej4.md) |
-| 6 | [PA02](introduccion.md) | Qué es el pixel art, historia y estilos | [ej1](../ejercicios/consignas/introduccion/ej1.md) |
-| 7 | [PA02](introduccion.md) | Resolución, escala entera y restricciones | [ej2](../ejercicios/consignas/introduccion/ej2.md), [ej3](../ejercicios/consignas/introduccion/ej3.md) ★ |
-| 8 | [PA03](herramientas.md) | Aseprite: interfaz, herramientas, tintas, modos de color | [ej1](../ejercicios/consignas/herramientas/ej1.md), [ej2](../ejercicios/consignas/herramientas/ej2.md) |
-| 9 | [PA03](herramientas.md) | Capas, frames, tags, exportación y CLI | [ej3](../ejercicios/consignas/herramientas/ej3.md) ★ |
-| 10 | [PA04](lineas-formas.md) | Pixel perfect, jaggies y curvas | [ej1](../ejercicios/consignas/lineas/ej1.md), [ej2](../ejercicios/consignas/lineas/ej2.md) |
-| 11 | [PA04](lineas-formas.md) | Contornos, clusters y limpieza | [ej3](../ejercicios/consignas/lineas/ej3.md), [ej4](../ejercicios/consignas/lineas/ej4.md) ★ |
-| 12 | [PA05](color.md) | Modelos de color, rampas y hue shifting | [ej1](../ejercicios/consignas/color/ej1.md) ★ |
-| 13 | [PA05](color.md) | Paletas limitadas: cómo armarlas | [ej2](../ejercicios/consignas/color/ej2.md) ★ |
-| 14 | [PA05](color.md) | Color en contexto, temperatura y accesibilidad | [ej3](../ejercicios/consignas/color/ej3.md), [ej4](../ejercicios/consignas/color/ej4.md) |
-| 15 | [PA06](luz-volumen.md) | Sombrear con una fuente de luz. Pillow shading | [ej1](../ejercicios/consignas/luz/ej1.md) |
-| 16 | [PA06](luz-volumen.md) | Materiales y texturas | [ej2](../ejercicios/consignas/luz/ej2.md) ★ |
-| 17 | [PA06](luz-volumen.md) | Dithering, anti-aliasing y sub-píxeles · **cierre del Nivel 1** | [ej3](../ejercicios/consignas/luz/ej3.md), [ej4](../ejercicios/consignas/luz/ej4.md) |
-| — | — | Proyecto de nivel 1: **Lámina de fundamentos** (entrega al cierre del nivel) | ★ |
+### 45 min   /   Leer y probar
 
-## Nivel 2 — Desarrollo de competencias
+Leé primero la pregunta de la ficha. Abrí las páginas indicadas de Pixel Logic y buscá un detalle que ayude a contestarla. Rehacé la demostración en Aseprite. Si falta tiempo, dejá los demás rangos para la revisión.
 
-| Clase | Materia | Tema | Práctica |
-|---|---|---|---|
-| 18 | [PA07](sprites-personajes.md) | Tamaño, legibilidad, silueta. Del boceto al sprite | [ej1](../ejercicios/consignas/sprites/ej1.md) ★ |
-| 19 | [PA07](sprites-personajes.md) | Escalas y expresión en pocos píxeles | [ej2](../ejercicios/consignas/sprites/ej2.md) |
-| 20 | [PA07](sprites-personajes.md) | Diseñar para la jugabilidad: enemigos, ítems e íconos | [ej3](../ejercicios/consignas/sprites/ej3.md), [ej4](../ejercicios/consignas/sprites/ej4.md) ★ |
-| 21 | [PA08](animacion.md) | Principios de animación. Squash & stretch | [ej1](../ejercicios/consignas/animacion/ej1.md) |
-| 22 | [PA08](animacion.md) | Ciclo idle y animación secundaria | [ej2](../ejercicios/consignas/animacion/ej2.md) |
-| 23 | [PA08](animacion.md) | Ciclo de caminata | [ej3](../ejercicios/consignas/animacion/ej3.md) |
-| 24 | [PA08](animacion.md) | Correr | [ej3](../ejercicios/consignas/animacion/ej3.md) ★ |
-| 25 | [PA08](animacion.md) | Salto completo | [ej4](../ejercicios/consignas/animacion/ej4.md) |
-| 26 | [PA08](animacion.md) | Ataques, daño y muerte | [ej5](../ejercicios/consignas/animacion/ej5.md) ★ |
-| 27 | [PA09](vfx.md) | Estructura de un efecto. Impacto, polvo, fuego y humo | [ej1](../ejercicios/consignas/vfx/ej1.md), [ej2](../ejercicios/consignas/vfx/ej2.md) |
-| 28 | [PA09](vfx.md) | Explosiones y magia. Partículas y shaders | [ej3](../ejercicios/consignas/vfx/ej3.md), [ej4](../ejercicios/consignas/vfx/ej4.md) ★ |
-| 29 | [PA10](tilesets-entornos.md) | Tiles seamless y variaciones | [ej1](../ejercicios/consignas/tiles/ej1.md) |
-| 30 | [PA10](tilesets-entornos.md) | Tileset de plataforma | [ej2](../ejercicios/consignas/tiles/ej2.md) ★ |
-| 31 | [PA10](tilesets-entornos.md) | Autotiling | [ej3](../ejercicios/consignas/tiles/ej3.md) ★ |
-| 32 | [PA10](tilesets-entornos.md) | Fondos, parallax y legibilidad del nivel | [ej4](../ejercicios/consignas/tiles/ej4.md), [ej5](../ejercicios/consignas/tiles/ej5.md) ★ |
-| 33 | [PA11](perspectivas.md) | Lateral y 3/4 top-down. Y-sorting | [ej1](../ejercicios/consignas/perspectivas/ej1.md), [ej2](../ejercicios/consignas/perspectivas/ej2.md) ★ |
-| 34 | [PA11](perspectivas.md) | Isométrico | [ej3](../ejercicios/consignas/perspectivas/ej3.md) |
-| 35 | [PA12](ui-tipografia.md) | HUD, paneles 9-slice e íconos | [ej1](../ejercicios/consignas/ui/ej1.md), [ej2](../ejercicios/consignas/ui/ej2.md) |
-| 36 | [PA12](ui-tipografia.md) | Tipografía pixel y diálogos · **cierre del Nivel 2** | [ej3](../ejercicios/consignas/ui/ej3.md) ★ |
-| — | — | Proyecto de nivel 2: **Personaje y mundo** (entrega al cierre del nivel) | ★ |
+### 105 min   /   Dibujar
 
-## Nivel 3 — Producción
+Usá 10, 15, 20 y 20 minutos para los primeros cuatro ejercicios. Reservá 40 para la entrega. Si ya dibujaste la taza y el cadete, usá ese tiempo para el sobre. Las entregas grandes se construyen entre clases.
 
-| Clase | Materia | Tema | Práctica |
-|---|---|---|---|
-| 37 | [PA13](motores.md) | Godot: configuración pixel perfect, animación, tilemaps | [ej1](../ejercicios/consignas/motores/ej1.md) ★ |
-| 38 | [PA13](motores.md) | Unity: importación, Pixel Perfect Camera, Rule Tiles | [ej2](../ejercicios/consignas/motores/ej2.md) |
-| 39 | [PA13](motores.md) | Movimiento, cámara y shaders | [ej3](../ejercicios/consignas/motores/ej3.md) ★ |
-| 40 | [PA14](pipeline.md) | Guía de estilo, nomenclatura, sprite sheets | [ej1](../ejercicios/consignas/pipeline/ej1.md), [ej4](../ejercicios/consignas/pipeline/ej4.md) ★ |
-| 41 | [PA14](pipeline.md) | Automatización: CLI y scripts de Lua | [ej2](../ejercicios/consignas/pipeline/ej2.md), [ej3](../ejercicios/consignas/pipeline/ej3.md) |
-| 42 | [PA15](especialidades.md) | Retratos e ilustración | [ej1](../ejercicios/consignas/especialidades/ej1.md), [ej2](../ejercicios/consignas/especialidades/ej2.md) |
-| 43 | [PA15](especialidades.md) | Pixel art asistido por 3D, normal maps, restricciones de hardware | [ej3](../ejercicios/consignas/especialidades/ej3.md), [ej4](../ejercicios/consignas/especialidades/ej4.md) |
-| 44 | [PA16](industria.md) | Portfolio, freelance, contratos y licencias · **cierre del Nivel 3** | [ej1](../ejercicios/consignas/industria/ej1.md), [ej2](../ejercicios/consignas/industria/ej2.md), [ej3](../ejercicios/consignas/industria/ej3.md) ★ |
-| — | — | Proyecto de nivel 3: **Arte integrado y portfolio** (entrega al cierre del nivel) | ★ |
+### 30 min   /   Corregir
 
-## Nivel 4 — Profesionalización
+Guardá una versión A y duplicala como B. Compará ambas a tamaño real, cambiá una sola cosa y anotá qué evidencia mejoró. Mirá la pista de la ficha al final. Si no se entiende, repetí el ejercicio más corto que aísle ese problema.
 
-| Clase | Materia | Tema | Práctica |
-|---|---|---|---|
-| 45 | [PA17](trabajo-integrador.md) | Concepto, referencias, guía de estilo y paleta | Entregable de la etapa |
-| 46 | [PA17](trabajo-integrador.md) | Mockup del juego | Entregable de la etapa ★ |
-| 47 | [PA17](trabajo-integrador.md) | Seguimiento: personaje y tileset en el motor | Entregable de la etapa |
-| 48 | [PA17](trabajo-integrador.md) | Seguimiento: enemigos, VFX, fondos y UI | Entregable de la etapa |
-| 49 | [PA17](trabajo-integrador.md) | Defensa ante el comité y postmortem | Entregable de la etapa ★ |
-| Seminario 1 | — | Pixel art en la industria: charla con artistas y revisión de portfolios | — |
-| Seminario 2 | — | Animación avanzada y efectos: práctica en vivo | — |
+### Para estudiar después de trabajar
 
-**Nota:** el proyecto integrador sigue en paralelo durante las clases 45 a 49 y necesita unas 8 semanas en total (ver las [etapas](trabajo-integrador.md#etapas)). Se recomienda empezar el concepto durante PA13.
+Dividí una clase en tres sesiones de una hora. En la primera hacé la lectura, la demo y el ejercicio 1. En la segunda completá del 2 al 4 y anotá dudas. En la tercera dedicá 35 min a la entrega y 25 min a revisar.
+
+### Bitácora de observación
+
+Guardá la consigna, una captura A y una B. Por ejemplo, si el asa se fundía con el cuerpo, anotá «abrí un hueco de 2×4 y la reconocí en silueta». Al cerrar una materia revisá dos trabajos de pares o dos versiones propias al día siguiente.
+
+## Calendario por semana
+
+| Semana | Primera sesión | Segunda sesión | Producción de PA17 |
+| --- | --- | --- | --- |
+| 1 | [01 · El primer encargo](../lecciones/clase-01.md) | [02 · La forma y el hueco](../lecciones/clase-02.md) | — |
+| 2 | [03 · Peso, gesto y proporción](../lecciones/clase-03.md) | [04 · Tres planos bajo una lámpara](../lecciones/clase-04.md) | — |
+| 3 | [05 · Qué ve primero el jugador](../lecciones/clase-05.md) | [06 · Cómo se construye un estilo](../lecciones/clase-06.md) | — |
+| 4 | [07 · Elegir la resolución](../lecciones/clase-07.md) | [08 · El lápiz y la paleta de Aseprite](../lecciones/clase-08.md) | — |
+| 5 | [09 · Capas y cuadros de una señal](../lecciones/clase-09.md) | [10 · Escalones, curvas y grosor](../lecciones/clase-10.md) | — |
+| 6 | [11 · La limpieza de un borde](../lecciones/clase-11.md) | [12 · Rampas que cambian de matiz](../lecciones/clase-12.md) | — |
+| 7 | [13 · Una paleta para toda la oficina](../lecciones/clase-13.md) | [14 · Color en contexto](../lecciones/clase-14.md) | — |
+| 8 | [15 · Luz que describe la forma](../lecciones/clase-15.md) | [16 · Cuatro materiales, un objeto](../lecciones/clase-16.md) | — |
+| 9 | [17 · Tramado, suavizado y subpíxel](../lecciones/clase-17.md) | [18 · Un protagonista reconocible](../lecciones/clase-18.md) | — |
+| 10 | [19 · Expresiones con pocos píxeles](../lecciones/clase-19.md) | [20 · Enemigos, objetos y señales](../lecciones/clase-20.md) | — |
+| 11 | [21 · Peso y rebote](../lecciones/clase-21.md) | [22 · Respiración y movimiento secundario](../lecciones/clase-22.md) | — |
+| 12 | [23 · Caminar sin patinar](../lecciones/clase-23.md) | [24 · Correr y despegar](../lecciones/clase-24.md) | — |
+| 13 | [25 · El arco de un salto](../lecciones/clase-25.md) | [26 · Acción, reacción y salida](../lecciones/clase-26.md) | — |
+| 14 | [27 · Impacto, polvo, fuego y humo](../lecciones/clase-27.md) | [28 · Magia y partículas](../lecciones/clase-28.md) | — |
+| 15 | [29 · Baldosas sin costuras](../lecciones/clase-29.md) | [30 · Una plataforma que se entiende](../lecciones/clase-30.md) | — |
+| 16 | [31 · Autotiling con cuatro vecinos](../lecciones/clase-31.md) | [32 · Profundidad por capas](../lecciones/clase-32.md) | — |
+| 17 | [33 · Cámara lateral y tres cuartos](../lecciones/clase-33.md) | [34 · Una oficina isométrica](../lecciones/clase-34.md) | — |
+| 18 | [35 · Interfaz y paneles de nueve zonas](../lecciones/clase-35.md) | [36 · Letras, diálogos y mundo](../lecciones/clase-36.md) | — |
+| 19 | [37 · El primer cuarto en Godot](../lecciones/clase-37.md) | [38 · La misma escena en Unity](../lecciones/clase-38.md) | Idea, guía y paleta |
+| 20 | [39 · Una cámara que acompaña](../lecciones/clase-39.md) | [40 · Una hoja de estilo que se pueda probar](../lecciones/clase-40.md) | Captura simulada aprobada |
+| 21 | [41 · De la fuente a la tira](../lecciones/clase-41.md) | [42 · Un retrato con intención](../lecciones/clase-42.md) | Diseño y clips del cadete |
+| 22 | [43 · Del volumen 3D al píxel elegido](../lecciones/clase-43.md) | [44 · Mostrar el trabajo y definir el encargo](../lecciones/clase-44.md) | Piso y reglas en el motor |
+| 23 | [45 · Un juego que entra en una sala](../lecciones/clase-45.md) | [46 · Una captura antes de producir](../lecciones/clase-46.md) | Enemigos, objetos y efectos |
+| 24 | [47 · Del dibujo al recorrido](../lecciones/clase-47.md) | [48 · Un encuentro que se pueda leer](../lecciones/clase-48.md) | Fondo, parallax e interfaz |
+| 25 | [49 · Volver al primer dibujo](../lecciones/clase-49.md) | [S1 · Seminario de portfolio](../lecciones/clase-S1.md) | Integración, pruebas y corrección |
+| 26 | [S2 · Seminario de movimiento y efectos](../lecciones/clase-S2.md) | Defensa | Video, defensa y balance |
+
+[Clases y lecturas](../lecciones/README.md) · [Cómo se evalúan](evaluacion.md)

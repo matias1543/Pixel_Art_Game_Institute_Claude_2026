@@ -1,41 +1,29 @@
-# Resolución — Ejercicio 4: Salto completo
+# Resolución de T34 · Una altura, dos saltos
 
-[Ver consigna](../../../consignas/animacion/ej4.md)
+[Volver a la consigna](../../../consignas/animacion/ej4.md) · [25 · El arco de un salto](../../../../lecciones/clase-25.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 218–226, 233 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-| Tag | Frames | Duración | Qué se ve |
-|---|---|---|---|
-| `jump_anticipation` | 1–2 | 60 ms | El personaje se agacha (squash) |
-| `jump_takeoff` | 1 | 60 ms | Piernas estiradas, stretch hacia arriba |
-| `jump_up` | 1–2 (loop) | 100 ms | Piernas recogidas, bufanda hacia abajo |
-| `jump_apex` | 1 | Mientras la velocidad vertical es casi 0 | Cuerpo relajado, bufanda flotando |
-| `jump_fall` | 1–2 (loop) | 100 ms | Piernas que se estiran buscando el piso, bufanda hacia arriba |
-| `land` | 2–3 | 60–80 ms | Squash al tocar + **polvo** a los costados + recuperación |
+Marcá alturas de 0, 5, 8, 9, 8, 5 y 0 px a intervalos iguales. Dibujá un salto con las rodillas extendidas y otro con flexión en el punto más alto. Conservá el ancla de la cadera.
 
-* **Polvo**: dos nubes de 4–6 px que salen hacia los costados, suben 1–2 px y se achican en 4–5 frames, con colores del piso desaturados (ver VFX)
-* **Control preciso:** en juegos de plataformas, la anticipación **no** puede retrasar el salto. Se reproduce mientras el personaje ya despega, o se omite. La animación sigue al juego, no al revés
+## Una solución razonada
 
-## Cómo se llega
+Los desplazamientos son 5, 3, 1, −1, −3 y −5. El ápice se percibe lento aunque los cuadros duren lo mismo. Si el salto con flexión parece más alto, verificá que estés mirando la cadera y no la planta de los pies.
 
-1. Dibujá los extremos: anticipación, ápice y aterrizaje
-2. Agregá despegue, subida y caída
-3. Creá un tag por parte; en el motor, la máquina de estados elige el tag según la velocidad vertical
-4. Agregá el polvo en una capa separada (o como efecto aparte)
+## Comprobación
 
-## Errores frecuentes
+Reemplazá el recorrido externo por una guía curva en una capa aparte.
 
-* Una sola animación de salto de principio a fin: no se adapta a saltos de distinta altura
-* Anticipación que demora el control
-* Aterrizaje sin squash: el personaje no "pesa"
+La curva conecta los centros de masa. Concentrá las posiciones cerca del punto más alto y espaciá las de caída.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| 6 partes separadas en tags | 3 |
-| Squash y stretch en anticipación, despegue y aterrizaje | 3 |
-| Polvo de aterrizaje | 2 |
-| Considera el control del jugador | 2 |
+![Poses locales para el motor. El arco de la vista previa añade altura, mientras que la tira conserva un origen común.](../../../../assets/laminas/25.png)
+
+Poses locales para el motor. El arco de la vista previa añade altura, mientras que la tira conserva un origen común.
+
+[Tira PNG](../../../../assets/tiras/25.png) · 6 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/25.gif) · 150 / 90 / 130 / 100 / 90 / 180 ms
+
+[Más resoluciones de la materia](../README.md)

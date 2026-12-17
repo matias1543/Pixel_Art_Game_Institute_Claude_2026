@@ -1,44 +1,29 @@
-# Resolución — Ejercicio 1: Impacto y polvo
+# Resolución de T37 · La pisada deja rastro
 
-[Ver consigna](../../../consignas/vfx/ej1.md)
+[Volver a la consigna](../../../consignas/vfx/ej1.md) · [27 · Impacto, polvo, fuego y humo](../../../../lecciones/clase-27.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 219–226, 232 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Impacto (5 frames, 40–60 ms cada uno):**
+En 24×16 dibujá dos columnas de polvo que nacen debajo del talón. La primera dura cuatro cuadros y la segunda empieza uno después. Anotá la posición mundial del primer contacto.
 
-| Frame | Qué se ve |
-|---|---|
-| 1 | Estrella blanca chica (3×3) |
-| 2 | Estrella grande con 4–8 líneas radiales |
-| 3 | Anillo que se abre, sin centro |
-| 4 | 3 o 4 chispas sueltas que se alejan |
-| 5 | Desaparece |
+## Una solución razonada
 
-**Polvo de aterrizaje (5 frames, 60–80 ms):** dos nubes que salen hacia los costados desde los pies, crecen, suben 1–2 px y se achican hasta desaparecer. Colores del **piso**, desaturados.
+Con el talón en x = 10, separá las manchas hacia 8 y 12 y después hacia 6 y 14. Disminuí el tamaño al alejarse. Si el polvo arrastra el origen al seguir al cadete, desacoplalo de su posición al nacer.
 
-**Polvo al correr (3–4 frames, 80 ms):** una sola nube chica que se emite cada 2–3 pasos desde el pie de atrás; el motor la deja en el lugar mientras el personaje sigue.
+## Comprobación
 
-**Reglas de los efectos rápidos:** los primeros frames son los más brillantes y cortos; los últimos, más largos y con menos píxeles. La forma importa más que el detalle.
+Probá el efecto al dar media vuelta encima de la misma baldosa.
 
-## Cómo se llega
+La emisión nueva cambia de lado al girar el pie. El polvo anterior queda en el punto de apoyo original.
 
-1. Dibujá primero el frame de máxima expansión
-2. Hacé los anteriores (crecimiento) y los posteriores (disipación)
-3. Probalo encima de una captura del juego, a velocidad real
+## Referencia visual de la clase
 
-## Errores frecuentes
+![La nube se separa y pierde superficie. El quinto cuadro queda vacío para que el polvo se disipe.](../../../../assets/laminas/27.png)
 
-* Impactos lentos: un golpe dura menos de un cuarto de segundo
-* Polvo blanco en un piso de tierra: no pertenece al mundo
-* Efectos con el mismo número de píxeles en todos los frames (no se disipan)
+La nube se separa y pierde superficie. El quinto cuadro queda vacío para que el polvo se disipe.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/27.png) · 5 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/27.gif) · 60 / 70 / 90 / 100 / 250 ms
 
-| Criterio | Puntos |
-|---|---|
-| Impacto rápido y legible | 3 |
-| Polvo de aterrizaje con dirección y disipación | 3 |
-| Polvo al correr reutilizable | 2 |
-| Colores coherentes con el juego | 2 |
+[Más resoluciones de la materia](../README.md)

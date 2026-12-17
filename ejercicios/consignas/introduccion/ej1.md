@@ -1,16 +1,17 @@
-# Ejercicio 1: Análisis de estilos
+# T06 · Tres familias de sellos
 
-Elegir **4 juegos** en pixel art de estilos distintos (retro, 16-bit, hi-bit, isométrico).
+PA02 · 25 min · [06 · Cómo se construye un estilo](../../../lecciones/clase-06.md)
 
-Para cada uno, en `ej1.md`:
-* Resolución base aproximada (buscala o estimala con una captura)
-* Tamaño del personaje en píxeles
-* Cantidad aproximada de colores
-* Tipo de contorno
-* Qué hace que el estilo sea reconocible
+**Pixel Logic** · pp. 7–13, 30–37 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Arte lineal](../../../contenido/capitulos/01.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA02) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/introduccion/ej1/README.md) — modo examen: intentalo antes.
+Dibujá el mismo sello circular de 16×16 en dos tonos sin borde, cuatro con contorno uniforme y cuatro con línea selectiva. Derivá una etiqueta rectangular que pertenezca a cada una de las tres familias.
+
+## Comprobación
+
+Mezclá las seis piezas y volvé a emparejarlas sin ver las paletas.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/introduccion/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

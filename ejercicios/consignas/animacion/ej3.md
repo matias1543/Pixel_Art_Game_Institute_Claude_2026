@@ -1,12 +1,17 @@
-# Ejercicio 3: Caminar y correr
+# T33 · La baldosa de calibración
 
-Animar el ciclo de **caminata** (8 frames) y de **carrera** (6–8 frames) del héroe.
-* Brazos en oposición
-* Cabeza que sube y baja
-* Usar onion skin y revisar en loop al 100 %
+PA08 · 35 min · [23 · Caminar sin patinar](../../../lecciones/clase-23.md)
 
----
+**Pixel Logic** · pp. 215–221, 227–229 · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA08) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/animacion/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En un ciclo de ocho cuadros hacé retroceder la suela 2 px por cuadro durante el apoyo. Ensayá 80, 100 y 125 ms por cuadro. Anotá qué velocidad de mundo compensa cada versión.
+
+## Comprobación
+
+Convertí la última versión en carrera intercalando una suspensión. Volvé a medir el apoyo.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/animacion/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,96 +1,101 @@
-# Clase 14 · El color en contexto y la accesibilidad
+# 14 · Color en contexto
 
-**Materia:** [PA05 Color y paletas](../contenido/color.md) · **Tiempo total:** 3 sesiones de 45 minutos
+[PA05 · Color y paletas](../contenido/color.md) · Principiante · Práctica · 3 h
 
-> **Al terminar vas a poder:** usar el color para que el jugador entienda la escena (qué está cerca, qué es peligroso, qué es importante), cambiar el clima de una escena solo con la paleta y revisar que tu juego se entienda con daltonismo.
->
-> **Necesitás:** tu paleta de la clase 13 y un simulador de daltonismo ([Coblis](https://www.color-blindness.com/coblis-color-blindness-simulator/) funciona en el navegador).
+## ¿Por qué el mismo gris parece cambiar entre dos fondos?
 
-| Sesión | Qué hacés |
-|---|---|
-| A | Partes 1 y 2, prácticas 1 y 2 |
-| B | Ejercicio 3 de PA05 (tres climas) |
-| C | Parte 3 y ejercicio 4 de PA05 (accesibilidad). "¿Lo hice bien?" |
+**Pixel Logic** · pp. 70–75, 78–80, 104–105, 109–113 · [Color](../contenido/capitulos/03.md) · [Legibilidad](../contenido/capitulos/04.md)
+
+Pág. 74   /   Aislá un gris que parezca teñido por sus vecinos y tapá el resto de la imagen.
+
+El entorno modifica cómo percibimos una muestra. Un gris medio puede parecer claro sobre azul noche y oscuro sobre crema. Cuando dos estados del juego difieren solo por el matiz, parte del público puede confundirlos. Sumá una señal de forma y comprobá su lectura sin color.
+
+![Los tres centros son #818181. Si los ves distintos, comprobá la muestra con el cuentagotas.](../assets/laminas/14.png)
+
+Los tres centros son #818181. Si los ves distintos, comprobá la muestra con el cuentagotas.
+
+[Tira PNG](../assets/tiras/14.png) · 3 celdas de 16×16 px
+
+## Demostración y lectura · 45 min
+
+1. Pintá un cuadrado gris de 6×6 sobre fondo claro y otro idéntico sobre fondo oscuro. Verificá ambos con el cuentagotas.
+2. Construí dos indicadores de 12×12 con igual contorno, uno verde y otro rojo. Desaturá una copia para buscar confusiones.
+3. Agregá una marca abierta y una cruz a los dos estados. Repetí la prueba con el color restaurado y con los fondos invertidos.
+
+## Práctica · 105 min
+
+Guardá tu versión A antes de abrir cada respuesta. Las soluciones de dibujo muestran una manera de resolver la consigna. Conservá tu decisión si supera la misma prueba.
+
+### 14.1 · Primer intento
+
+Compará la misma carta sobre cuatro fondos y anotá en cuál se pierde el borde.
+
+<details>
+<summary>Ver resolución 14.1</summary>
+
+Sobre crema, la cara clara se pierde. Sobre gris oscuro, azul o verde, suele destacar. Elegí dos bordes críticos y anotá el contraste que observaste en vez de calificar la pieza entera.
+
+</details>
+
+### 14.2 · Variación
+
+Usá el mismo gris en una escena cálida y otra fría. Identificá qué color vecino modifica más su apariencia.
+
+<details>
+<summary>Ver resolución 14.2</summary>
+
+Probá #818181 en el centro de un naranja y un azul. Puede verse más frío en el primero y más cálido en el segundo. El cuentagotas tiene que devolver el mismo código en ambos.
+
+</details>
+
+### 14.3 · Comparación
+
+Prepará un aviso de correo pendiente y otro leído. Diferencialos primero por silueta.
+
+<details>
+<summary>Ver resolución 14.3</summary>
+
+Para pendiente, usá sobre cerrado con una pestaña que sobresale. Para leído, retirá la pestaña de aviso y levantá la solapa. Ambos se distinguen por el perfil aun con la misma tinta.
+
+</details>
+
+### 14.4 · Aplicación
+
+Poné el aviso sobre un patrón de baldosas y sobre una pared lisa. Elegí si necesitás una placa detrás.
+
+<details>
+<summary>Ver resolución 14.4</summary>
+
+Si se pierde el sobre en las juntas del piso, probá una base lisa con dos píxeles de margen. Compará sobre la pared. La placa se justifica si reduce interferencias en el recorrido.
+
+</details>
+
+### 14.5 · Entrega
+
+Entregá tres estados de un ascensor, disponible, ocupado y fuera de servicio, en color y en gris. Cada estado debe tener una marca propia.
+
+<details>
+<summary>Ver resolución 14.5</summary>
+
+Tres celdas de 12×12 en dos filas dan 36×24. Usá flecha abierta, dos barras y una cruz. En la fila gris comprobá que la forma mantenga los tres significados.
+
+</details>
+
+## Revisión · 30 min
+
+Una prueba en gris permite revisar valores. Para evaluar distintos tipos de visión del color, sumá simulaciones o pruebas con usuarios si están disponibles.
+
+**Control** · ¿Se entienden los tres estados al tapar el nombre y retirar el color?
+
+**Para tu carpeta de la materia** · Paleta, objetos y estados de una señal.
+
+## Prácticos de profundización
+
+- [T18 · La ventanilla cambia de turno](../ejercicios/consignas/color/ej3.md) · 30 min · [Resolución](../ejercicios/resultados/color/ej3/README.md)
+- [T19 · Avisos sin depender del rojo](../ejercicios/consignas/color/ej4.md) · 25 min · [Resolución](../ejercicios/resultados/color/ej4/README.md)
+
+[Video de la materia](../videos/PA05.mp4) · [Bitácora](../plantillas/registro-progreso.md)
 
 ---
 
-## Parte 1 · Un color cambia según sus vecinos
-
-El mismo gris se ve **cálido** al lado de un azul y **frío** al lado de un naranja. A esto se le llama **contraste simultáneo**: los colores no existen solos.
-
-Dos consecuencias útiles:
-* **Temperatura:** los cálidos parecen acercarse y los fríos alejarse. Un primer plano cálido y un fondo frío dan profundidad
-* **Perspectiva atmosférica:** lo lejano pierde contraste y saturación y toma el color del cielo (fijate en las montañas a lo lejos)
-
-### ✏️ Práctica 1 · Tres planos (15 min)
-
-1. Lienzo de 64 × 36. Pintá un cielo
-2. Montañas lejanas: **muy parecidas al cielo**, poco contraste
-3. Colinas medias: un poco más oscuras y saturadas
-4. Primer plano: el más oscuro o el más contrastado, con un toque cálido
-
-**Comparalo:** entrecerrá los ojos. Si ves tres planos claros, uno detrás del otro, funciona
-
-## Parte 2 · El color le habla al jugador
-
-En un juego, el color tiene un trabajo: que el jugador entienda **al instante**:
-* qué es el personaje y qué es el fondo
-* qué se puede tocar y qué es decorado
-* qué es peligroso y qué no
-
-Una técnica muy usada: **reservar colores**. Por ejemplo, el rojo saturado solo para peligros o el amarillo solo para lo que se junta. Y que cada personaje tenga un **color principal** y uno **secundario** que lo identifiquen.
-
-### ✏️ Práctica 2 · ¿Qué color está reservado? (10 min)
-
-En un juego que conozcas, buscá un color que se use **solo** para una cosa (monedas, peligro, puertas). Anotá cuál es y qué pasaría si apareciera en el decorado.
-
-## Parte 3 · Daltonismo: no depender solo del color
-
-Una parte de los jugadores (muchos más hombres que mujeres) confunde algunos colores. Lo más frecuente es confundir **rojos con verdes**. Si tu lava roja y tu pasto verde tienen **el mismo valor**, para esos jugadores son el mismo marrón.
-
-![Lava y pasto vistos con deuteranopia](../ejercicios/resultados/color/ej4/daltonismo_lava_pasto.png)
-
-Dos reglas:
-1. **Separar en valor** lo que tiene que distinguirse: uno claro y otro oscuro se distinguen con cualquier tipo de visión
-2. **No depender solo del color:** sumá forma, ícono o animación (la lava burbujea; el veneno tiene una calavera)
-
----
-
-## Ejercicios de la clase
-
-**[Ejercicio 3 de PA05](../ejercicios/consignas/color/ej3.md)** (una escena, tres climas), en pasos:
-1. Pintá un paisaje simple de 128 × 72 (puede ser el de la práctica 1, más grande) en modo **Indexed**
-2. Guardá una copia por clima: día, atardecer y noche
-3. En cada copia, cambiá **solo los colores de la paleta**: no toques ningún píxel
-   * **Atardecer:** todo hacia naranjas y violetas, sombras largas y cálidas
-   * **Noche:** todo hacia azules, menos saturación, poco contraste salvo en las luces
-4. Pasá las tres a grises y compará
-
-**Punto de control después del paso 3:** si de noche no se distingue el primer plano del fondo, aumentá la diferencia de valor entre esos dos colores de la paleta.
-
-**[Ejercicio 4 de PA05](../ejercicios/consignas/color/ej4.md)** (accesibilidad), en pasos:
-1. Tomá tu paleta de la clase 13 y pintá cuadrados de todos los colores en una fila
-2. Pasala por el simulador en tres modos: protanopia, deuteranopia y tritanopia
-3. Anotá los **pares** de colores que se confunden
-4. Proponé un ajuste para cada par (casi siempre: separarlos en valor)
-5. Escribí una regla para tu juego del tipo "nada importante se distingue solo por el color"
-
-## ¿Lo hice bien?
-
-- [ ] ¿Las tres versiones de la escena son **exactamente** el mismo dibujo?
-- [ ] En las tres se distinguen los planos, también en grises
-- [ ] ¿Revisaste los tres tipos de daltonismo?
-- [ ] ¿Cada ajuste dice qué cambiaste (valor, tono, forma) y por qué?
-
-Después mirá las resoluciones: [ejercicio 3](../ejercicios/resultados/color/ej3/README.md) y [ejercicio 4](../ejercicios/resultados/color/ej4/README.md).
-
-## Si te trabaste
-
-* **"Al cambiar la paleta, todo se rompe":** probablemente usaste el mismo color para cosas que de noche deberían verse distintas. Separalas en dos colores de la paleta antes de hacer las copias
-* **"El simulador pide subir una imagen":** exportá la fila de colores como PNG (ampliada ×8) y subila
-
-## Cierre de PA05
-
-Completá tu fila de PA05 en el registro de progreso. Quedan tres clases para cerrar el Nivel 1.
-
-**Anterior:** [Clase 13](clase-13.md) · **Siguiente:** [Clase 15 · Sombrear con una luz](clase-15.md)
+[← 13](clase-13.md) · [Índice](README.md) · [Evaluación](../contenido/evaluacion.md) · [Entregas](../ENTREGAS.md) · [15 →](clase-15.md)

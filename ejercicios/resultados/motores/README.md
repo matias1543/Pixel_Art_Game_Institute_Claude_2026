@@ -1,5 +1,7 @@
-# Resoluciones — PA13 Integración en motores
+# Resoluciones · Integración en motores
 
-* [Ejercicio 1: Proyecto pixel perfect en Godot](ej1/README.md)
-* [Ejercicio 2: Proyecto pixel perfect en Unity](ej2/README.md)
-* [Ejercicio 3: Shaders](ej3/README.md)
+[Materia](../../../contenido/motores.md) · [Índice](../README.md)
+
+- [T53 · El píxel de control](../../consignas/motores/ej1.md) · 35 min · [Resolución](../../resultados/motores/ej1/README.md)
+- [T54 · Importar un clip sin saltos](../../consignas/motores/ej2.md) · 35 min · [Resolución](../../resultados/motores/ej2/README.md)
+- [T55 · La cámara y el cambio de tinta](../../consignas/motores/ej3.md) · 30 min · [Resolución](../../resultados/motores/ej3/README.md)

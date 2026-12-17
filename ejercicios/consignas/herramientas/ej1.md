@@ -1,13 +1,17 @@
-# Ejercicio 1: Configurar Aseprite
+# T09 · Una fuga de pintura
 
-* Crear un sprite de 64×64, activar **Pixel Grid** y una grilla de 16×16
-* Abrir la ventana de **Preview**
-* Cargar la [paleta del curso](../../../assets/color/paleta_curso_16.hex)
-* Configurar 5 atajos propios (*Edit > Keyboard Shortcuts*) y documentarlos
-* Guardar el archivo como `plantilla_64.aseprite`
+PA03 · 15 min · [08 · El lápiz y la paleta de Aseprite](../../../lecciones/clase-08.md)
 
----
+**Pixel Logic** · pp. 14–18, 25–29 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Arte lineal](../../../contenido/capitulos/01.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA03) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/herramientas/ej1/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Trazá en 16×16 una caja cerrada con lápiz de un píxel. En una copia borrá el centro de un lado y en otra solo una esquina. Rellená con el balde contiguo y compará la conectividad elegida en el editor.
+
+## Comprobación
+
+Diseñá una ventanita que se rellene sin tocar el marco ni el exterior.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/herramientas/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

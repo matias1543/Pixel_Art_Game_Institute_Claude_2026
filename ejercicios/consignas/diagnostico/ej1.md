@@ -1,7 +1,17 @@
-# Ejercicio 1: Evaluación diagnóstica completa
+# T01 · La postal del día cero
 
-Resolvé las partes A, B, C y D de la [evaluación diagnóstica](../../../contenido/evaluacion-diagnostica.md) **sin consultar material**.
+PA00 · 15 min · [01 · El primer encargo](../../../lecciones/clase-01.md)
 
-* Entregá las respuestas en `ej1.md`, las fotos de los dibujos en papel y los archivos de Aseprite
-* Guardá todo: al terminar la carrera se repite la parte C para comparar
-* Después compará con la [resolución de referencia](../../resultados/diagnostico/ej1/README.md) y completá la sección PA00 del [registro de progreso](../../../plantillas/registro-progreso.md)
+**Pixel Logic** · pp. 6–9, 17–21 · [Herramientas y límites](../../../contenido/capitulos/00.md)
+
+## Consigna
+
+Mirando una foto propia de una esquina, dibujá de memoria el edificio, un cartel y una persona en 48×32 con tres tonos. Tapá la foto durante cinco minutos. Escribí qué miraste primero y qué omitiste.
+
+## Comprobación
+
+Recuperá la postal al final de 17. Medí si todavía necesitás el texto para identificar el cartel.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/diagnostico/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

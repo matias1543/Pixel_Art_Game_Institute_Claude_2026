@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 1: Pillow vs. luz
+# Resolución de T21 · ¿De dónde viene la lámpara?
 
-[Ver consigna](../../../consignas/luz/ej1.md)
+[Volver a la consigna](../../../consignas/luz/ej1.md) · [15 · Luz que describe la forma](../../../../lecciones/clase-15.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 67–69, 105, 170–173 · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-![Pillow shading y luz direccional](pillow_vs_luz_formas.png)
+Dibujá dos tapas redondas en 24×24 con el mismo perfil y tres valores. Hacé una con bandas concéntricas y otra con luz rasante desde arriba a la derecha. Añadí la sombra del piso en una capa aparte.
 
-También: [esfera pillow vs. luz](../../../../assets/luz/pillow_shading.png).
+## Una solución razonada
 
-| | Pillow shading | Luz direccional |
-|---|---|---|
-| Dónde está el tono más claro | En el centro de la forma | Del lado de la fuente de luz |
-| Dónde está el más oscuro | Todo alrededor del borde | Del lado opuesto a la luz |
-| Qué se entiende de la forma | Una mancha inflada, sin volumen real | Volumen, dirección de la luz y material |
-| El cubo | Las tres caras iguales: no parece un cubo | Tres caras con tres valores: se lee como cubo |
-| El cilindro | Franjas simétricas | Gradación de un lado a otro, tapa clara |
+En la segunda, el claro ocupa el cuadrante superior derecho y la sombra proyectada cae hacia la izquierda. Ocultá el piso. Si solo podés deducir la dirección cuando se ve la sombra externa, desplazá más la división entre luz y sombra del objeto.
 
-**Explicación:** el pillow shading sombrea siguiendo el **contorno** de la forma, no la **luz**. Por eso todo parece un almohadón. Con luz direccional, cada píxel tiene el valor que le corresponde según hacia dónde mira la superficie respecto de la luz.
+## Comprobación
 
-## Cómo se llega
+Repetí en un cilindro sin cambiar la posición de la lámpara.
 
-1. Elegí una rampa de 5 colores (oscuro → claro) y usala en las seis formas
-2. Pillow: pintá el borde con el más oscuro y andá aclarando hacia el centro
-3. Luz: dibujá la flecha de luz, ubicá el terminador y pintá en 3 valores; después agregá brillo, rebote y oclusión
-4. Poné las seis formas una al lado de la otra y escribí la comparación
+La luz ya no termina en la arista del cubo. La franja clara cae sobre la curva que mira hacia la lámpara.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* "Corregir" el pillow y no hacerlo a propósito: el ejercicio necesita el contraejemplo
-* En la versión con luz, dejar un anillo oscuro alrededor de toda la forma (pillow escondido)
-* Usar rampas distintas en cada forma
+![Del centro al borde, luz alta izquierda y luz alta derecha. Localizá la zona de mayor sombra antes de agregar textura.](../../../../assets/laminas/15.png)
 
-## Autocorrección (sobre 10)
+Del centro al borde, luz alta izquierda y luz alta derecha. Localizá la zona de mayor sombra antes de agregar textura.
 
-| Criterio | Puntos |
-|---|---|
-| 3 formas pillow a propósito | 2 |
-| 3 formas con luz direccional correcta | 4 |
-| Misma rampa de 5 colores | 1 |
-| Explicación de la diferencia en términos de luz y forma | 3 |
+[Tira PNG](../../../../assets/tiras/15.png) · 3 celdas de 24×24 px
+
+[Más resoluciones de la materia](../README.md)

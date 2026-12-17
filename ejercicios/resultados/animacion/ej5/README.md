@@ -1,44 +1,29 @@
-# Resolución — Ejercicio 5: Ataque
+# Resolución de T35 · El sello pesado
 
-[Ver consigna](../../../consignas/animacion/ej5.md)
+[Volver a la consigna](../../../consignas/animacion/ej5.md) · [26 · Acción, reacción y salida](../../../../lecciones/clase-26.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 218–226, 232 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Ataque cuerpo a cuerpo de 7 frames:**
+Construí cinco poses para levantar un sello, prepararlo, bajarlo, tocar el papel y recuperarlo. Marcá el cuadro de emisión de tinta. Creá dos secuencias de medio segundo con idéntico dibujo.
 
-| Frame | Momento | Duración |
-|---|---|---|
-| 1–2 | **Anticipación**: arma hacia atrás, cuerpo que se carga | 60–80 ms |
-| 3 | **Smear**: la estela del arma ocupa todo su recorrido en un solo frame | 50 ms |
-| 4 | **Impacto**: pose extendida, arma adelante | 100 ms (+ *hit stop* de 50–80 ms en código) |
-| 5–7 | **Recuperación**: vuelve a la guardia | 80 ms cada uno |
+## Una solución razonada
 
-**Recibir daño (2 frames):** retroceso (cabeza hacia atrás, ojos cerrados, cuerpo 1–2 px hacia atrás) + recuperación. El **flash blanco** lo hace un shader en el motor (ver Motores).
+Probá 80, 160, 40, 100 y 120 ms frente a 100 ms por pose. En A el contacto empieza a los 280 ms y en B a los 300. Hacé coincidir tinta y apoyo. Si se siente lento, acortá transición y probá pasar el tiempo sobrante a preparación.
 
-**Muerte (8 frames):** caída en 3–4 frames, un pequeño rebote al tocar el piso, quietud y desaparición en 2–3 frames (parpadeo o desintegración en píxeles).
+## Comprobación
 
-**Por qué funciona el smear:** a 10–15 frames por segundo, un arma que se mueve rápido "salta" de una posición a otra; el smear dibuja el **recorrido**, y el ojo lo interpreta como velocidad.
+Sustituí la trayectoria recta por un arco manteniendo fija la marca final.
 
-## Cómo se llega
+Desplazá el intermedio hacia un lado y mantené el último contacto sobre la carta en las mismas coordenadas.
 
-1. Dibujá la guardia, la anticipación y el impacto
-2. Entre anticipación e impacto, un solo frame de smear
-3. Ajustá duraciones: lo rápido (smear) corto, lo importante (impacto) más largo
-4. Probá con el hit stop en el motor: el golpe se siente mucho más fuerte
+## Referencia visual de la clase
 
-## Errores frecuentes
+![Secuencia de sellado. La base toca la carta en el tercer cuadro, a los 180 ms desde el inicio.](../../../../assets/laminas/26.png)
 
-* Anticipación demasiado larga en el ataque del jugador (se siente lento)
-* Tres frames de transición en lugar de un smear
-* Muerte sin rebote ni peso
+Secuencia de sellado. La base toca la carta en el tercer cuadro, a los 180 ms desde el inicio.
 
-## Autocorrección (sobre 10)
+[Tira PNG](../../../../assets/tiras/26.png) · 4 celdas de 24×24 px · [Animación GIF](../../../../assets/animaciones/26.gif) · 120 / 60 / 70 / 150 ms
 
-| Criterio | Puntos |
-|---|---|
-| Ataque con anticipación, smear, impacto y recuperación | 4 |
-| Timing que prioriza el impacto | 2 |
-| Daño legible | 2 |
-| Muerte con peso | 2 |
+[Más resoluciones de la materia](../README.md)

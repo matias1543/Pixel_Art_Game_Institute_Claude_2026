@@ -1,44 +1,29 @@
-# Resolución — Ejercicio 2: Curvas y círculos
+# Resolución de T13 · El reloj sin centro
 
-[Ver consigna](../../../consignas/lineas/ej2.md)
+[Volver a la consigna](../../../consignas/lineas/ej2.md) · [10 · Escalones, curvas y grosor](../../../../lecciones/clase-10.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 25–29, 45–49 · [Arte lineal](../../../../contenido/capitulos/01.md) · [Antialiasing manual](../../../../contenido/capitulos/02.md)
 
-## Respuesta
+## Problema
 
-![Círculos de 5 a 24 px](circulos.png)
+Dibujá una esfera de reloj en 11×11 y otra en 12×12. Empezá por cuatro marcas cardinales, construí un cuarto y reflejalo. Ubicá el eje de las agujas antes de detallar.
 
-| Diámetro | Progresión de segmentos (un cuarto, del centro de arriba hacia el costado) | Observación |
-|---|---|---|
-| 5 | 3, 1 | Casi un cuadrado con las esquinas cortadas |
-| 8 | 2, 1, 1 | El centro de cada lado tiene 2 píxeles (diámetro par) |
-| 12 | 3, 1, 1, 1 | Empieza a verse redondo |
-| 16 | 4, 2, 1, 1, 1 | Progresión rica: segmentos que se achican hacia la diagonal y crecen después |
-| 24 | 5, 3, 2, 1, 1, 1, 1 | Curva suave |
+## Una solución razonada
 
-* Regla de la curva limpia: los segmentos **se achican** de forma progresiva hacia los 45° y **crecen** de forma simétrica después. Nunca 3, 1, 3 (un escalón "salta")
-* Diámetro **par**: 2 píxeles en el centro de cada lado; **impar**: 1
+En 11×11 la celda central está en 5,5 contando desde cero. En 12×12 el centro cae entre los índices 5 y 6 de cada eje. Un pivote de 2×2 mantiene simetría. Si el arco se aplana, revisá el empalme de los cuadrantes antes de retocar los lados.
 
-**Comparación con la herramienta de elipse:** en algunos diámetros genera segmentos desparejos o dobles en la diagonal. Hay que corregirlos a mano.
+## Comprobación
 
-## Cómo se llega
+Probá una sola aguja inclinada. Explicá cuál versión tolera mejor su giro.
 
-1. Dibujá primero un cuarto del círculo a mano siguiendo la progresión
-2. Espejalo horizontal y verticalmente (*Edit > Flip*) para completar el círculo: queda simétrico
-3. Compará con la herramienta de elipse superponiendo ambos en capas
-4. Anotá en qué diámetros difieren y quién tiene razón según la regla de progresión
+Con un pivote de un píxel el reloj impar sostiene la aguja sin saltos de eje. El par admite mejor una aguja ancha.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Progresiones irregulares (3, 1, 2, 1): la curva se ve abollada
-* Dibujar el círculo entero a mano en lugar de un cuarto espejado: queda asimétrico
-* Confiar ciegamente en la herramienta de elipse
+![Contá los tramos de izquierda a derecha. Pasan de 4, 1, 3, 1 a 4, 2, 2, 1. El tercer ensayo añade dos medios tonos.](../../../../assets/laminas/10.png)
 
-## Autocorrección (sobre 10)
+Contá los tramos de izquierda a derecha. Pasan de 4, 1, 3, 1 a 4, 2, 2, 1. El tercer ensayo añade dos medios tonos.
 
-| Criterio | Puntos |
-|---|---|
-| 5 círculos a mano con progresión limpia | 5 |
-| Simetría | 2 |
-| Comparación con la herramienta documentada | 2 |
-| Observación sobre diámetros pares e impares | 1 |
+[Tira PNG](../../../../assets/tiras/10.png) · 3 celdas de 16×10 px
+
+[Más resoluciones de la materia](../README.md)

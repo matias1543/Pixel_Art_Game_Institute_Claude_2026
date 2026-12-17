@@ -1,62 +1,29 @@
-# Resolución — Ejercicio 3: Animación y exportación
+# Resolución de T11 · Semáforo con pausa
 
-[Ver consigna](../../../consignas/herramientas/ej3.md)
+[Volver a la consigna](../../../consignas/herramientas/ej3.md) · [09 · Capas y cuadros de una señal](../../../../lecciones/clase-09.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 216–217, 228–229 · [Animación](../../../../contenido/capitulos/09.md)
 
-## Respuesta
+## Problema
 
-**Animación del rebote (8 frames) con duraciones:**
+Construí una tira de cinco cuadros de 12×16 para una luz que avisa dos veces. Usá 350, 80, 140, 80 y 350 ms. Poné los destellos en los cuadros pares. Exportá una fila sin márgenes.
 
-| Frame | Pose | Duración |
-|---|---|---|
-| 1 | Arriba | 100 ms |
-| 2 | Cayendo | 100 ms |
-| 3 | Cayendo más rápido | 60 ms |
-| 4 | Por tocar el piso | 50 ms |
-| 5 | Impacto (squash) | 90 ms |
-| 6 | Subiendo rápido | 50 ms |
-| 7 | Subiendo | 60 ms |
-| 8 | Casi arriba | 70 ms |
+## Una solución razonada
 
-* Tags: `rebote` (frames 1–8) y `quieto` (un frame extra, el 9, en el piso)
+La tira mide 60×16 y el período es 1000 ms. Los inicios de los destellos caen en 350 y 570 ms. Entre el último y el primero hay 700 ms de oscuridad continua al repetirse. Si no lo observás, revisá el orden y el bucle.
 
-**Comandos:**
-```bash
-aseprite -b rebote.aseprite \
-  --sheet rebote_sheet.png --sheet-type horizontal \
-  --data rebote_sheet.json --format json-array \
-  --list-tags --split-tags
+## Comprobación
 
-aseprite -b rebote.aseprite --scale 6 --save-as rebote_x6.gif
-```
-* En Windows: `"C:\Program Files\Aseprite\Aseprite.exe" -b ...`
+Conservá un segundo total y acercá las dos luces 40 ms.
 
-**Fragmento del JSON esperado:**
-```json
-{ "frames": [
-    { "filename": "rebote 0.aseprite", "frame": { "x": 0, "y": 0, "w": 24, "h": 32 }, "duration": 100 }
-  ],
-  "meta": { "frameTags": [ { "name": "rebote", "from": 0, "to": 7, "direction": "forward" } ] } }
-```
+Probá 350, 80, 100, 80 y 390 ms. El segundo destello arranca en 530 ms y el bucle mantiene 1000 ms.
 
-## Cómo se llega
+## Referencia visual de la clase
 
-1. Duración de cada frame: clic derecho en el número del frame > *Frame Properties*
-2. Tags: seleccioná los frames en la línea de tiempo > clic derecho > *New Tag*
-3. Probá los comandos en una terminal ubicada en la carpeta del archivo
+![300 ms apagada, 100 ms al encender y 200 ms con halo. El soporte queda registrado en la misma fila.](../../../../assets/laminas/09.png)
 
-## Errores frecuentes
+300 ms apagada, 100 ms al encender y 200 ms con halo. El soporte queda registrado en la misma fila.
 
-* Todos los frames con la misma duración: el rebote parece robótico
-* Olvidar `--list-tags`: el motor no sabe dónde empieza cada animación
-* Exportar el GIF sin `--scale`: queda diminuto
+[Tira PNG](../../../../assets/tiras/09.png) · 3 celdas de 16×16 px · [Animación GIF](../../../../assets/animaciones/09.gif) · 300 / 100 / 200 ms
 
-## Autocorrección (sobre 10)
-
-| Criterio | Puntos |
-|---|---|
-| 8 frames con duraciones que aceleran y desaceleran | 3 |
-| Dos tags correctos | 2 |
-| Sprite sheet y JSON con tags | 3 |
-| GIF ×6 por línea de comandos | 2 |
+[Más resoluciones de la materia](../README.md)

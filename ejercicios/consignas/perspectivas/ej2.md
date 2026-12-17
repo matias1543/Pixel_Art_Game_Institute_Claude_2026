@@ -1,12 +1,17 @@
-# Ejercicio 2: Habitación 3/4
+# T47 · Detrás del mostrador
 
-Diseñar una habitación interior (casa de un aldeano) en vista 3/4 con tiles de 16×16:
-* Paredes, piso, puerta, ventana
-* 5 muebles como props
-* Verificar el orden de dibujo (y-sorting) con el personaje
+PA11 · 30 min · [33 · Cámara lateral y tres cuartos](../../../lecciones/clase-33.md)
 
----
+**Pixel Logic** · pp. 141–145, 157–159 · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA11) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/perspectivas/ej2/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En 96×64 dibujá una mesa cuyo punto de apoyo esté en y = 40 y al cadete con sus pies en 35, 40 y 45. Usá un eje positivo hacia abajo. Definí el desempate de las bases iguales.
+
+## Comprobación
+
+Probá la misma regla con una estantería muy alta y estrecha.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/perspectivas/ej2/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

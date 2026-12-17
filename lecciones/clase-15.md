@@ -1,91 +1,100 @@
-# Clase 15 · Sombrear con una luz (y no como una almohada)
+# 15 · Luz que describe la forma
 
-**Materia:** [PA06 Luz, volumen y texturas](../contenido/luz-volumen.md) · **Tiempo total:** 3 sesiones de 45 minutos · **Video:** [🎬 PA06](../videos/PA06_luz_volumen_y_texturas.mp4)
+[PA06 · Luz, volumen y texturas](../contenido/luz-volumen.md) · Principiante · Práctica · 3 h
 
-> **Al terminar vas a poder:** sombrear una esfera, un cubo y un cilindro con una luz que viene de un lado, reconocer el error más común (el *pillow shading*) y evitar las bandas que copian el contorno.
->
-> **Necesitás:** una rampa de 5 colores (de la clase 12) y repasar las [zonas de luz de la clase 4](clase-04.md).
+## ¿Hacia dónde se mueve la sombra cuando gira la lámpara?
 
-| Sesión | Qué hacés |
-|---|---|
-| A | Partes 1 y 2, práctica 1 (la esfera en 4 pasos) |
-| B | Parte 3 y práctica 2. Ejercicio, la esfera y el cubo |
-| C | Ejercicio, el cilindro y las comparaciones. "¿Lo hice bien?" |
+**Pixel Logic** · pp. 49, 67–69, 105, 170–173 · [Antialiasing manual](../contenido/capitulos/02.md) · [Color](../contenido/capitulos/03.md) · [Legibilidad](../contenido/capitulos/04.md) · [Limpieza](../contenido/capitulos/07.md)
+
+Pág. 105   /   Localizá una sombra que separe dos planos. ¿Necesita una línea adicional?
+
+Una superficie redonda cambia gradualmente de orientación. Un canto de metal puede cambiar de valor de golpe. El sombreado en almohada aparece cuando anillos concéntricos sustituyen a la dirección de luz que querías representar. Una fuente frontal puede justificar simetría, pero conviene demostrarlo con la escena.
+
+![Del centro al borde, luz alta izquierda y luz alta derecha. Localizá la zona de mayor sombra antes de agregar textura.](../assets/laminas/15.png)
+
+Del centro al borde, luz alta izquierda y luz alta derecha. Localizá la zona de mayor sombra antes de agregar textura.
+
+[Tira PNG](../assets/tiras/15.png) · 3 celdas de 24×24 px
+
+## Demostración y lectura · 45 min
+
+1. Pintá una esfera mate de 20 px en un lienzo de 32×32 con tres círculos concéntricos. Guardá A.
+2. En B llevá la masa clara arriba a la izquierda. Hacé que la sombra ocupe más espacio abajo a la derecha y agregá contacto bajo la pelota.
+3. Volteá únicamente la iluminación. Compará cuál de las dos sombras proyectadas es coherente con la nueva fuente.
+
+## Práctica · 105 min
+
+Guardá tu versión A antes de abrir cada respuesta. Las soluciones de dibujo muestran una manera de resolver la consigna. Conservá tu decisión si supera la misma prueba.
+
+### 15.1 · Primer intento
+
+Marcá sobre un cilindro las zonas que miran hacia la lámpara. Ubicá una banda clara vertical.
+
+<details>
+<summary>Ver resolución 15.1</summary>
+
+Con la fuente a la izquierda, ubicá el claro cerca de ese lateral y dejá un medio tono entre el brillo y el perfil. La banda vertical acompaña el eje del cilindro.
+
+</details>
+
+### 15.2 · Variación
+
+Hacé una misma pelota con luz lateral, superior y frontal. Conservá su diámetro y paleta.
+
+<details>
+<summary>Ver resolución 15.2</summary>
+
+Trasladá el claro al lado izquierdo, arriba y al centro respectivamente. Una luz frontal puede justificar una distribución casi simétrica. Verificá que el contorno no cambie de una prueba a otra.
+
+</details>
+
+### 15.3 · Comparación
+
+Convertí una caja lisa en una caja con tapa saliente. Dibujá la sombra que la tapa arroja sobre el frente.
+
+<details>
+<summary>Ver resolución 15.3</summary>
+
+Extendé la tapa una celda por lado. Añadí una franja oscura inmediatamente debajo, algo más ancha hacia el lado opuesto a la luz. Si parece un dibujo decorativo, conectala con la esquina en sombra.
+
+</details>
+
+### 15.4 · Aplicación
+
+Poné una pelota junto a una caja. Hacé que una de las sombras proyectadas toque el otro objeto.
+
+<details>
+<summary>Ver resolución 15.4</summary>
+
+Con luz desde la izquierda poné la caja a la derecha de la pelota. Llevá la sombra de la pelota hasta su base y oscurecé parte del frente. La mancha debe cambiar de dirección al subir.
+
+</details>
+
+### 15.5 · Entrega
+
+Prepará el objeto de 32×32 del parcial en gris con una luz fija. Guardá la máscara de su silueta y una flecha de iluminación en otra capa.
+
+<details>
+<summary>Ver resolución 15.5</summary>
+
+Una caja de 24×24 centrada deja cuatro píxeles de margen en cada extremo. Guardá cuerpo, flecha y fondo separados. Duplicá la máscara exacta para que los cuatro materiales compartan el mismo recorte.
+
+</details>
+
+## Revisión · 30 min
+
+Si todo parece inflado, eliminá primero las franjas que rodean por igual todos los lados. Volvé a dividir el objeto en caras o zonas orientadas.
+
+**Control** · ¿Se puede inferir la posición de la lámpara a partir de dos indicios distintos?
+
+**Para tu carpeta de la materia** · Primer caso de portfolio con cuatro materiales.
+
+## Prácticos de profundización
+
+- [T21 · ¿De dónde viene la lámpara?](../ejercicios/consignas/luz/ej1.md) · 25 min · [Resolución](../ejercicios/resultados/luz/ej1/README.md)
+
+[Video de la materia](../videos/PA06.mp4) · [Bitácora](../plantillas/registro-progreso.md)
 
 ---
 
-## Parte 1 · Primero, de dónde viene la luz
-
-Antes de poner una sola sombra, decidí **de dónde viene la luz**. En los juegos lo más común es **arriba a la izquierda**. Una vez decidida, no cambia en todo el dibujo (ni en todo el juego).
-
-El proceso es siempre el mismo:
-
-![La esfera en cuatro pasos](img/c15_esfera_pasos.png)
-
-1. **Silueta y color base:** toda la forma con el color del medio de la rampa
-2. **Sombra propia:** la mitad que **no mira** a la luz, con un color más oscuro. Pensá la forma en 3D: ¿qué parte da la espalda a la luz?
-3. **Medio tono hacia la luz:** un color más claro en la zona que mira a la luz
-4. **Brillo y luz rebotada:** un brillo chico donde la luz pega de frente y, si querés, un rebote **suave** dentro de la sombra (siempre más oscuro que cualquier zona iluminada)
-
-Un consejo de los libros de pixel art: pensá incluso lo redondo **en planos**, como si tuviera caras. Con pocos colores es mucho más fácil de controlar.
-
-### ✏️ Práctica 1 · La esfera en 4 pasos (20 min)
-
-1. Lienzo de 24 × 24. Hacé un círculo con contorno oscuro y rellenalo con el color del medio
-2. Guardá una copia del cuadro (`Alt+N` duplica el cuadro en Aseprite) y hacé el paso 2
-3. Otra copia, el paso 3. Otra copia, el paso 4
-4. Mirá los cuatro cuadros seguidos
-
-**Comparalo con la figura.** En tu paso 2, la sombra tiene que estar **toda de un lado** (abajo a la derecha si la luz viene de arriba a la izquierda). Si quedó un anillo oscuro alrededor de todo el círculo, mirá la parte 2
-
-## Parte 2 · El error de la almohada
-
-El error más común al empezar es sombrear **desde el borde hacia el centro**: oscuro alrededor de toda la forma y claro en el medio, como si la luz viniera "de todos lados". Se llama **pillow shading** (sombreado de almohada), porque la forma queda inflada y plana.
-
-![Pillow shading y luz direccional](../assets/luz/pillow_shading.png)
-
-¿Cómo darte cuenta? Tapá el dibujo y preguntate: "¿de dónde viene la luz?". Si no lo podés contestar mirando, es almohada.
-
-## Parte 3 · Bandas que copian el contorno
-
-Otro error frecuente: una fila de sombra que repite **exactamente** los escalones del contorno, pegada a él. Se ve como una línea doble y tosca.
-
-![Banda pegada al contorno y banda cortada](../assets/luz/bandas_contorno.png)
-
-Soluciones: **sacar** uno o dos píxeles de la fila, **agregar** uno que rompa el paralelo, o variar el ancho de la sombra.
-
-### ✏️ Práctica 2 · Romper la banda (10 min)
-
-1. Tomá tu esfera y mirá la sombra: ¿hay algún tramo donde la sombra tenga **el mismo ancho** que el contorno y lo siga paso a paso?
-2. Rompelo: hacé la sombra más ancha abajo y más angosta arriba, como si girara con la forma
-
----
-
-## Ejercicio de la clase · Almohada contra luz
-
-Es el [Ejercicio 1 de PA06](../ejercicios/consignas/luz/ej1.md): una esfera, un cubo y un cilindro de 32 × 32, cada uno **dos veces**. En pasos:
-
-1. **Esfera:** con luz (ya la tenés de la práctica, pasala a 32 × 32) y con almohada **a propósito**
-2. **Cubo:** es el más fácil con luz: tres caras, tres colores. La de arriba, la más clara; la del lado de la luz, media; la otra, oscura. Después hacelo con almohada
-3. **Cilindro:** la tapa de arriba clara; el cuerpo, como una franja vertical de la esfera: claro del lado de la luz y oscuro del otro, con el cambio **vertical**. Después con almohada
-4. Usá la **misma rampa** de 5 colores en las seis figuras
-5. Escribí en tres renglones qué cambia entre las dos versiones
-
-**Punto de control después del paso 2:** poné el cubo con luz junto a la esfera con luz. ¿La luz viene del mismo lado en los dos? Si no, corregí antes del cilindro.
-
-## ¿Lo hice bien?
-
-- [ ] En las versiones con luz, ¿se puede decir de dónde viene la luz con solo mirar?
-- [ ] ¿La sombra de cada figura está del lado opuesto a la luz?
-- [ ] ¿Las seis figuras usan la misma rampa?
-- [ ] ¿Ninguna sombra copia el contorno paso a paso?
-- [ ] ¿La luz rebotada (si la pusiste) es más oscura que las zonas iluminadas?
-
-Después mirá la [resolución de referencia](../ejercicios/resultados/luz/ej1/README.md).
-
-## Si te trabaste
-
-* **"No sé dónde termina la sombra":** imaginá que la esfera es la Luna a la mitad de su fase. La línea entre luz y sombra es una curva, no una recta
-* **"El cilindro se ve plano":** te faltó la tapa. Con una elipse clara arriba ya se entiende que es un cilindro
-
-**Anterior:** [Clase 14](clase-14.md) · **Siguiente:** [Clase 16 · Materiales y texturas](clase-16.md)
+[← 14](clase-14.md) · [Índice](README.md) · [Evaluación](../contenido/evaluacion.md) · [Entregas](../ENTREGAS.md) · [16 →](clase-16.md)

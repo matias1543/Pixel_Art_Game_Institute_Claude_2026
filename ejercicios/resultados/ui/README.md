@@ -1,5 +1,7 @@
-# Resoluciones — PA12 Interfaz y tipografía
+# Resoluciones · Interfaz y tipografía pixel
 
-* [Ejercicio 1: HUD](ej1/README.md)
-* [Ejercicio 2: Panel 9-slice](ej2/README.md)
-* [Ejercicio 3: Fuente bitmap](ej3/README.md)
+[Materia](../../../contenido/ui-tipografia.md) · [Índice](../README.md)
+
+- [T50 · Tres avisos en una sola barra](../../consignas/ui/ej1.md) · 25 min · [Resolución](../../resultados/ui/ej1/README.md)
+- [T51 · Las esquinas del diálogo](../../consignas/ui/ej2.md) · 25 min · [Resolución](../../resultados/ui/ej2/README.md)
+- [T52 · El letrero que pide una tilde](../../consignas/ui/ej3.md) · 30 min · [Resolución](../../resultados/ui/ej3/README.md)

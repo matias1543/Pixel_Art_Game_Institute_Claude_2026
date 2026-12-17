@@ -1,43 +1,29 @@
-# Resolución — Ejercicio 5: Prueba de legibilidad
+# Resolución de T30 · Lectura contra tres fondos
 
-[Ver consigna](../../../consignas/sprites/ej5.md)
+[Volver a la consigna](../../../consignas/sprites/ej5.md) · [18 · Un protagonista reconocible](../../../../lecciones/clase-18.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 103–113, 166–169 · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-![Tres versiones de una bomba](bomba_versiones.png)
+Poné el mismo sprite sobre piso claro, pared oscura y puerta rayada. En A cambiá solo el fondo. En B cambiá solo el perímetro. Señalá qué solución cuesta menos mantener en movimiento.
 
-![Las tres a tamaño real](bomba_tamano_real.png)
+## Una solución razonada
 
-| Versión | Qué vieron 3 personas (ejemplo) | Diagnóstico |
-|---|---|---|
-| v1: esfera oscura | "una pelota", "un agujero", "una piedra" | Le falta el rasgo que la define: la **mecha** |
-| v2: con mecha | "una bomba" (2), "un fósforo" (1) | La mecha toca el cuerpo: **tangente**; la chispa es chica |
-| v3: mecha separada + chispa + brillo | "una bomba" (3) | Un píxel de aire entre la mecha y el cuerpo, chispa de 2 colores y un brillo que da volumen |
+Para la puerta, una franja de valor uniforme detrás de la zona de paso evita engrosar al personaje. Si el problema se repite en todas partes, reservá un borde oscuro para la parte iluminada y un reflejo corto en el lado opuesto.
 
-* Lo que cambió entre v1 y v3 son **menos de 15 píxeles**: en 12×12 cada uno cuenta
-* La pregunta clave: *¿cuál es el rasgo más chico que tiene que verse?* Para una bomba, la mecha encendida
+## Comprobación
 
-## Cómo se llega
+Probá que la solución elegida también sirva para el enemigo más pequeño.
 
-1. Escribí en una línea qué hace reconocible al objeto (su rasgo clave)
-2. Hacé las tres versiones probando distintas formas de mostrar ese rasgo
-3. Mostralas a tamaño real (×2 como mucho), no ampliadas
-4. Anotá las respuestas textuales, sin corregir a nadie
-5. Mejorá con aire, contraste o un detalle clave; no con más detalles
+El enemigo chico debe conservar separación en el peor fondo. Probá una franja detrás de él antes de sumarle otro borde.
 
-## Errores frecuentes
+## Referencia visual de la clase
 
-* Decir qué es antes de mostrarlo
-* Probar solo con gente que sabe pixel art
-* Mejorar agregando detalles en lugar de simplificar
+![Buscá orejas, bolso y botas en la silueta. Después verificá qué bordes se mezclan con el entorno oscuro.](../../../../assets/laminas/18.png)
 
-## Autocorrección (sobre 10)
+Buscá orejas, bolso y botas en la silueta. Después verificá qué bordes se mezclan con el entorno oscuro.
 
-| Criterio | Puntos |
-|---|---|
-| Tres versiones distintas de 12×12 | 3 |
-| Prueba con 3 personas registrada | 3 |
-| Diagnóstico con conceptos (tangente, rasgo clave, contraste) | 2 |
-| Mejora que se nota en la segunda prueba | 2 |
+[Tira PNG](../../../../assets/tiras/18.png) · 3 celdas de 24×24 px
+
+[Más resoluciones de la materia](../README.md)

@@ -1,36 +1,29 @@
-# Resolución — Ejercicio 2: Pantalla de título
+# Resolución de T61 · Carátula de turno noche
 
-[Ver consigna](../../../consignas/especialidades/ej2.md)
+[Volver a la consigna](../../../consignas/especialidades/ej2.md) · [42 · Un retrato con intención](../../../../lecciones/clase-42.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 44–54, 109–113, 185 · [Antialiasing manual](../../../../contenido/capitulos/02.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-**Composición de referencia (320×180):**
-* **Logo** en el tercio superior, centrado, de unos 200×50 px: letras de 12–16 px de alto, contorno oscuro de 1 px y sombra de 1–2 px hacia abajo a la derecha para separarlo del fondo
-* **Héroe** en el tercio inferior izquierdo, de espaldas o de tres cuartos, mirando hacia el elemento clave del juego (un castillo, un bosque) en el fondo
-* **Fondo** con perspectiva atmosférica (lejano desaturado) y una diagonal que lleva la mirada del héroe al logo
-* **Espacio libre** en el tercio inferior central para "Presioná un botón" y el menú (texto de la fuente del juego)
-* Paleta del juego con, como mucho, 1 o 2 colores extra para el cielo
+Componé una pantalla de título de 160×90 con una silueta grande, una fuente de luz y dos opciones de menú. Empezá con tres miniaturas de 40×22. Reservá dos filas al volver al tamaño definitivo.
 
-## Cómo se llega
+## Una solución razonada
 
-1. Hacé 3 miniaturas de composición en 32×18 (manchas de valor) y elegí la más clara
-2. Diseñá el logo aparte y probalo a 1x
-3. Pintá fondo, héroe y logo en ese orden
-4. Pasá a grises: el logo tiene que ser lo primero que se ve, el héroe lo segundo
+Al ampliar las miniaturas cuatro veces quedan 160×88. Añadí dos filas en el cielo o el piso. Conservá el valor más contrastado en el título y una forma distintiva en la opción seleccionada. Con el texto oculto, la silueta aún debe explicar el tema.
 
-## Errores frecuentes
+## Comprobación
 
-* Logo ilegible a tamaño real
-* Sin lugar para el menú
-* Fondo tan detallado que compite con el logo
+Probá la carátula en blanco y negro y en una miniatura de tienda.
 
-## Autocorrección (sobre 10)
+El título y el perfil del cadete deberían leerse primero. Si una ventana los supera, acercá su valor al de la pared.
 
-| Criterio | Puntos |
-|---|---|
-| Composición con el logo como punto focal | 3 |
-| Logo legible a 1x | 2 |
-| Héroe o elemento icónico presente | 2 |
-| Espacio para el menú y paleta coherente | 3 |
+## Referencia visual de la clase
+
+![La posición de las pupilas se mantiene. La inclinación de las cejas y una boca abierta cambian la expresión.](../../../../assets/laminas/42.png)
+
+La posición de las pupilas se mantiene. La inclinación de las cejas y una boca abierta cambian la expresión.
+
+[Tira PNG](../../../../assets/tiras/42.png) · 3 celdas de 48×48 px
+
+[Más resoluciones de la materia](../README.md)

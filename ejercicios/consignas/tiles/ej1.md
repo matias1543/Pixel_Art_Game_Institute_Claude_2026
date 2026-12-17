@@ -1,12 +1,17 @@
-# Ejercicio 1: Tile seamless
+# T41 · La costura en el centro
 
-Dibujar **3 tiles** de 16×16 que se repitan sin costuras: pasto, piedra y agua.
-* Usar *Tiled Mode* de Aseprite
-* Hacer 2 variaciones de cada uno
-* Mostrar un área de 8×6 tiles combinando el base y las variaciones
+PA10 · 25 min · [29 · Baldosas sin costuras](../../../lecciones/clase-29.md)
 
----
+**Pixel Logic** · pp. 116–129, 170–173 · [Tramado](../../../contenido/capitulos/05.md) · [Limpieza](../../../contenido/capitulos/07.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA10) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/tiles/ej1/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En una baldosa 16×16 hacé una veta que salga por derecha en la fila 6. Repetí la pieza 4×4. Corré el diseño ocho píxeles con envoltura en ambos ejes, arreglá el centro y devolvé el desplazamiento.
+
+## Comprobación
+
+Hacé dos variantes que cambien solo el cuadrado interior de 10×10.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/tiles/ej1/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

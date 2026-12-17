@@ -1,40 +1,29 @@
-# Resolución — Ejercicio 3: Game jam
+# Resolución de T66 · Una prueba de arte en noventa minutos
 
-[Ver consigna](../../../consignas/industria/ej3.md)
+[Volver a la consigna](../../../consignas/industria/ej3.md) · [44 · Mostrar el trabajo y definir el encargo](../../../../lecciones/clase-44.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 79, 101–113, 162–166 · [Color](../../../../contenido/capitulos/03.md) · [Legibilidad](../../../../contenido/capitulos/04.md) · [Limpieza](../../../../contenido/capitulos/07.md)
 
-## Respuesta
+## Problema
 
-**Postmortem corto de referencia (jam de 48 h):**
+Simulá una prueba para un estudio. Entregá tres íconos de 16×16 y una maqueta de inventario de 96×32. El estudio pide que la selección se vea en gris. Guardá un corte a los 45 minutos y un registro de procedencia.
 
-* **Qué se pudo hacer:** personaje de 16×16 con 4 animaciones, un tileset de 20 tiles, 2 enemigos y la pantalla de título
-* **Qué no:** el fondo con parallax y la animación de muerte del jefe
-* **Decisiones que ahorraron tiempo:**
-  * Paleta de 8 colores elegida en la primera hora: nunca hubo que decidir colores
-  * Sprites de 16×16: cada frame tardaba minutos, no horas
-  * Enemigos como palette swap uno del otro
-* **Problemas al integrar:**
-  * El motor filtraba las texturas: se arregló con *Nearest*
-  * Pivotes en el centro: los personajes flotaban sobre el piso; se movieron a los pies
-  * Escala no entera en la build web
-* **Qué haría distinto:** definir la escala y el pivote con el programador en la primera hora; hacer el arte de lo que el jugador más ve (personaje y tiles) antes que la pantalla de título
+## Una solución razonada
 
-## Cómo se llega
+Reservá 10 minutos para restricciones, 20 para siluetas, 25 para color, 15 para interfaz, 10 para probar y 10 para exportar. A los 45 ya debe existir una familia legible. Si sobra trabajo, recortá el adorno antes de sacrificar una de las piezas acordadas.
 
-* Escribí el postmortem el mismo día que termina la jam, con capturas
-* Separá lo que salió bien, lo que salió mal y por qué
+## Comprobación
 
-## Errores frecuentes
+Pedí una modificación ficticia y respondé con archivos de versión B y una nota breve de entrega.
 
-* Postmortem que solo cuenta lo que se hizo
-* Culpar al tiempo en lugar de analizar las decisiones
+«Entrego inventario_B.png e iconos_B.aseprite. Cambié el borde de selección por dos puntas visibles en gris. Conservé tamaños y nombres de las capas». Adjuntá una captura comparativa.
 
-## Autocorrección (sobre 10)
+## Referencia visual de la clase
 
-| Criterio | Puntos |
-|---|---|
-| Juego entregado con link | 3 |
-| Qué se hizo y qué no, con causas | 3 |
-| Decisiones que ahorraron tiempo | 2 |
-| Aprendizajes aplicables a la próxima jam | 2 |
+![Para la lámina, mostrá el obstáculo de lectura, la corrección y el resultado con la interfaz visible.](../../../../assets/laminas/44.png)
+
+Para la lámina, mostrá el obstáculo de lectura, la corrección y el resultado con la interfaz visible.
+
+[Tira PNG](../../../../assets/tiras/44.png) · 3 celdas de 96×54 px
+
+[Más resoluciones de la materia](../README.md)

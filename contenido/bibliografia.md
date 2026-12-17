@@ -1,77 +1,41 @@
-# Bibliografía y recursos
+# Pixel Logic como texto de trabajo
 
-## Libros
+Michael Azzi, Pixel Logic — A Guide to Pixel Art, versión 1.0 (2019). La numeración corresponde al PDF en español de 239 páginas que acompaña tu estudio. Contá la portada como página 1. Usá tu ejemplar. Los números del cuaderno y los de la lectura son independientes. Esta guía no incluye el PDF del libro.
 
-### Pixel art
-* *Pixel Logic: A Guide to Pixel Art* — Michael Azzi (2019). Libro de referencia de la carrera: sus nueve capítulos (arte de línea, anti-aliasing, color, legibilidad, tramado, perspectivas, limpieza, sub-píxel y animación) están trabajados en PA02–PA11. Se consigue en el sitio del autor (michafrar.com)
-* *Make Your Own Pixel Art* — Jennifer Dawe & Matthew Humphries
+El mapa cubre la entrada, los nueve capítulos y el epílogo. El orden de cursada va del problema más chico a una escena en producción. Por eso vas a trabajar la legibilidad del capítulo 4 antes de pulir líneas y volver a las mismas páginas cuando diseñes personajes y una interfaz.
 
-### Dibujo, color y diseño
-* *Drawing on the Right Side of the Brain* — Betty Edwards
-* *Figure Drawing for All It's Worth* — Andrew Loomis
-* *Color and Light* — James Gurney
-* *Interaction of Color* — Josef Albers
-* *Framed Ink* — Marcos Mateu-Mestre
-* *Creating Characters with Personality* — Tom Bancroft
+| Sección | Páginas del libro | Guía de lectura | Pregunta de observación |
+| --- | --- | --- | --- |
+| Entrada | 1–21 | [Herramientas y límites](capitulos/00.md) | ¿Qué detalle desaparece al reducir? |
+| 01 | 22–37 | [Arte lineal](capitulos/01.md) | Seguí un borde y contá sus escalones. |
+| 02 | 38–59 | [Antialiasing manual](capitulos/02.md) | Buscá un giro que pida un tono puente. |
+| 03 | 60–85 | [Color](capitulos/03.md) | ¿Qué dos piezas comparten sombra? |
+| 04 | 86–113 | [Legibilidad](capitulos/04.md) | Tapá el color y localizá el foco. |
+| 05 | 114–133 | [Tramado](capitulos/05.md) | ¿La trama mezcla tonos o da textura? |
+| 06 | 134–160 | [Perspectivas del juego](capitulos/06.md) | Buscá bordes paralelos y apoyos. |
+| 07 | 161–186 | [Limpieza](capitulos/07.md) | ¿Qué grupo de píxeles podés quitar? |
+| 08 | 187–212 | [Subpíxel](capitulos/08.md) | Seguí el brillo de una sola fila. |
+| 09 | 213–237 | [Animación](capitulos/09.md) | Contá poses, pausas y repeticiones. |
+| Cierre | 238–239 | [Epílogo y referencias](capitulos/10.md) | Elegí un problema para seguir estudiando. |
 
-### Animación
-* *The Animator's Survival Kit* — Richard Williams
-* *The Illusion of Life: Disney Animation* — Frank Thomas & Ollie Johnston
-* *Elemental Magic* — Joseph Gilland (efectos)
+## Cómo usar la lectura
 
-## Tutoriales y blogs
-* [Pedro Medeiros (Saint11) — tutoriales de pixel art](https://saint11.art/blog/pixel-art-tutorials/)
-* [Slynyrd — Pixelblog](https://www.slynyrd.com/blog)
-* [Lospec — Pixel Art Tutorials](https://lospec.com/pixel-art-tutorials)
-* [Lospec — Palette List](https://lospec.com/palette-list)
-* [Boris the Brave — clasificación de tilesets y autotiling](https://www.boristhebrave.com/2021/11/14/classification-of-tilesets/)
+1. Leé la pregunta de la clase y abrí primero la página destacada.
+2. Identificá una decisión en el ejemplo. Contá celdas, observá el contorno o medí el tiempo de una pose.
+3. Cerrá el libro. Aplicá la decisión a otra pieza en Aseprite. Probá tu versión a tamaño real.
+4. Abrí la resolución y compará la lectura de ambas. Registrá qué conservaste y por qué.
 
-## Documentación oficial
-* [Aseprite — documentación](https://www.aseprite.org/docs/), [CLI](https://www.aseprite.org/docs/cli/) y [API de scripting](https://www.aseprite.org/api/)
-* [Godot — 2D y resoluciones múltiples](https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html)
-* [Unity — 2D Pixel Perfect](https://docs.unity3d.com/Packages/com.unity.2d.pixel-perfect@latest)
-* [Unity — 2D Aseprite Importer](https://docs.unity3d.com/Packages/com.unity.2d.aseprite@latest)
-* [GameMaker — Manual](https://manual.gamemaker.io/)
+## Alcance
 
-## Software
-| Herramienta | Uso | Costo |
-|---|---|---|
-| [Aseprite](https://www.aseprite.org/) | Editor principal de pixel art y animación | Pago (bajo costo); código fuente disponible |
-| [Pixelorama](https://orama-interactive.itch.io/pixelorama) | Editor libre | Gratis |
-| [LibreSprite](https://libresprite.github.io/) | Editor libre | Gratis |
-| [Pyxel Edit](https://pyxeledit.com/) | Tilesets | Pago |
-| [Piskel](https://www.piskelapp.com/) | Editor en navegador | Gratis |
-| [LDtk](https://ldtk.io/) / [Tiled](https://www.mapeditor.org/) | Editores de niveles | Gratis |
-| [Godot](https://godotengine.org/) / [Unity](https://unity.com/) / [GameMaker](https://gamemaker.io/) | Motores | Gratis / con planes |
-| [Blender](https://www.blender.org/) | 3D para pixel art asistido | Gratis |
-| [Laigter](https://azagaya.itch.io/laigter) | Normal maps para sprites | Gratis |
-| [BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/) | Fuentes pixel | Gratis |
-| [Krita](https://krita.org/) | Pintura digital (bocetos) | Gratis |
+Las explicaciones, diagramas, ejercicios y soluciones se hicieron para este curso. El libro de Michael Azzi aporta el marco visual. La organización académica, los trabajos, las prácticas de motores y automatización, los presupuestos y la búsqueda laboral son aplicaciones del taller. Los ejemplos de números, tiempos y entregables son restricciones de práctica.
 
-## Práctica y referencias
-* [Line of Action](https://line-of-action.com/) — poses para dibujo de gesto
-* [Game UI Database](https://www.gameuidatabase.com/) — interfaces de juegos
-* [The Spriters Resource](https://www.spriters-resource.com/) — sprites de juegos para **estudio** (no para uso en proyectos)
-* Desafíos de la comunidad: retos diarios y semanales de pixel art en redes y en Lospec
+## Documentación técnica complementaria
 
-## Comunidades
-* [Lospec](https://lospec.com/)
-* [r/PixelArt](https://www.reddit.com/r/PixelArt/)
-* [Pixel Joint](https://pixeljoint.com/) (galería y críticas)
-* Discords de Aseprite, Lospec y de los motores
-* Game jams: [itch.io](https://itch.io/jams), [Global Game Jam](https://globalgamejam.org/), [Ludum Dare](https://ldjam.com/)
+- [Aseprite · consola](https://www.aseprite.org/docs/cli/)
+- [Aseprite · API de Lua](https://www.aseprite.org/api/app)
+- [Godot · resolución y escalado](https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html)
+- [Godot · mapas de baldosas](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html)
+- [Unity · Pixel Perfect Camera](https://docs.unity3d.com/Packages/com.unity.2d.pixel-perfect@5.0/manual/index.html)
+- [Unity · Rule Tile](https://docs.unity3d.com/Packages/com.unity.2d.tilemap.extras@3.0/manual/RuleTile.html)
 
-## Juegos para estudiar
-| Juego | Para mirar |
-|---|---|
-| *Celeste* | Personajes mínimos expresivos, animación y efectos |
-| *Shovel Knight* | Estética 8-bit moderna y legibilidad |
-| *Stardew Valley* | Vista 3/4, tiles, retratos y UI |
-| *Dead Cells* | Animación fluida desde 3D, efectos |
-| *Blasphemous* | Hi-bit, animación detallada, atmósfera |
-| *Eastward* | Entornos, iluminación, detalle hi-bit |
-| *Owlboy* | Hi-bit, color y animación |
-| *Into the Breach* | Isométrico y legibilidad táctica |
-| *Sea of Stars* | Estética 16-bit moderna con iluminación dinámica |
-| *Metal Slug* (serie) | Animación de sprites clásica |
-| *Chrono Trigger* / *Super Metroid* | Pixel art de 16 bits original |
+[Clases](../lecciones/README.md) · [Glosario](glosario.md) · [Qué entregar](../ENTREGAS.md)

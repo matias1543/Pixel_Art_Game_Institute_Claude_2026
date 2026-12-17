@@ -1,42 +1,29 @@
-# Resolución — Ejercicio 1: Pendientes limpias
+# Resolución de T12 · Tres rutas con el mismo destino
 
-[Ver consigna](../../../consignas/lineas/ej1.md)
+[Volver a la consigna](../../../consignas/lineas/ej1.md) · [10 · Escalones, curvas y grosor](../../../../lecciones/clase-10.md)
 
-> **Modo examen:** mirá esta resolución **después** de intentar el ejercicio. Es una respuesta de referencia: tu versión puede ser distinta y estar muy bien si cumple los criterios de la autocorrección.
+**Pixel Logic** · pp. 23–29 · [Arte lineal](../../../../contenido/capitulos/01.md)
 
-## Respuesta
+## Problema
 
-![Pendientes](pendientes.png)
+Trazá tres cables de 12 columnas y seis filas de grosor unitario. En A usá tramos 2,2,2,2,2,2. En B usá 3,1,3,1,3,1. En C usá 3,3,2,2,1,1. Bajá una fila entre tramos.
 
-| Pendiente | Patrón de escalones | Ángulo aproximado | Uso típico |
-|---|---|---|---|
-| 1:1 | 1, 1, 1, 1... | 45° | Diagonales, rampas |
-| 1:2 | 2, 2, 2... | ≈ 26,6° | **Isométrico** (líneas 2:1) |
-| 1:3 | 3, 3, 3... | ≈ 18,4° | Pendientes suaves |
-| 1:4 | 4, 4, 4... | ≈ 14° | Horizontes, techos bajos |
-| 2:3 | 1, 2, 1, 2... | ≈ 33,7° | Pendiente intermedia: alterna dos escalones de forma regular |
-| "Fea" | 3, 1, 2, 4, 1... | — | Irregular: se ve temblorosa (jaggies) |
+## Una solución razonada
 
-* El ángulo es el arcotangente de alto / ancho: 1:2 → atan(1/2) ≈ 26,6°
+Las tres rutas usan doce píxeles y llegan a la misma celda. A mantiene la pendiente, B vibra por alternar saltos y C acelera el giro. Usá A para una barra y C para un cable que cae. Un quiebre aislado en A suele delatar una corrección accidental.
 
-## Cómo se llega
+## Comprobación
 
-1. Lienzo de 64×64, lápiz de 1 px con **Pixel Perfect** activado
-2. Para cada pendiente, dibujá el patrón de escalones a mano (no con la herramienta de línea): 2 píxeles horizontales, 1 hacia arriba, 2 horizontales...
-3. Para 2:3, alterná escalones de 1 y 2 de forma **regular**
-4. Rotulá en una capa aparte y ocultala al exportar
+Reflejá C y uní las dos mitades sin engordar el vértice.
 
-## Errores frecuentes
+Compartí la última celda como eje. Las dos mitades usan 23 columnas y la punta sigue ocupando una.
 
-* Dejar que la herramienta de línea genere escalones desparejos en ángulos "raros"
-* Escalones con píxeles que se tocan por el costado y por arriba a la vez (dobles)
-* En 2:3, alternar sin regularidad (1, 2, 2, 1...): se convierte en una línea fea
+## Referencia visual de la clase
 
-## Autocorrección (sobre 10)
+![Contá los tramos de izquierda a derecha. Pasan de 4, 1, 3, 1 a 4, 2, 2, 1. El tercer ensayo añade dos medios tonos.](../../../../assets/laminas/10.png)
 
-| Criterio | Puntos |
-|---|---|
-| Las 5 pendientes con el patrón exacto en todo el largo | 5 |
-| Sin dobles | 2 |
-| La línea fea muestra claramente el problema | 1 |
-| Rotulado en capa separada | 2 |
+Contá los tramos de izquierda a derecha. Pasan de 4, 1, 3, 1 a 4, 2, 2, 1. El tercer ensayo añade dos medios tonos.
+
+[Tira PNG](../../../../assets/tiras/10.png) · 3 celdas de 16×10 px
+
+[Más resoluciones de la materia](../README.md)

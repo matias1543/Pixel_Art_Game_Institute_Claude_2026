@@ -1,10 +1,17 @@
-# Ejercicio 3: De 3D a píxel
+# T62 · Un objeto desde tres cámaras
 
-En Blender, modelar un objeto simple (un cofre o una torre), renderizarlo con cámara ortográfica a 32×32 o 48×48 sin anti-aliasing en 8 direcciones, y **retocar a mano** el render de 2 direcciones.
-* Comparar antes y después del retoque
+PA15 · 40 min · [43 · Del volumen 3D al píxel elegido](../../../lecciones/clase-43.md)
 
----
+**Pixel Logic** · pp. 136–153, 177–179, 227–231 · [Perspectivas del juego](../../../contenido/capitulos/06.md) · [Limpieza](../../../contenido/capitulos/07.md) · [Animación](../../../contenido/capitulos/09.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA15) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/especialidades/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Construí un torniquete con prismas o cajas dibujadas. Prepará vistas frontal, tres cuartos e isométrica en 48×48. Limitá cada vista a cinco tonos y marcá apoyos, eje y paso libre.
+
+## Comprobación
+
+En cada vista, compará qué parte del personaje tapa el torniquete cuando pasa por detrás.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/especialidades/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

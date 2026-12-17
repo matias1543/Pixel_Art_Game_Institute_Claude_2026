@@ -1,128 +1,48 @@
-# PA09 — Efectos visuales (VFX)
+# PA09 · Efectos visuales (VFX)
 
-> **Departamento:** Animación y Arte Técnico · **Profesor responsable:** Profesor de VFX · **Clases:** 2 · **Correlativas:** PA08
->
-> **Objetivos de aprendizaje**
-> * Diseñar efectos con inicio, pico y disipación
-> * Animar efectos fundamentales (impacto, polvo, fuego, humo, explosiones, magia)
-> * Combinar efectos dibujados con partículas y shaders del motor
->
-> **Conocimientos previos:** PA08
+[Plan de estudios](plan-de-estudios.md) · Intermedio · 6 h de clase · Requisitos · PA08
 
-> 🎬 **Video de la clase:** [Efectos visuales, con Pixi (1:08)](../videos/PA09_efectos_visuales.mp4) · verlo antes o después de leer
+## Dónde termina un efecto
 
-## El rol de los efectos
+Un efecto transmite un hecho y devuelve el espacio a la acción. Elegí primero el instante que confirma la recompensa. Trabajá hacia atrás para construir la preparación y hacia delante para disipar fragmentos. El instante más brillante suele admitir menos tiempo que los restos.
 
-* Los VFX dan **feedback** (el golpe conectó), **comunican** (este ataque viene), y dan **impacto** y **juice**
-* En pixel art los efectos se dibujan cuadro por cuadro, y se complementan con **partículas** y **shaders** en el motor
-* Reglas generales:
-  * **Rápidos**: la mayoría dura entre 4 y 10 frames
-  * **Legibles**: forma clara, aunque sea muy breve
-  * **Con jerarquía**: los efectos del jugador no deben tapar a los enemigos ni a los proyectiles peligrosos
-  * **Coherentes** con la paleta y el estilo
+**Pixel Logic** · pp. 118–125, 199–203, 220–226 · [Tramado](capitulos/05.md) · [Subpíxel](capitulos/08.md) · [Animación](capitulos/09.md)
 
-## Estructura de un efecto
+![Concentración, destello y expansión. Fijate que el centro no se corre aunque se rompa el aro.](../assets/laminas/28.png)
 
-* **Inicio** (*anticipation / build-up*): breve, concentra energía
-* **Pico** (*impact*): el frame más grande y brillante (a veces casi blanco)
-* **Disipación** (*dissipation*): se rompe en partes más chicas, pierde color y se desvanece
-* El **tamaño** crece rápido y la **disipación** es más lenta
+Concentración, destello y expansión. Fijate que el centro no se corre aunque se rompa el aro.
 
-## Efectos fundamentales
+[Tira PNG](../assets/tiras/28.png) · 6 celdas de 32×32 px · [Animación GIF](../assets/animaciones/28.gif) · 140 / 100 / 60 / 90 / 100 / 180 ms
 
-### Impacto / golpe
-* Destello de 1–2 frames con forma de estrella o círculo, del color más claro de la paleta
-* Líneas radiales de velocidad
-* Partículas que salen despedidas
+### Video de la materia
 
-### Polvo
-* Al aterrizar, frenar, correr: pequeñas nubes que se expanden y suben levemente
-* Formas redondeadas, colores desaturados del piso
+[Ver demostración de 24 segundos](../videos/PA09.mp4) · Sin audio · [28 · Magia y partículas](../lecciones/clase-28.md)
 
-### Explosión
-1. Destello blanco/amarillo
-2. Bola de fuego que crece (naranjas, rojos)
-3. Humo oscuro que reemplaza al fuego y sube
-4. Escombros y chispas
-5. Disipación del humo
+1. Cuatro motas se acercan al punto de emisión.
+2. El brillo central confirma la llegada.
+3. El aro deja ver dónde aparece el objeto.
+4. Compará una toma con el efecto oculto.
 
-### Fuego
-* Loop de 4–8 frames
-* Llamas que **suben**, se separan y se achican
-* Base más clara y caliente (amarillo/blanco), puntas más oscuras (rojo)
+## Clases y lecturas
 
-### Humo
-* Volúmenes redondeados, con luz arriba
-* Se expande, sube y se desvanece (dithering o reducción de tamaño)
+| Clase | Materia | Pixel Logic · pp. | Modalidad | Prácticos extra |
+| --- | --- | --- | --- | --- |
+| [27 · Impacto, polvo, fuego y humo](../lecciones/clase-27.md) | PA09 | 125–129, 215–224, 232 | Práctica | T37, T38 |
+| [28 · Magia y partículas](../lecciones/clase-28.md) | PA09 | 118–125, 199–203, 220–226 | TP | T39, T40 |
 
-### Agua
-* Salpicaduras: gotas que salen en arco y caen
-* Ondas: elipses que se expanden
-* Cascadas y superficies: loops con **desplazamiento** de clusters
+## Prácticos resueltos de profundización
 
-### Magia y energía
-* Formas geométricas, espirales, partículas brillantes
-* Paletas saturadas y un color "núcleo" casi blanco
-* El brillo (*glow*) puede venir del motor (bloom) o dibujarse con anillos de colores
+- [T37 · La pisada deja rastro](../ejercicios/consignas/vfx/ej1.md) · 25 min · [Resolución](../ejercicios/resultados/vfx/ej1/README.md)
+- [T38 · Vapor de la cafetera](../ejercicios/consignas/vfx/ej2.md) · 30 min · [Resolución](../ejercicios/resultados/vfx/ej2/README.md)
+- [T39 · La carta estalla en papel](../ejercicios/consignas/vfx/ej3.md) · 35 min · [Resolución](../ejercicios/resultados/vfx/ej3/README.md)
+- [T40 · Una recompensa silenciosa](../ejercicios/consignas/vfx/ej4.md) · 25 min · [Resolución](../ejercicios/resultados/vfx/ej4/README.md)
 
-### Rayos y electricidad
-* Zigzags que cambian en cada frame (2–3 variantes en loop rápido)
+## Evidencia de aprendizaje
 
-## Herramientas complementarias del motor
+Efectos sobre dos fondos con eventos marcados.
 
-* **Sistemas de partículas** con sprites de pixel art (chispas, polvo, hojas)
-  * Cuidar que las partículas también respeten la grilla de píxeles (ver [Integración en motores](motores.md#movimiento-y-cámara))
-* **Shaders**: flash de daño, disolución, contorno, distorsión
-* **Screen shake** y **hit stop**: no son arte, pero completan el impacto
-* **Luces 2D** (Unity URP 2D, Godot `PointLight2D`) para destellos e iluminación dinámica
+- **27** · ¿Se distinguen los cuatro fenómenos en silueta y queda libre la acción principal?
 
-## Ejemplos resueltos
+- **28** · ¿Se perciben carga, evento y cierre aun al retirar las partículas secundarias?
 
-### Ejemplo resuelto: explosión en 5 pasos
-![Explosión](../ejercicios/resultados/vfx/ej3/explosion.gif)
-* Destello (frames 1 y 2, los más rápidos), bola de fuego (3 y 4), humo (5 y 6), escombros (5 a 10) y disipación (7 a 12, los más lentos)
-
-### Ejemplo en un juego
-* En *Nuclear Throne* (Vlambeer, 2015) los disparos y explosiones son exagerados, pero cortos y acompañados de screen shake: dan impacto sin tapar a los enemigos por mucho tiempo
-
-### Contraejemplo
-* Un efecto de ataque del jugador grande y opaco que dura medio segundo: tapa el ataque del enemigo que viene y el jugador recibe un golpe que no pudo ver
-
-## Errores frecuentes
-* Efectos largos que tapan la acción
-* Efectos del jugador que esconden peligros
-* Colores fuera de la paleta del juego
-* Destellos sin opción de reducirlos (fotosensibilidad)
-
-## Actividades prácticas
-* [Ejercicios de PA09](../ejercicios/consignas/vfx/README.md) · [Resoluciones](../ejercicios/resultados/vfx/README.md) (modo examen: intentá primero)
-* Cada entrega lleva una [autocrítica](../plantillas/autocritica.md)
-
-## Criterios de evaluación
-* Estructura clara (inicio, pico, disipación)
-* Legibilidad y jerarquía respecto del gameplay
-* Coherencia con el estilo
-* Escala de 1 a 10 según las [rúbricas](evaluacion.md)
-
-## Bibliografía y material complementario
-* [Pedro Medeiros (Saint11) — tutoriales de efectos (explosiones, fuego, humo, impactos)](https://saint11.art/blog/pixel-art-tutorials/)
-* Libro: *Elemental Magic* — Joseph Gilland (efectos de animación tradicional)
-* GDC: *Juice it or lose it* — Martin Jonasson & Petri Purho (charla clásica sobre "juice")
-
-## Autoevaluación
-1. ¿Cuáles son las tres fases de un efecto?
-2. Describí los pasos de una explosión.
-3. ¿Por qué los efectos del jugador no deben tapar a los enemigos?
-4. ¿Qué parte de una llama es más clara?
-5. Nombrá dos recursos del motor que complementan los VFX dibujados.
-
-<details>
-<summary>Respuestas (abrir después de responder)</summary>
-
-1. **Inicio** (breve, concentra energía), **pico** (el momento de máxima expansión) y **disipación** (se rompe en partes más chicas y desaparece; es la más larga).
-2. Destello, bola de fuego que crece, humo que reemplaza al fuego, escombros que salen en arco y disipación del humo.
-3. Porque el jugador tiene que ver las anticipaciones y los ataques enemigos para reaccionar: un efecto propio que los tapa le hace perder información y se siente injusto.
-4. La **base**, cerca del combustible: es la parte más caliente (amarilla o casi blanca); las puntas son más rojas y oscuras.
-5. Por ejemplo: sistemas de partículas, luces 2D, screen shake, hit stop, shaders (flash, distorsión).
-
-</details>
+[Cómo evaluar](evaluacion.md) · [Plantillas](../plantillas/README.md) · [Todas las clases](../lecciones/README.md)

@@ -1,14 +1,17 @@
-# Ejercicio 2: Resolución y escala
+# T07 · ¿Cuánto ocupa el personaje?
 
-Para un juego de plataformas con personajes de 24 px:
-* Proponer una resolución base
-* Calcular la escala entera para 1280×720, 1920×1080, 2560×1440 y 3840×2160
-* Indicar en qué casos quedan bordes negros y cuántos píxeles
+PA02 · 20 min · [07 · Elegir la resolución](../../../lecciones/clase-07.md)
 
-Entregar `ej2.md` con la tabla y la justificación.
+**Pixel Logic** · pp. 19–21, 87–94 · [Herramientas y límites](../../../contenido/capitulos/00.md) · [Legibilidad](../../../contenido/capitulos/04.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA02) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/introduccion/ej2/README.md) — modo examen: intentalo antes.
+Probá siluetas de 16, 24 y 32 píxeles de alto en una ventana de 160×90. Medí cuánto alto queda para el suelo y el salto si el HUD tapa las primeras diez filas y el salto desplaza el cuerpo cuarenta.
+
+## Comprobación
+
+Recalculá los márgenes para un salto de 32 px y elegí la cámara.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/introduccion/ej2/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

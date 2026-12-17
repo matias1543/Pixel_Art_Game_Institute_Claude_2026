@@ -8,3 +8,6 @@
 
 # Los videos de las clases (videos/) son archivos comunes, no LFS: pesan pocos MB
 videos/*.mp4 -filter -diff -merge -text
+*.pdf binary
+*.png binary
+*.gif binary

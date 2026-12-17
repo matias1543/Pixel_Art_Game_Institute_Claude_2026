@@ -1,89 +1,59 @@
-# Evaluación y rúbricas
+# Evaluar una pieza y decidir qué corregir
 
-> **Responsable:** Dirección Académica. Escala de **1 a 10**. Las calificaciones no se otorgan por completar una actividad: se otorgan por la calidad demostrada.
->
-> **Se evalúa la comunicación, la técnica y la coherencia, no el gusto personal.** Ningún estilo es "mejor" que otro: un sprite minimalista y uno hi-bit se evalúan por si cumplen lo que buscan.
+### Aprobación en autoestudio
 
-## Régimen
+PA00 se guarda sin nota. Desde PA01 completá las entregas de clase y alcanzá 6/10 de promedio por materia y 6 en cada cierre. Podés hacer una reentrega corregida por trabajo. Es una guía de autoevaluación independiente.
 
-| Instancia | Peso |
-|---|---|
-| Trabajos prácticos de las materias (con autocrítica) | 25 % |
-| Proyecto de nivel 1 — Lámina de fundamentos | 10 % |
-| Proyecto de nivel 2 — Personaje y mundo | 20 % |
-| Proyecto de nivel 3 — Arte integrado y portfolio | 10 % |
-| Proyecto integrador (PA17) | 25 % |
-| Sketchbook y participación en revisiones | 10 % |
+### Cómo ponerte una nota
 
-* **Aprobación de una materia**: promedio ≥ 6 y todos sus trabajos entregados
-* **Paso de nivel**: proyecto de nivel aprobado con ≥ 6
-* Cada trabajo puede re-entregarse una vez con las correcciones
-* El **sketchbook** se evalúa por constancia y evolución, no por calidad de cada dibujo
+Puntuá cada criterio de la rúbrica pertinente entre 1 y 10. Para autoestudio, promediá los criterios con el mismo peso, salvo en PA17. Si falla una prueba importante, describí el fallo antes de promediar.
 
-## Escala
+### Referencias de calidad
 
-| Nota | Significado |
-|---|---|
-| 1–3 | No responde la consigna o no aplica los conceptos |
-| 4–5 | Aplicación parcial; errores importantes de forma, valor o técnica |
-| 6 | Cumple lo mínimo; errores menores; se lee en el juego |
-| 7 | Correcto y completo; decisiones justificadas en la autocrítica |
-| 8 | Muy bueno; técnica limpia, buena lectura, coherencia |
-| 9 | Destacado; criterio propio y calidad de producción |
-| 10 | Excepcional; nivel profesional |
+1–3 si falta la idea central. 4–5 si la lectura es parcial. 6 si cumple a tamaño real con defectos menores. 7 si además justificás decisiones. 8 si se ve limpio y consistente. 9–10 si hay criterio propio y solidez en producción.
 
-## Formato de toda devolución
+### Peso en el promedio general
 
-1. Qué hiciste correctamente
-2. Qué aspectos debés mejorar
-3. Qué errores cometiste
-4. Por qué representan un problema (artístico **y** de juego)
-5. Cómo corregirlos (en lo posible, sobre una copia de tu imagen en una capa aparte)
-6. Qué deberías practicar después
+TP con marca 25 %, lámina 10 %, personaje y mundo 20 %, integración y portfolio 10 %, PA17 25 %, bitácora 10 %. Cada TP es el quinto ejercicio de la clase señalada. Los cierres se puntúan por separado, sin duplicar la nota de una pieza.
 
-## Rúbrica de piezas estáticas (sprites, tiles, íconos, ilustración)
+## Qué se califica
 
-| Criterio | 1–3 | 4–5 | 6–7 | 8–10 |
-|---|---|---|---|---|
-| **Lectura en el juego** | No se entiende qué es | Se entiende con esfuerzo | Se entiende al instante | Se entiende al instante y comunica función y personalidad |
-| **Forma y silueta** | Silueta confusa | Correcta pero genérica | Clara | Clara e icónica |
-| **Técnica de píxel** | Dobles, jaggies y huérfanos por todos lados | Errores frecuentes | Errores puntuales | Cada píxel con intención |
-| **Valor y color** | Fuera de paleta o sin contraste de valor | Paleta respetada, poco contraste | Buen manejo de valor y rampas | Color expresivo con jerarquía clara |
-| **Luz y volumen** | Pillow shading o sin luz | Luz inconsistente | Luz coherente | Luz que define volumen y material con pocos tonos |
-| **Coherencia** | No pertenece al juego | Parcial | Coherente con la guía | Refuerza la identidad del juego |
+Usá la media de las entregas 5 de cada materia para elegir qué repetir. Los TP señalados en el [índice](../lecciones/README.md) integran el 25 % de trabajos. Los ejercicios 1 a 4 son ensayos. Los 66 prácticos y los seminarios son refuerzos. Para la bitácora puntuá por igual registro de tiempo, versiones comparables y evidencia de la decisión.
 
-## Rúbrica de animación
+## Rúbricas
 
-| Criterio | 1–3 | 4–5 | 6–7 | 8–10 |
-|---|---|---|---|---|
-| **Poses clave** | No se leen | Se leen con dificultad | Claras | Claras, expresivas y con personalidad |
-| **Timing** | Duración fija sin intención | Algún ajuste | Da peso | Define peso, intención y sensación de control |
-| **Principios** | Sin anticipación ni seguimiento | Algunos | Anticipación, arcos y seguimiento | Uso fluido de todos los pertinentes |
-| **Volumen** | Tiembla o cambia de tamaño | Inconsistencias leves | Sólido | Sólido con squash & stretch controlado |
-| **Listo para el juego** | Cortes en el loop | Saltos leves | Loop limpio | Loop limpio, tags y pivote correctos, probado en el motor |
+### Pieza estática
 
-## Rúbrica de integración técnica
+Lectura a 1×, silueta, precisión de los píxeles, separación de valores, luz y coherencia con el resto del juego. Probá también un fondo claro y uno oscuro.
 
-| Criterio | 1–3 | 4–5 | 6–7 | 8–10 |
-|---|---|---|---|---|
-| **Fidelidad** | Filtrado, escala no entera o compresión | Algún problema | Pixel perfect | Pixel perfect en cualquier resolución |
-| **Comprensión** | Código copiado sin entender | Funciona pero no se puede explicar | Funciona y se explica | Decisiones justificadas y alternativas descartadas |
-| **Organización** | Archivos sin orden | Orden parcial | Nomenclatura y carpetas claras | + exportación automatizada |
-| **Simplicidad** | Sistema innecesariamente complejo | Algo de sobreingeniería | Adecuado | Mínimo necesario, fácil de mantener |
+### Animación
 
-## Rúbrica del proyecto integrador
+Claridad de las poses, intención de las duraciones, preparación y seguimiento, conservación de volumen y funcionamiento del ciclo en el juego. Mirá el enlace del último cuadro con el primero.
 
-| Criterio | Peso |
-|---|---|
-| Guía de estilo, paleta y mockup | 15 % |
-| Personaje principal (diseño y animaciones) | 20 % |
-| Enemigos y props | 10 % |
-| Tileset, autotiling y fondos | 20 % |
-| VFX y UI | 10 % |
-| Integración en el motor | 15 % |
-| Defensa ante el comité, lámina de portfolio y postmortem | 10 % |
+### Integración
 
-## Revisión entre pares
+Fidelidad de imagen, capacidad de explicar los ajustes, orden de fuentes y exportaciones, simplicidad de la solución. Contrastá dos tamaños de ventana y una toma con movimiento.
 
-* Cada estudiante revisa **2 entregas** por materia con el formato de la [autocrítica](../plantillas/autocritica.md)
-* Devolución concreta ("la curva del hombro tiene un escalón 3-1-3") por sobre la genérica ("está lindo")
+## Cuatro entregas
+
+### 17   /   Lámina de fundamentos
+
+Un objeto en cuatro materiales de 32×32, un sprite propio de 32×32, paleta .hex, control en gris y autocrítica. Usá la rúbrica estática. Si dos materiales se confunden, corregí en 16 el ancho y la posición del reflejo.
+
+### 36   /   Personaje y mundo
+
+Reposo, caminata, salto, ataque o acción principal y daño. Sumá tileset con reglas automáticas, captura simulada de 320×180 con HUD y autocrítica. Exigí 6 en estática y en animación. Si hay patinaje, volvé a 23.
+
+### 44   /   Arte integrado y portfolio
+
+Mostrá el trabajo del tramo anterior en un motor. Conservá la escala entera, automatizá la exportación y prepará un portfolio privado o público con recursos autorizados. Evaluá integración. Si falla un recorte, volvé a 38 y 41.
+
+### 49   /   PA17 · Profesionalización
+
+Defendé una escena jugable completa. Usá el desglose de PA17 para la evaluación y acompañá la defensa con una comparación del diagnóstico y la repetición.
+
+## Ejemplo de nota
+
+Con 8 en trabajos, 7 en lámina, 6 en personaje y mundo, 8 en integración, 7 en PA17 y 9 en bitácora, el promedio ponderado da 7,35. Si una materia queda debajo de 6, repetí la pieza afectada aunque el promedio general alcance.
+
+[Requisitos de PA17](trabajo-integrador.md) · [Autocrítica](../plantillas/autocritica.md) · [Protocolo de entrega](../ENTREGAS.md)

@@ -1,108 +1,101 @@
-# Clase 8 · Aseprite paso a paso
+# 08 · El lápiz y la paleta de Aseprite
 
-**Materia:** [PA03 Herramientas](../contenido/herramientas.md) · **Tiempo total:** 3 sesiones de 45 minutos · **Video:** [🎬 PA03](../videos/PA03_herramientas.mp4)
+[PA03 · Herramientas](../contenido/herramientas.md) · Principiante · Práctica · 3 h
 
-> **Al terminar vas a poder:** configurar Aseprite (o un programa gratuito equivalente) para trabajar cómodo, dibujar con el lápiz sin errores en las esquinas, cargar una paleta y sombrear con la tinta Shading.
->
-> **Necesitás:** [Aseprite](https://www.aseprite.org/) (pago) o una alternativa gratuita: [LibreSprite](https://libresprite.github.io/) o [Pixelorama](https://orama-interactive.itch.io/pixelorama). Los menús de esta lección son los de Aseprite; en los otros se llaman parecido.
+## ¿Cuándo conviene cambiar un color en toda la imagen?
 
-| Sesión | Qué hacés |
-|---|---|
-| A | Partes 1 y 2, prácticas 1 y 2 (ejercicio 1 de PA03) |
-| B | Parte 3 y práctica 3 |
-| C | Parte 4 y ejercicio 2 de PA03. "¿Lo hice bien?" |
+**Pixel Logic** · pp. 14–18, 63–66 · [Herramientas y límites](../contenido/capitulos/00.md) · [Color](../contenido/capitulos/03.md)
+
+Pág. 17   /   Distinguí las herramientas que modifican el dibujo de las que toman una muestra.
+
+En RGB cada píxel guarda su color. En modo indexado guarda una referencia a una entrada de la paleta. Si dos zonas comparten esa entrada, editarla modifica las dos. Esto ayuda a probar variantes de uniforme y puede cambiar por accidente un detalle que querías conservar.
+
+![Un contorno cerrado delimita el relleno. Si cambiás la entrada de color compartida, la ranura se conserva.](../assets/laminas/08.png)
+
+Un contorno cerrado delimita el relleno. Si cambiás la entrada de color compartida, la ranura se conserva.
+
+[Tira PNG](../assets/tiras/08.png) · 3 celdas de 16×16 px
+
+## Demostración y lectura · 45 min
+
+1. Creá un sprite RGB de 16×16. Con lápiz de 1 px cerrá el contorno de un buzón y rellenalo con el balde en modo contiguo.
+2. Tomá el color con el cuentagotas. Probá un brillo y borrá una esquina. Guardá el original y una copia con una paleta de cuatro tonos más transparencia.
+3. Convertí la copia a indexado con esa paleta. Cambiá la entrada del cuerpo y observá qué regiones quedaron vinculadas.
+
+## Práctica · 105 min
+
+Guardá tu versión A antes de abrir cada respuesta. Las soluciones de dibujo muestran una manera de resolver la consigna. Conservá tu decisión si supera la misma prueba.
+
+### 08.1 · Primer intento
+
+Dibujá un buzón con una abertura de 1 px en el borde. Probá el balde, deshacé y cerrá la abertura.
+
+<details>
+<summary>Ver resolución 08.1</summary>
+
+Al eliminar una celda a mitad del lado, interior y exterior quedan unidos. Deshacé, cerrá el hueco y repetí con relleno contiguo. Si vuelve a escapar, mirá la capa seleccionada.
+
+</details>
+
+### 08.2 · Variación
+
+Pintá dos remaches del mismo tono separados por el cuerpo. Compará rellenar uno de forma contigua y cambiar ambos por selección de color.
+
+<details>
+<summary>Ver resolución 08.2</summary>
+
+El relleno contiguo cambia solo el remache señalado. Una selección de color sobre la capa completa alcanza los dos. Revisá que no haya una tercera pieza con el mismo tono.
+
+</details>
+
+### 08.3 · Comparación
+
+Creá una esquina de cristal con una tinta de opacidad parcial en RGB. Contá cuántos tonos aparecen sobre un fondo sólido.
+
+<details>
+<summary>Ver resolución 08.3</summary>
+
+Con fondo uniforme y una única pasada de tinta parcial en media imagen se ven dos colores finales, el del fondo y la mezcla. Superponer otra pasada puede crear un tercero.
+
+</details>
+
+### 08.4 · Aplicación
+
+Agregá una bandera al buzón. En la copia indexada asignala a una entrada distinta de la del cuerpo. Recoloreá solo el cuerpo.
+
+<details>
+<summary>Ver resolución 08.4</summary>
+
+Asigná a la bandera un índice distinto antes de cambiar el del cuerpo. Recorrela con el cuentagotas después. Un solo remache recoloreado revela una entrada que quedó compartida.
+
+</details>
+
+### 08.5 · Entrega
+
+Exportá dos buzones con colores diferentes. Reabrí los PNG sobre un fondo oscuro y comprobá la transparencia de las esquinas.
+
+<details>
+<summary>Ver resolución 08.5</summary>
+
+Probá fondos claros y oscuros debajo de cada PNG. Las esquinas tienen que mostrar ambos sin marco blanco. Si falla, ocultá la capa de prueba antes de exportar con alfa.
+
+</details>
+
+## Revisión · 30 min
+
+Si la bandera se recolorea junto con el cuerpo, asignala a otra entrada antes del cambio. Guardá el RGB original por si la conversión pierde un tono.
+
+**Control** · ¿Lograste cambiar el buzón completo manteniendo la bandera y el fondo intactos?
+
+**Para tu carpeta de la materia** · Señal con capas, clip y tira de intercambio.
+
+## Prácticos de profundización
+
+- [T09 · Una fuga de pintura](../ejercicios/consignas/herramientas/ej1.md) · 15 min · [Resolución](../ejercicios/resultados/herramientas/ej1/README.md)
+- [T10 · El cambio equivocado](../ejercicios/consignas/herramientas/ej2.md) · 20 min · [Resolución](../ejercicios/resultados/herramientas/ej2/README.md)
+
+[Herramientas y exportación](../plantillas/README.md) · [Video de la materia](../videos/PA03.mp4) · [Bitácora](../plantillas/registro-progreso.md)
 
 ---
 
-## Parte 1 · Conocer la pantalla
-
-![Esquema de la interfaz](img/c08_esquema_interfaz.png)
-
-* **Lienzo:** donde dibujás. Zoom con la rueda del mouse
-* **Paleta:** los colores del archivo
-* **Barra de contexto:** las opciones de la herramienta que tengas elegida (tamaño, tinta, *Pixel-perfect*)
-* **Línea de tiempo:** capas y cuadros; la abrís y cerrás con `Tab`
-* **Vista previa:** una ventanita con la imagen al **100 %**. Es la más importante de todas
-
-## Parte 2 · Tu plantilla de trabajo
-
-### ✏️ Práctica 1 · Configurar (15 min)
-
-1. *File > New*: **64 × 64**, modo RGB, fondo transparente
-2. *View > Show > Pixel Grid*: la grilla de píxeles (aparece con zoom)
-3. *View > Grid Settings*: una grilla de **16 × 16**, y *View > Show > Grid* para verla
-4. *View > Preview* (o `F7`): dejala abierta al costado
-5. En la paleta: *Load Palette* y elegí [`paleta_curso_16.hex`](../assets/color/paleta_curso_16.hex)
-6. *File > Save As*: `plantilla_64.aseprite`
-
-**Comparalo:** tenés que ver el lienzo con dos grillas, la paleta de 16 colores y la vista previa chiquita al costado
-
-### ✏️ Práctica 2 · Pixel-perfect (10 min)
-
-1. Elegí el lápiz (`B`). En la barra de contexto, **desactivá** *Pixel-perfect*
-2. Trazá una curva a mano alzada. Hacé zoom: en las esquinas hay **píxeles dobles** (un escalón con dos píxeles en L)
-3. **Activá** *Pixel-perfect* y trazá otra curva
-
-**Comparalo:**
-
-![Sin y con pixel-perfect](../assets/lineas/pixel_perfect.png)
-
-La segunda curva no tiene dobles. Dejalo activado casi siempre.
-
-## Parte 3 · Las herramientas que más vas a usar
-
-| Herramienta | Tecla | Para qué |
-|---|---|---|
-| Lápiz | `B` | Poner píxeles |
-| Goma | `E` | Borrar |
-| Cuentagotas | `Alt` mientras dibujás | Tomar un color del dibujo |
-| Balde | `G` | Rellenar. Ojo: un hueco en el contorno y se llena todo |
-| Selección rectangular | `M` | Mover partes, corregir proporciones |
-| Lazo | `Q` | Seleccionar formas libres (sin suavizado) |
-| Espejo de la selección | `Shift+H` | Revisar la simetría |
-
-### ✏️ Práctica 3 · Los 4 básicos (15 min)
-
-1. Dibujá el contorno de un hongo de 16 × 16 con el lápiz
-2. Rellenalo con el balde (si se derrama, buscá el hueco en el contorno)
-3. Tomá con el cuentagotas el color del contorno y agregá dos manchas
-4. Seleccioná el sombrero con el lazo y movelo un píxel para arriba
-
-**Comparalo:** si pudiste hacer los cuatro pasos sin mirar los menús, ya tenés el flujo básico
-
-## Parte 4 · Tintas y modos de color
-
-* La **tinta Shading** (en la barra de contexto) sombrea **moviéndote por la rampa** de la paleta: elegís un rango de colores y cada pasada oscurece o aclara un paso. Es ideal para sombrear rápido sin cambiar de color a mano
-* El modo **Indexed** (*Sprite > Color Mode > Indexed*) guarda en cada píxel el **número** del color de la paleta. Si cambiás un color en la paleta, cambia en todo el dibujo: perfecto para hacer variantes de color (el slime verde, el rojo, el azul)
-
----
-
-## Ejercicios de la clase
-
-**[Ejercicio 1 de PA03](../ejercicios/consignas/herramientas/ej1.md)** (tu plantilla): ya lo hiciste en la práctica 1; falta configurar **5 atajos** en *Edit > Keyboard Shortcuts* y anotarlos en una tabla (atajo, acción, por qué).
-
-**[Ejercicio 2 de PA03](../ejercicios/consignas/herramientas/ej2.md)** (esfera con Shading y variantes), en pasos:
-1. Lienzo de 32 × 32. Dibujá un círculo con el contorno más oscuro de una rampa de 5 colores
-2. Seleccioná en la paleta los 5 colores de la rampa y activá la tinta *Shading*
-3. Pasá por la esfera: desde la luz (arriba a la izquierda) hacia la sombra. Revisá con lo que aprendiste en la [clase 4](clase-04.md)
-4. Pasá a *Indexed* y cambiá los 5 colores de la paleta para obtener 3 versiones
-5. Exportá las tres juntas en un PNG ampliado ×6 (*File > Export As*, con *Resize* 600 %)
-
-**Punto de control después del paso 3:** compará tu esfera con las [zonas de luz](img/c04_zonas_de_luz.png). Si el claro quedó en el centro y el oscuro alrededor de todo, hiciste "pillow shading": la luz no viene de ningún lado. Rehacé la sombra solo del lado opuesto a la luz.
-
-## ¿Lo hice bien?
-
-- [ ] ¿La vista previa al 100 % está siempre abierta?
-- [ ] ¿*Pixel-perfect* está activado?
-- [ ] ¿La esfera tiene la luz de un solo lado?
-- [ ] ¿Las 3 variantes salen de cambiar **solo** la paleta?
-- [ ] ¿El PNG exportado está ampliado con números enteros (sin borroso)?
-
-Después mirá las resoluciones: [ejercicio 1](../ejercicios/resultados/herramientas/ej1/README.md) y [ejercicio 2](../ejercicios/resultados/herramientas/ej2/README.md).
-
-## Si te trabaste
-
-* **"La tinta Shading no hace nada":** tenés que seleccionar **varios** colores seguidos de la paleta (clic en el primero, `Shift+clic` en el último)
-* **"Al exportar se ve borroso":** usá un porcentaje entero (200 %, 600 %) y no lo agrandes después en otro programa
-
-**Anterior:** [Clase 7](clase-07.md) · **Siguiente:** [Clase 9 · Capas, cuadros y exportar](clase-09.md)
+[← 07](clase-07.md) · [Índice](README.md) · [Evaluación](../contenido/evaluacion.md) · [Entregas](../ENTREGAS.md) · [09 →](clase-09.md)

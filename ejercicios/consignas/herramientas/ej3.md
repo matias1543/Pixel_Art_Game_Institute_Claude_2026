@@ -1,14 +1,17 @@
-# Ejercicio 3: Animación y exportación
+# T11 · Semáforo con pausa
 
-* Animar un cuadrado que rebota (8 frames) con duraciones distintas por frame
-* Crear dos tags: `rebote` y `quieto`
-* Exportar una **sprite sheet** con JSON separado por tags
-* Exportar un GIF ampliado ×6 usando la **línea de comandos** de Aseprite
+PA03 · 25 min · [09 · Capas y cuadros de una señal](../../../lecciones/clase-09.md)
 
-Entregar el archivo `.aseprite`, la sprite sheet, el JSON, el GIF y el comando usado.
+**Pixel Logic** · pp. 216–217, 228–229 · [Animación](../../../contenido/capitulos/09.md)
 
----
+## Consigna
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA03) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/herramientas/ej3/README.md) — modo examen: intentalo antes.
+Construí una tira de cinco cuadros de 12×16 para una luz que avisa dos veces. Usá 350, 80, 140, 80 y 350 ms. Poné los destellos en los cuadros pares. Exportá una fila sin márgenes.
+
+## Comprobación
+
+Conservá un segundo total y acercá las dos luces 40 ms.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/herramientas/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

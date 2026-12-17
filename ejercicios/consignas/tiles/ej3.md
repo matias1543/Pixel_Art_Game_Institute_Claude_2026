@@ -1,11 +1,17 @@
-# Ejercicio 3: Autotile 2-corner
+# T43 · Dieciséis máscaras por lados
 
-Crear una plantilla **Wang 2-corner de 16 tiles** de pasto sobre tierra.
-* Configurarla como **Terrain** en Godot o **Rule Tile** en Unity
-* Pintar un mapa y verificar que todas las transiciones funcionen
+PA10 · 35 min · [31 · Autotiling con cuatro vecinos](../../../lecciones/clase-31.md)
 
----
+**Pixel Logic** · pp. 137–142, 157–159 · [Perspectivas del juego](../../../contenido/capitulos/06.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA10) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/tiles/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+Con norte 1, este 2, sur 4 y oeste 8 calculá una T con el brazo vertical hacia abajo. Dibujá el atlas de 4×4 piezas de 16 px. Borrá el brazo central inferior y anotá las máscaras afectadas.
+
+## Comprobación
+
+Hacé una isla con un hueco interno. Mostrá una esquina que exigiría información diagonal.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/tiles/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)

@@ -1,8 +1,10 @@
-# Resoluciones — PA08 Animación
+# Resoluciones · Animación
 
-* [Ejercicio 1: Pelota](ej1/README.md)
-* [Ejercicio 2: Idle](ej2/README.md)
-* [Ejercicio 3: Caminar y correr](ej3/README.md)
-* [Ejercicio 4: Salto completo](ej4/README.md)
-* [Ejercicio 5: Ataque](ej5/README.md)
-* [Ejercicio 6: Idle con sub-píxel](ej6/README.md)
+[Materia](../../../contenido/animacion.md) · [Índice](../README.md)
+
+- [T31 · Dos pelotas, el mismo piso](../../consignas/animacion/ej1.md) · 30 min · [Resolución](../../resultados/animacion/ej1/README.md)
+- [T32 · Una correa con retraso](../../consignas/animacion/ej2.md) · 25 min · [Resolución](../../resultados/animacion/ej2/README.md)
+- [T33 · La baldosa de calibración](../../consignas/animacion/ej3.md) · 35 min · [Resolución](../../resultados/animacion/ej3/README.md)
+- [T34 · Una altura, dos saltos](../../consignas/animacion/ej4.md) · 30 min · [Resolución](../../resultados/animacion/ej4/README.md)
+- [T35 · El sello pesado](../../consignas/animacion/ej5.md) · 35 min · [Resolución](../../resultados/animacion/ej5/README.md)
+- [T36 · El píxel que respira](../../consignas/animacion/ej6.md) · 25 min · [Resolución](../../resultados/animacion/ej6/README.md)

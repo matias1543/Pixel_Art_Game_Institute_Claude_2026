@@ -1,11 +1,17 @@
-# Ejercicio 3: Dithering
+# T23 · El mismo porcentaje, otra textura
 
-* Pintar un cielo de 128×64 con gradiente usando **solo 4 colores** y dithering
-* Pintar una roca de 32×32 con textura usando dithering por clusters
-* Hacer la misma roca **sin dithering** y comparar
+PA06 · 25 min · [17 · Tramado, suavizado y subpíxel](../../../lecciones/clase-17.md)
 
----
+**Pixel Logic** · pp. 115–124 · [Tramado](../../../contenido/capitulos/05.md)
 
-**Entrega:** archivo fuente + exportación ampliada con escala entera + [autocrítica](../../../plantillas/autocritica.md) (ver [cómo entregar](../../../ENTREGAS.md)).
-**Criterios de evaluación:** los de la materia (PA06) y las [rúbricas](../../../contenido/evaluacion.md).
-**Resolución de referencia:** [ver](../../resultados/luz/ej3/README.md) — modo examen: intentalo antes.
+## Consigna
+
+En tres parches de 8×8 repartí 32 celdas claras y 32 oscuras. Hacé un damero, franjas horizontales y grupos de cuatro. Aplicá cada parche a la misma pared de 32×16.
+
+## Comprobación
+
+Recortá la zona tramada a una franja de dos filas y medí qué textura sobrevive.
+
+Guardá una captura y una explicación de la decisión que cambió el resultado. Cuando termines, compará con la [resolución y su control](../../resultados/luz/ej3/README.md).
+
+[Prácticos de la materia](README.md) · [Índice general](../../README.md)
